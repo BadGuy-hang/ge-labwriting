@@ -1,0 +1,190 @@
+﻿id,record,paragraph,category,kb,family,flags
+S001,R001,P12,论证与结构,K02,bc1817be966e,placeholder_or_encoding
+S002,R001,P13,措辞与术语,K02,bc1817be966e,placeholder_or_encoding
+S003,R001,P14,措辞与术语,K02,bc1817be966e,placeholder_or_encoding
+S004,R001,P15,证据与条件,K02,bc1817be966e,embedded_cjk number_delta placeholder_or_encoding long
+S005,R001,P26,措辞与术语,K02,bc1817be966e,
+S006,R001,P42,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk number_delta short
+S007,R001,P52,论证与结构,K02,bc1817be966e,number_delta long
+S008,R001,P54,图表与图注,K02,bc1817be966e,
+S009,R001,P77,排版与事务,K02,bc1817be966e,administrative same_text
+S010,R003,P36,措辞与术语,K02,bc1817be966e,long
+S011,R003,P37,论证与结构,K02,bc1817be966e,one_sided embedded_cjk number_delta
+S012,R003,P38,证据与条件,K02,bc1817be966e,embedded_cjk number_delta long
+S013,R004,P106,图表与图注,K02,bc1817be966e,
+S014,R004,P122,图表与图注,K02,bc1817be966e,
+S015,R004,P277,措辞与术语,K02,bc1817be966e,
+S016,R004,P278,排版与事务,K02,bc1817be966e,administrative empty_pair short
+S017,R004,P279,证据与条件,K02,bc1817be966e,number_delta
+S018,R004,P280,证据与条件,K02,bc1817be966e,one_sided short
+S019,R005,P95,图表与图注,K02,bc1817be966e,embedded_cjk
+S020,R005,P116,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S021,R006,P49,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk short
+S022,R006,P52,图表与图注,K02,bc1817be966e,
+S023,R006,P63,措辞与术语,K02,bc1817be966e,embedded_cjk
+S024,R006,P107,图表与图注,K02,bc1817be966e,
+S025,R006,P120,图表与图注,K02,bc1817be966e,embedded_cjk number_delta
+S026,R006,P121,图表与图注,K02,bc1817be966e,one_sided embedded_cjk number_delta
+S027,R006,P122,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S028,R006,P124,证据与条件,K02,bc1817be966e,
+S029,R006,P126,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S030,R006,P127,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S031,R006,P128,图表与图注,K02,bc1817be966e,one_sided embedded_cjk number_delta short
+S032,R006,P130,排版与事务,K02,bc1817be966e,administrative empty_pair short
+S033,R006,P132,图表与图注,K02,bc1817be966e,embedded_cjk number_delta
+S034,R006,P139,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk number_delta short
+S035,R006,P140,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S036,R006,P141,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S037,R006,P142,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S038,R006,P143,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S039,R006,P160,图表与图注,K02,bc1817be966e,number_delta
+S040,R006,P161,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S041,R006,P162,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S042,R006,P163,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S043,R007,P158,措辞与术语,K02,bc1817be966e,one_sided embedded_cjk
+S044,R008,P28,排版与事务,K02,bc1817be966e,administrative same_text long
+S045,R008,P36,证据与条件,K02,bc1817be966e,long
+S046,R008,P40,论证与结构,K02,bc1817be966e,placeholder_or_encoding
+S047,R008,P41,论证与结构,K02,bc1817be966e,number_delta long
+S048,R009,P28,排版与事务,K02,bc1817be966e,administrative long
+S049,R009,P47,论证与结构,K02,bc1817be966e,embedded_cjk number_delta placeholder_or_encoding long
+S050,R010,P52,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S051,R010,P124,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk short
+S052,R010,P125,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S053,R010,P136,措辞与术语,K02,bc1817be966e,embedded_cjk
+S054,R010,P138,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S055,R010,P153,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S056,R011,P2,措辞与术语,K02,bc1817be966e,
+S057,R011,P105,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk short
+S058,R011,P111,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S059,R011,P112,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S060,R011,P113,图表与图注,K02,bc1817be966e,one_sided embedded_cjk short
+S061,R011,P275,措辞与术语,K02,bc1817be966e,short
+S062,R012,P37,图表与图注,K02,bc1817be966e,embedded_cjk
+S063,R012,P38,措辞与术语,K02,bc1817be966e,one_sided embedded_cjk
+S064,R012,P39,图表与图注,K02,bc1817be966e,one_sided embedded_cjk number_delta
+S065,R012,P42,措辞与术语,K02,bc1817be966e,long
+S066,R012,P49,证据与条件,K02,bc1817be966e,number_delta
+S067,R012,P52,论证与结构,K02,bc1817be966e,embedded_cjk number_delta
+S068,R012,P53,证据与条件,K02,bc1817be966e,embedded_cjk number_delta placeholder_or_encoding long
+S069,R012,P54,证据与条件,K02,bc1817be966e,embedded_cjk number_delta
+S070,R012,P58,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S071,R012,P59,图表与图注,K02,bc1817be966e,one_sided embedded_cjk
+S072,R013,P9,证据与条件,K02,bc1817be966e,long
+S073,R013,P18,措辞与术语,K02,bc1817be966e,
+S074,R013,P98,排版与事务,K02,bc1817be966e,administrative embedded_cjk
+S075,R013,P150,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk
+S076,R013,P151,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk number_delta
+S077,R013,P152,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk short
+S078,R018,P14,论证与结构,K06,bc1817be966e,embedded_cjk long
+S079,R018,P16,措辞与术语,K06,bc1817be966e,
+S080,R021,P12,排版与事务,K06,bc1817be966e,intent_only administrative short
+S081,R025,P2,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk short
+S082,R026,P4,排版与事务,K02,bc1817be966e,intent_only administrative short
+S083,R026,P5,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk short
+S084,R026,P38,图表与图注,K02,bc1817be966e,
+S085,R026,P39,图表与图注,K02,bc1817be966e,
+S086,R026,P107,排版与事务,K02,bc1817be966e,administrative one_sided embedded_cjk number_delta short
+S087,R027,P9,论证与结构,K02,bc1817be966e,
+S088,R027,P10,证据与条件,K02,bc1817be966e,number_delta placeholder_or_encoding
+S089,R027,P11,措辞与术语,K02,bc1817be966e,
+S090,R027,P78,排版与事务,K02,bc1817be966e,administrative number_delta
+S091,R029,P11,论证与结构,K02,cf93a19b4050,
+S092,R029,P13,论证与结构,K02,cf93a19b4050,number_delta placeholder_or_encoding long
+S093,R029,P14,证据与条件,K02,cf93a19b4050,number_delta placeholder_or_encoding long
+S094,R030,P20,措辞与术语,K02,cf93a19b4050,
+S095,R030,P24,措辞与术语,K02,cf93a19b4050,
+S096,R030,P25,论证与结构,K02,cf93a19b4050,number_delta placeholder_or_encoding
+S097,R030,P26,论证与结构,K02,cf93a19b4050,placeholder_or_encoding
+S098,R030,P30,论证与结构,K02,cf93a19b4050,number_delta
+S099,R032,P2,措辞与术语,K02,cf93a19b4050,
+S100,R032,P27,措辞与术语,K02,cf93a19b4050,
+S101,R032,P28,证据与条件,K02,cf93a19b4050,number_delta placeholder_or_encoding long
+S102,R032,P29,证据与条件,K02,cf93a19b4050,number_delta placeholder_or_encoding
+S103,R032,P31,论证与结构,K02,cf93a19b4050,
+S104,R032,P52,图表与图注,K02,cf93a19b4050,number_delta
+S105,R032,P56,图表与图注,K02,cf93a19b4050,number_delta
+S106,R033,P3,论证与结构,K02,cf93a19b4050,one_sided
+S107,R033,P27,措辞与术语,K02,cf93a19b4050,placeholder_or_encoding long
+S108,R033,P29,措辞与术语,K02,cf93a19b4050,
+S109,R033,P30,论证与结构,K02,cf93a19b4050,placeholder_or_encoding
+S110,R033,P32,证据与条件,K02,cf93a19b4050,number_delta placeholder_or_encoding
+S111,R033,P34,证据与条件,K02,cf93a19b4050,placeholder_or_encoding long
+S112,R033,P35,论证与结构,K02,cf93a19b4050,number_delta
+S113,R033,P36,论证与结构,K02,cf93a19b4050,number_delta placeholder_or_encoding
+S114,R034,P6,论证与结构,K02,cf93a19b4050,number_delta
+S115,R034,P45,论证与结构,K02,cf93a19b4050,one_sided placeholder_or_encoding
+S116,R034,P47,论证与结构,K02,cf93a19b4050,one_sided
+S117,R037,P7,排版与事务,K02,8ccce5560c8f,administrative empty_pair short
+S118,R037,P8,排版与事务,K02,8ccce5560c8f,administrative one_sided embedded_cjk short
+S119,R037,P9,排版与事务,K02,8ccce5560c8f,administrative one_sided embedded_cjk short
+S120,R037,P93,证据与条件,K02,8ccce5560c8f,one_sided embedded_cjk short
+S121,R037,P103,证据与条件,K02,8ccce5560c8f,
+S122,R037,P104,证据与条件,K02,8ccce5560c8f,one_sided embedded_cjk short
+S123,R037,P188,图表与图注,K02,8ccce5560c8f,embedded_cjk
+S124,R038,P1,措辞与术语,K02,8ccce5560c8f,
+S125,R038,P2,排版与事务,K02,8ccce5560c8f,intent_only administrative short
+S126,R038,P7,论证与结构,K02,8ccce5560c8f,long
+S127,R038,P8,排版与事务,K02,8ccce5560c8f,administrative one_sided short
+S128,R038,P12,论证与结构,K02,8ccce5560c8f,number_delta
+S129,R038,P13,论证与结构,K02,8ccce5560c8f,number_delta
+S130,R038,P14,论证与结构,K02,8ccce5560c8f,number_delta
+S131,R038,P15,论证与结构,K02,8ccce5560c8f,number_delta
+S132,R038,P16,论证与结构,K02,8ccce5560c8f,embedded_cjk placeholder_or_encoding
+S133,R038,P17,论证与结构,K02,8ccce5560c8f,embedded_cjk number_delta placeholder_or_encoding long
+S134,R038,P18,排版与事务,K02,8ccce5560c8f,administrative one_sided embedded_cjk number_delta short
+S135,R038,P19,论证与结构,K02,8ccce5560c8f,one_sided embedded_cjk
+S136,R038,P22,措辞与术语,K02,8ccce5560c8f,number_delta
+S137,R038,P24,论证与结构,K02,8ccce5560c8f,
+S138,R038,P28,措辞与术语,K02,8ccce5560c8f,
+S139,R038,P31,论证与结构,K02,8ccce5560c8f,one_sided embedded_cjk number_delta placeholder_or_encoding short
+S140,R038,P32,论证与结构,K02,8ccce5560c8f,long
+S141,R038,P33,证据与条件,K02,8ccce5560c8f,embedded_cjk long
+S142,R038,P34,论证与结构,K02,8ccce5560c8f,long
+S143,R038,P37,排版与事务,K02,8ccce5560c8f,administrative one_sided embedded_cjk number_delta
+S144,R038,P39,证据与条件,K02,8ccce5560c8f,placeholder_or_encoding long
+S145,R038,P40,证据与条件,K02,8ccce5560c8f,student_format_only number_delta placeholder_or_encoding long
+S146,R038,P43,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk number_delta
+S147,R038,P44,措辞与术语,K02,8ccce5560c8f,one_sided embedded_cjk short
+S148,R038,P46,证据与条件,K02,8ccce5560c8f,long
+S149,R038,P47,论证与结构,K02,8ccce5560c8f,embedded_cjk number_delta long
+S150,R038,P50,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk
+S151,R038,P52,论证与结构,K02,8ccce5560c8f,long
+S152,R038,P57,论证与结构,K02,8ccce5560c8f,long
+S153,R038,P82,排版与事务,K02,8ccce5560c8f,administrative embedded_cjk
+S154,R038,P100,排版与事务,K02,8ccce5560c8f,administrative embedded_cjk
+S155,R039,P7,证据与条件,K02,8ccce5560c8f,number_delta long
+S156,R039,P12,论证与结构,K02,8ccce5560c8f,number_delta
+S157,R039,P13,论证与结构,K02,8ccce5560c8f,embedded_cjk placeholder_or_encoding
+S158,R039,P14,论证与结构,K02,8ccce5560c8f,number_delta placeholder_or_encoding long
+S159,R039,P31,图表与图注,K02,8ccce5560c8f,embedded_cjk
+S160,R040,P20,证据与条件,K02,8ccce5560c8f,number_delta
+S161,R040,P28,论证与结构,K02,8ccce5560c8f,number_delta long
+S162,R040,P33,证据与条件,K02,8ccce5560c8f,long
+S163,R040,P34,证据与条件,K02,8ccce5560c8f,number_delta long
+S164,R040,P38,证据与条件,K02,8ccce5560c8f,number_delta long
+S165,R040,P39,证据与条件,K02,8ccce5560c8f,long
+S166,R041,P16,证据与条件,K02,8ccce5560c8f,number_delta
+S167,R041,P27,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk
+S168,R041,P51,图表与图注,K02,8ccce5560c8f,
+S169,R041,P70,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk short
+S170,R041,P79,图表与图注,K02,8ccce5560c8f,
+S171,R041,P100,排版与事务,K02,8ccce5560c8f,administrative empty_pair short
+S172,R041,P101,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk
+S173,R041,P144,图表与图注,K02,8ccce5560c8f,empty_pair short
+S174,R041,P194,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk number_delta
+S175,R041,P195,排版与事务,K02,8ccce5560c8f,administrative one_sided embedded_cjk short
+S176,R041,P227,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk
+S177,R041,P239,图表与图注,K02,8ccce5560c8f,short
+S178,R043,P8,措辞与术语,K02,8ccce5560c8f,long
+S179,R043,P13,证据与条件,K02,8ccce5560c8f,long
+S180,R043,P22,措辞与术语,K02,8ccce5560c8f,long
+S181,R043,P59,排版与事务,K02,8ccce5560c8f,administrative one_sided embedded_cjk
+S182,R044,P18,排版与事务,K02,8ccce5560c8f,administrative same_text
+S183,R044,P78,图表与图注,K02,8ccce5560c8f,one_sided embedded_cjk short
+S184,R045,P12,排版与事务,K06,8ccce5560c8f,intent_only administrative short
+S185,R045,P14,措辞与术语,K06,8ccce5560c8f,
+S186,R045,P15,论证与结构,K06,8ccce5560c8f,
+S187,R046,P5,论证与结构,K06,8ccce5560c8f,
+S188,R093,P6,排版与事务,K02,5901c27b1555,intent_only administrative short
+S189,R113,P4,措辞与术语,K02,5901c27b1555,

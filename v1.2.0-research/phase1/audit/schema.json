@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEMScript audit record v1.0.0-draft.1",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "kb",
+    "group",
+    "section",
+    "source",
+    "source_sha256",
+    "locator",
+    "payload",
+    "sha256",
+    "tokens",
+    "candidate_stage",
+    "flags",
+    "meta",
+    "topic_hints",
+    "language",
+    "allowed_stages",
+    "allow_fact_transfer",
+    "allow_export",
+    "allow_training",
+    "rights",
+    "split",
+    "status",
+    "fingerprint"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "const": "1.0.0-draft.1"
+    },
+    "kb": {
+      "type": "string",
+      "enum": [
+        "K01",
+        "K02",
+        "K03",
+        "K06",
+        "K07"
+      ]
+    },
+    "group": {
+      "type": "string"
+    },
+    "section": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "locator": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "tokens": {
+      "type": "integer"
+    },
+    "candidate_stage": {
+      "type": "string",
+      "enum": [
+        "draft_check",
+        "letter",
+        "regression",
+        "style"
+      ]
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "meta": {
+      "type": "object"
+    },
+    "topic_hints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "en_or_symbols",
+        "mixed",
+        "zh"
+      ]
+    },
+    "allowed_stages": {
+      "type": "array",
+      "const": []
+    },
+    "allow_fact_transfer": {
+      "type": "boolean",
+      "const": false
+    },
+    "allow_export": {
+      "type": "boolean",
+      "const": false
+    },
+    "allow_training": {
+      "type": "boolean",
+      "const": false
+    },
+    "rights": {
+      "type": "string",
+      "const": "pending_review"
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "regression",
+        "unassigned"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "archive",
+        "pending",
+        "quarantine",
+        "regression"
+      ]
+    },
+    "fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

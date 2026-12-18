@@ -1,0 +1,174 @@
+{
+  "section_counts": {
+    "Abstract": 39,
+    "Introduction": 39,
+    "Methods": 33,
+    "Results and Discussion": 37,
+    "Figure captions": 39,
+    "Conclusion": 39,
+    "Review body": 2
+  },
+  "edition": {
+    "本地稿": 31,
+    "作者稿或校样": 7,
+    "Word 修订稿": 1
+  },
+  "papers": 39,
+  "si": 11,
+  "historical": 11,
+  "genre": {
+    "研究": 37,
+    "综述": 2
+  },
+  "si_orphans": [],
+  "signed": 204,
+  "joint_excluded": 15,
+  "letters": [
+    17,
+    14,
+    8,
+    7
+  ],
+  "public_letters": 8,
+  "intent": {
+    "论证与结构": 43,
+    "措辞与术语": 29,
+    "证据与条件": 31,
+    "排版与事务": 35,
+    "图表与图注": 51
+  },
+  "revision_flags": {
+    "placeholder_or_encoding": 27,
+    "embedded_cjk": 79,
+    "number_delta": 56,
+    "long": 39,
+    "administrative": 35,
+    "one_sided": 61,
+    "short": 45,
+    "same_text": 3,
+    "empty_pair": 5,
+    "intent_only": 5,
+    "student_format_only": 1
+  },
+  "round": [
+    7,
+    16,
+    65,
+    {
+      "删除": 29,
+      "插入": 36
+    }
+  ],
+  "letter_versions": 14,
+  "weight_check": true,
+  "main_chunks": 1178,
+  "si_units": 1265,
+  "paper_public_files": 39,
+  "rev_families": 4,
+  "kb": {
+    "K01": 975,
+    "K07": 1468,
+    "K02": 182,
+    "K06": 8,
+    "K03": 23
+  },
+  "independent_records": 33,
+  "checked_pairs": 90,
+  "flags": {
+    "history": 427,
+    "si_excerpt": 1265,
+    "short": 1092,
+    "check_edition": 217,
+    "long": 45,
+    "placeholder_or_encoding": 28,
+    "embedded_cjk": 79,
+    "number_delta": 56,
+    "administrative": 35,
+    "one_sided": 61,
+    "same_text": 3,
+    "empty_pair": 5,
+    "intent_only": 5,
+    "student_format_only": 1,
+    "privacy_review": 1,
+    "calibration_only": 7,
+    "analyst_only": 16
+  },
+  "units": 2656,
+  "duplicates": 346,
+  "near_revision": 12,
+  "topic_hints": {
+    "recycling": 310,
+    "electrolyte": 253,
+    "supercapacitor": 298,
+    "ldh": 122,
+    "self_discharge": 261,
+    "zinc": 37,
+    "hydrogel": 98,
+    "printing": 109
+  },
+  "status": {
+    "archive": 427,
+    "quarantine": 1551,
+    "pending": 655,
+    "regression": 23
+  },
+  "risk_totals": {
+    "inspect_embedded_methods": 4,
+    "history": 427,
+    "si_excerpt": 1265,
+    "short": 1092,
+    "duplicate": 514,
+    "check_edition": 217,
+    "long": 45,
+    "placeholder_or_encoding": 28,
+    "near_revision": 22,
+    "embedded_cjk": 79,
+    "number_delta": 56,
+    "administrative": 35,
+    "one_sided": 61,
+    "same_text": 3,
+    "empty_pair": 5,
+    "intent_only": 5,
+    "student_format_only": 1,
+    "privacy_review": 1,
+    "calibration_only": 7,
+    "analyst_only": 16
+  },
+  "sizes": {
+    "K01": [
+      975,
+      237,
+      376,
+      524,
+      210415
+    ],
+    "K07": [
+      1468,
+      11,
+      208,
+      443,
+      56830
+    ],
+    "K02": [
+      182,
+      116,
+      932,
+      1327,
+      45625
+    ],
+    "K06": [
+      8,
+      422,
+      602,
+      602,
+      2304
+    ],
+    "K03": [
+      23,
+      192,
+      916,
+      1007,
+      6784
+    ]
+  }
+}
