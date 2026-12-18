@@ -2,7 +2,7 @@
 
 面向能源材料课题组的中英文学术写作工具。输入口述中文、研究笔记或英文草稿，默认得到**中文整理稿、初版学术英文、Ge 风格终稿**。支持正文、图注、补充信息（SI）、投稿信和返修回复。
 
-**日常写作用 v1.1.2。v1.2.0 正在 Phase 5，已实现本地自适应检索，尚未完成独立新稿盲测。** 本仓库是 BadGuy-hang 的公开开发仓库，默认分支为 `Bad-guy`。[下载稳定版 v1.1.2](https://github.com/BadGuy-hang/ge-labwriting/releases/tag/v1.1.2) · [全部发行版本](https://github.com/BadGuy-hang/ge-labwriting/releases)
+**日常写作用 v1.1.2。v1.2.0 正在 Phase 5，已实现本地自适应检索，尚未完成独立新稿盲测。** 本仓库是 BadGuy-hang 的公开开发仓库，默认分支为 `Bad-guy`。[下载稳定版 v1.1.2](https://github.com/BadGuy-hang/ge-labwriting/releases/tag/v1.1.2) · [下载 Phase 5 预发布版](https://github.com/BadGuy-hang/ge-labwriting/releases/tag/v1.2.0-phase.5) · [全部发行版本](https://github.com/BadGuy-hang/ge-labwriting/releases)
 
 |我想做什么|从哪里开始|是否需要 Python|
 |---|---|---|
