@@ -1,0 +1,211 @@
+{
+  "total": 48203,
+  "sources": 16668,
+  "matched": 641,
+  "groups": {
+    "train": 11112,
+    "dev": 1249,
+    "test": 247
+  },
+  "counts": {
+    "quarantine": 43176,
+    "candidate": 3758,
+    "pool_train": 3399,
+    "pool_dev": 359,
+    "held": 1167,
+    "invalid": 7,
+    "duplicate": 95
+  },
+  "splits": {
+    "dev": 4681,
+    "train": 42352,
+    "test": 1170
+  },
+  "risks": {
+    "scope": 15403,
+    "noise_math": 9673,
+    "numbers": 28154,
+    "refs": 12971,
+    "length": 22053,
+    "abbr": 17697,
+    "symbol": 2334,
+    "short": 1849,
+    "long": 833,
+    "rewrite": 1363,
+    "layout": 593,
+    "nonprose": 525,
+    "same": 7
+  },
+  "topics": {
+    "raw": 62,
+    "pool": 4
+  },
+  "manual_gate": {
+    "all": 641,
+    "pass": 53,
+    "other": 33,
+    "risk": 20
+  },
+  "edits": [
+    [
+      "the → a",
+      23
+    ],
+    [
+      "ﬁrst → first",
+      13
+    ],
+    [
+      "are → is",
+      12
+    ],
+    [
+      "a → the",
+      9
+    ],
+    [
+      "classiﬁcation → classification",
+      9
+    ],
+    [
+      "is → was",
+      8
+    ],
+    [
+      "is → are",
+      8
+    ],
+    [
+      "signiﬁcantly → significantly",
+      8
+    ],
+    [
+      "ﬁne-tuning → fine-tuning",
+      8
+    ],
+    [
+      "classiﬁer → classifier",
+      8
+    ],
+    [
+      "this → the",
+      6
+    ],
+    [
+      "on → in",
+      6
+    ],
+    [
+      "the → their",
+      6
+    ],
+    [
+      "the → its",
+      6
+    ],
+    [
+      "ﬁnd → find",
+      6
+    ],
+    [
+      "! → →",
+      6
+    ],
+    [
+      "of → for",
+      5
+    ],
+    [
+      "and → or",
+      5
+    ],
+    [
+      "model → models",
+      5
+    ],
+    [
+      "In order to → To",
+      5
+    ],
+    [
+      "infinite-dimensional → inﬁnite-dimensional",
+      5
+    ],
+    [
+      "first → ﬁrst",
+      5
+    ],
+    [
+      "which → that",
+      5
+    ],
+    [
+      "al. (2020) → al., 2020)",
+      5
+    ],
+    [
+      "our → the",
+      5
+    ],
+    [
+      "Reﬁnement → Refinement",
+      5
+    ],
+    [
+      "in → of",
+      5
+    ],
+    [
+      "nonlinearities. → activation functions.",
+      5
+    ],
+    [
+      "inﬁnite-dimensional → infinite-dimensional",
+      5
+    ],
+    [
+      "◦ → \u0000",
+      5
+    ],
+    [
+      "Π → ⇧",
+      5
+    ],
+    [
+      "these → the",
+      4
+    ],
+    [
+      "finite → ﬁnite",
+      4
+    ],
+    [
+      "time → time,",
+      4
+    ],
+    [
+      "use → used",
+      4
+    ],
+    [
+      "al., 2017) → al. (2017)",
+      4
+    ],
+    [
+      "that → which",
+      4
+    ],
+    [
+      "as well as → and",
+      4
+    ],
+    [
+      "significantly → signiﬁcantly",
+      4
+    ],
+    [
+      "al. (2019) → al., 2019)",
+      4
+    ]
+  ]
+}

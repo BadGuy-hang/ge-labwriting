@@ -1,0 +1,2124 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head> 
+   <meta name=renderer  content=webkit><!--默认用极速模式-->
+    <meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<TITLE>无机材料学报</TITLE>
+
+
+<script language="javascript" src="https://www.jim.org.cn/js/modelDialog1.js"></script>
+<script language="javascript" src="https://www.jim.org.cn/js/layer2.1/layer.js"></script>
+<script language="javascript" src="https://www.jim.org.cn/js/drag.js"></script>
+<script language="javascript" src="https://www.jim.org.cn/js/store.js"></script>
+<script language="javascript" src="https://www.jim.org.cn/js/download.js"></script>
+<LINK rel=stylesheet type=text/css href="https://www.jim.org.cn/js/manu/lrtk.css">
+<script language="javascript" src="https://www.jim.org.cn/js/manu/manu.js"></script>
+
+<script src="https://www.jim.org.cn/images/1000-324X/js/jquery.min.js"></script>
+<script src="https://www.jim.org.cn/images/1000-324X/js/bootstrap.min.js"></script>
+
+
+<script language="javascript">
+function collectArticle(id) {
+	var url = window.location.href;
+	jQuery.ajax({
+		url: "https://www.jim.org.cn/CN/user/addCollectArticle.do",
+		data: {
+			"articleId": id,
+			"url": url
+		},
+		type: "post",
+		success: function(res) {
+			if (res == "true") {
+				alert("收藏成功！");
+			} else if (res == "false") {
+				alert("您已经收藏过该篇文章啦！");
+			} else if (res.length > 5) {
+				window.location.href = "https://www.jim.org.cn/CN/user/userInfo_cn.jsp?url=" + res;
+			} else {
+				alert("收藏失败！");
+				window.location.reload();
+			}
+		},
+		error: function() {
+			alert("收藏失败！");
+		}
+	});
+}
+
+$(document).ready(function(){
+	$(".figureClass").colorbox({rel:'figureClass', transition:"none", width:"80%", height:"80%"});
+	
+});
+//选中文章  文章块  变色
+function hightlightrowaction(rowid) {
+	var thisrow = $("#"+rowid);
+	if ($(thisrow).hasClass("selectedrow")) {
+		$(thisrow).removeClass("selectedrow");
+		$(thisrow).addClass("noselectrow");
+	} else {
+		$(thisrow).addClass("selectedrow");
+		$(thisrow).removeClass("noselectrow");
+	}
+}
+
+function lsdy2(attachType,articleId,qiKanWangZhi,nian,issn){
+	var pars = "attachType="+attachType+"&id="+articleId;
+		if(attachType == "RICH_HTML"){
+			jQuery.post(qiKanWangZhi+"/CN/article/downloadArticleFileFee.do?" + new Date(), pars, function(data){
+				window.location.href = qiKanWangZhi+"/article/"+nian+"/"+issn+"/"+articleId;
+			});			
+		}else{
+			window.location.href = qiKanWangZhi+"/CN/article/downloadArticleFile.do?attachType="+attachType+"&id="+articleId;	
+		}	
+			$('.layui-layer').hide();
+	$('.layui-layer-shade').hide();
+}
+function getScroll() {
+    var t, l, w, h; 11.     
+    if (document.documentElement && document.documentElement.scrollTop) { 
+        t = document.documentElement.scrollTop; 
+        l = document.documentElement.scrollLeft; 
+        w = document.documentElement.scrollWidth; 
+        h = document.documentElement.scrollHeight; 
+    } else if (document.body) { 
+        t = document.body.scrollTop; 
+        l = document.body.scrollLeft; 
+        w = document.body.scrollWidth; 
+        h = document.body.scrollHeight; 
+    } 
+    return { t: t, l: l, w: w, h: h }; 
+}
+function isready1(){
+	var flag=0;
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			break;
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	var form = document.getElementById("AbstractList");
+	form.action="../article/uniteZhaiYao.do";
+	form.submit();
+}
+function selectall(argu,checkBoxName){
+	var obj = document.getElementsByName(checkBoxName);
+    for(var i= 0;i<obj.length;i++){
+		obj[i].checked = argu.checked;
+        //hightlightrowaction('art'+obj[i].value);
+        var thisrow = $("#art"+obj[i].value);
+        if(obj[i].checked){
+        	if (!$(thisrow).hasClass("selectedrow")) {
+				$(thisrow).addClass("selectedrow");
+				$(thisrow).removeClass("noselectrow");
+			}
+        }else{
+        	if ($(thisrow).hasClass("selectedrow")) {
+				$(thisrow).removeClass("selectedrow");
+				$(thisrow).addClass("noselectrow");
+			}
+        }
+    }
+}
+//文章图片显示隐藏用
+function togthumb() {
+	$(".apwrap").toggleClass("hiden");
+	if($('.apwrap').hasClass('hiden'))
+		$("#thumbtn").attr("src", "https://www.jim.org.cn/images/sele_pic2.png");
+	else
+		$("#thumbtn").attr("src", "https://www.jim.org.cn/images/sele_pic1.png");
+}
+//导出
+function downloadCitations(type){
+	var flag=0;
+	var ids="";
+	var obj = document.getElementsByName('pid');
+	for(var i= 0;i<obj.length;i++){
+		if(obj[i].checked){
+			flag=1;
+			ids+=obj[i].value+",";
+		}
+    }
+	if(flag==0){
+		alert("请选择文章!");
+		return  false;
+	}
+	window.location.href="https://www.jim.org.cn/CN/article/getTxtFiles.do?fileType="+type+"&articleIds="+ids;
+}
+function DrawImage(ImgD,FitWidth,FitHeight){
+	var image=new Image();
+	image.src=ImgD.src;
+	if(image.width>0 && image.height>0){
+		if(image.width/image.height>= FitWidth/FitHeight){
+			if(image.width>FitWidth){
+				ImgD.width=FitWidth;
+				ImgD.height=(image.height*FitWidth)/image.width;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		} else{
+			if(image.height>FitHeight){
+				ImgD.height=FitHeight;
+				ImgD.width=(image.width*FitHeight)/image.height;
+			}else{
+				ImgD.width=image.width;
+				ImgD.height=image.height;
+			}
+		}
+	}
+}
+</SCRIPT>
+<!-- 浮动广告开始-->
+	<SCRIPT type=text/javascript> 
+		 function hidead()
+			{
+				document.getElementById("ad1").style.display="none";
+			}
+		function addEvent(obj,evtType,func,cap){ 
+				cap=cap||false; 
+				if(obj.addEventListener){ 
+					obj.addEventListener(evtType,func,cap); 
+					return true; 
+				}else if(obj.attachEvent)
+				{ 
+					if(cap){ 
+						obj.setCapture(); 
+						return true; 
+					}else{ 
+						return obj.attachEvent("on" + evtType,func); 
+					} 
+				}else{ 
+					return false; 
+				} 
+		} 
+	function getPageScroll(){ 
+		var xScroll,yScroll; 
+		if (self.pageXOffset) { 
+			xScroll = self.pageXOffset; 
+		} else if (document.documentElement && document.documentElement.scrollLeft){ 
+			xScroll = document.documentElement.scrollLeft; 
+		} else if (document.body) { 
+			xScroll = document.body.scrollLeft; 
+		} 
+		if (self.pageYOffset) { 
+			yScroll = self.pageYOffset; 
+		} else if (document.documentElement && document.documentElement.scrollTop){ 
+			yScroll = document.documentElement.scrollTop; 
+		} else if (document.body) { 
+			yScroll = document.body.scrollTop; 
+		} 
+			arrayPageScroll = new Array(xScroll,yScroll); 
+			return arrayPageScroll; 
+	} 
+		function GetPageSize(){ 
+			var xScroll, yScroll; 
+		if (window.innerHeight && window.scrollMaxY) { 
+			xScroll = document.body.scrollWidth; 
+			yScroll = window.innerHeight + window.scrollMaxY; 
+		} else if (document.body.scrollHeight > document.body.offsetHeight){ 
+			xScroll = document.body.scrollWidth; 
+			yScroll = document.body.scrollHeight; 
+		} else { 
+			xScroll = document.body.offsetWidth; 
+			yScroll = document.body.offsetHeight; 
+		} 
+		var windowWidth, windowHeight; 
+		if (self.innerHeight) { 
+			windowWidth = self.innerWidth; 
+			windowHeight = self.innerHeight; 
+		} else if (document.documentElement && document.documentElement.clientHeight) { 
+			windowWidth = document.documentElement.clientWidth; 
+			windowHeight = document.documentElement.clientHeight; 
+		} else if (document.body) { 
+			windowWidth = document.body.clientWidth; 
+			windowHeight = document.body.clientHeight; 
+		} 
+		if(yScroll < windowHeight){ 
+			pageHeight = windowHeight; 
+		} else { 
+			pageHeight = yScroll; 
+		} 
+		if(xScroll < windowWidth){ 
+			pageWidth = windowWidth; 
+		} else { 
+			pageWidth = xScroll; 
+		} 
+			arrayPageSize = new Array(pageWidth,pageHeight,windowWidth,windowHeight) 
+			return arrayPageSize; 
+		} 
+
+		var AdMoveConfig=new Object(); 
+		AdMoveConfig.IsInitialized=false; 
+		AdMoveConfig.ScrollX=0; 
+		AdMoveConfig.ScrollY=0; 
+		AdMoveConfig.MoveWidth=0; 
+		AdMoveConfig.MoveHeight=0; 
+		AdMoveConfig.Resize=function(){ 
+			var winsize=GetPageSize(); 
+			AdMoveConfig.MoveWidth=winsize[2]; 
+			AdMoveConfig.MoveHeight=winsize[3]; 
+			AdMoveConfig.Scroll(); 
+		} 
+		AdMoveConfig.Scroll=function(){ 
+			var winscroll=getPageScroll(); 
+			AdMoveConfig.ScrollX=winscroll[0]; 
+			AdMoveConfig.ScrollY=winscroll[1]; 
+		} 
+		addEvent(window,"resize",AdMoveConfig.Resize); 
+		addEvent(window,"scroll",AdMoveConfig.Scroll); 
+		function AdMove(id){ 
+		if(!AdMoveConfig.IsInitialized){ 
+			AdMoveConfig.Resize(); 
+			AdMoveConfig.IsInitialized=true; 
+		} 
+		var obj=document.getElementById(id); 
+		obj.style.position="absolute"; 
+		var W=AdMoveConfig.MoveWidth-obj.offsetWidth; 
+		var H=AdMoveConfig.MoveHeight-obj.offsetHeight; 
+		var x = W*Math.random(),y = H*Math.random(); 
+		var rad=(Math.random()+1)*Math.PI/6; 
+		var kx=Math.sin(rad),ky=Math.cos(rad); 
+		var dirx = (Math.random()<0.5?1:-1), diry = (Math.random()<0.5?1:-1); 
+		var step = 1; 
+		var interval; 
+		this.SetLocation=function(vx,vy){x=vx;y=vy;} 
+		this.SetDirection=function(vx,vy){dirx=vx;diry=vy;} 
+		obj.CustomMethod=function(){ 
+		obj.style.left = (x + AdMoveConfig.ScrollX) + "px"; 
+		obj.style.top = (y + AdMoveConfig.ScrollY) + "px"; 
+		rad=(Math.random()+1)*Math.PI/6; 
+		W=AdMoveConfig.MoveWidth-obj.offsetWidth; 
+		H=AdMoveConfig.MoveHeight-obj.offsetHeight; 
+		x = x + step*kx*dirx; 
+		if (x < 0){
+			dirx = 1;x = 0;kx=Math.sin(rad);ky=Math.cos(rad);
+		} 
+		if (x > W){
+			dirx = -1;x = W;kx=Math.sin(rad);ky=Math.cos(rad);
+		} 
+		y = y + step*ky*diry; 
+		if (y < 0){
+			diry = 1;y = 0;kx=Math.sin(rad);ky=Math.cos(rad);
+		} 
+		if (y > H){
+			diry = -1;y = H;kx=Math.sin(rad);ky=Math.cos(rad);
+			} 
+		} 
+		this.Run=function(){ 
+			var delay = 10; 
+			interval=setInterval(obj.CustomMethod,delay); 
+			obj.onmouseover=function(){clearInterval(interval);} 
+			obj.onmouseout=function(){interval=setInterval(obj.CustomMethod, delay);} 
+		} 
+	} 
+	</SCRIPT> 
+	<DIV id=ad1 style="Z-INDEX:9999"> 
+			</DIV> 
+	
+	<SCRIPT type=text/javascript> 
+		var ad1=new AdMove("ad1"); 
+		ad1.Run(); 
+				//多组漂浮 
+				//var ad1=new AdMove("ad2"); 
+		//ad2.Run(); 
+	</SCRIPT>	
+<!--漂浮结束-->
+<style type="text/css">
+.black_overlay{
+    display: none;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: #D8D8D8;
+    z-index:1001;
+    -moz-opacity: 0.8;
+    opacity:.80;
+    filter: alpha(opacity=80);
+}
+.waiting_content {
+    display: none;
+    position: absolute;
+    top: 15%;
+    left: 25%;
+    width: 50%;
+    padding: 16px;
+    border: 1px solid orange;
+    background-color: white;
+    z-index:1002;
+    overflow: auto;
+}
+</style>
+</HEAD>
+
+<!--本页所执行的功能已经写入过滤器，但很多vm调用此页，因本此页暂不能删除 -->
+	
+	 
+
+<body>
+<!--头部-->
+<!--网站必引-->
+<link rel="stylesheet" href="https://www.jim.org.cn/images/1000-324X/font/font-awesome.min.css">
+<link href="https://www.jim.org.cn/images/1000-324X/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://www.jim.org.cn/images/1000-324X/css/css.css" />
+<script src='https://tongji.journalreport.cn/mstatistics.service.js' ></script><script>recordAdd('306a39380e87459bb8d74972973fa083')</script>
+<script language="JavaScript" type="text/JavaScript">
+function submitForm(){
+	if(document.getElementById("keyword_value").value==""){
+		alert("请输入检索词！");
+		return false;
+	}
+	var column = 'ALL';
+	var value = document.getElementById("keyword_value").value;
+	var searchSql="(("+value+"["+column+"]) OR "+value+"[Sign])";
+	document.getElementById("querySQL").value=searchSql;
+	document.getElementById("searchForm").submit();
+	
+}
+</script>
+<form id="searchForm" action="https://www.jim.org.cn/CN/article/advancedSearchResult.do" method="post" target="_blank">
+	<input type="hidden" name="searchSQL" id="querySQL"/>
+	<input type="hidden" name="column" id="column"/>
+	<input type="hidden" name="columnValue" id="columnValue"/>
+</form>
+
+
+<section class="navbar-fixed-top">
+    <header class="banner1">
+        <div class="container">
+            <div class="col-md-8 col-sm-12 col-xs-12 hidden-xs logo">
+                <h1> <img src="https://www.jim.org.cn/images/1000-324X/images/logo.png" class="img-responsive" data-bd-imgshare-binded="1"> </h1>
+            </div>
+
+            <div class="col-md-4 col-sm-12 col-xs-12">
+                <div class="issn hidden-sm hidden-xs">
+                    ISSN:1000-324X    CN:31-1363/TQ
+                </div>
+                <div class="sy_search input-group">
+                    <input type="text" name="keyword_value" id="keyword_value" class="form-control" placeholder="请输入检索词...">
+				   <span class="input-group-btn">
+				   <button class="btn2 btn-default" type="button" name="Submit2" onclick="submitForm()"><i class="glyphicon glyphicon-search"></i></button>
+				   </span>
+                    <div class="gjjs pull-right"><a href="https://www.jim.org.cn/CN/article/advancedSearch.do">高级检索</a></div>
+
+                </div>
+                <div class="gjjs tbjs hidden-sm hidden-xs pull-right"><a href="https://www.jim.org.cn/CN/figure/figureSearch.do">图表检索</a></div>
+            </div>
+        </div>
+    </header>
+    <div class="navbar site-nav">
+        <div class="container">
+            <div class="navbar-header">
+                <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target=".navbar-collapse"> <span class="sr-only">导航切换</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+                <a class="navbar-brand visible-xs" href="https://www.jim.org.cn/CN/1000-324X/home.shtml">无机材料学报</a> </div>
+            <div class="navbar-collapse collapse" role="navigation">
+                <ul class="nav navbar-nav">
+                    <li><a href="https://www.jim.org.cn/CN/1000-324X/home.shtml">首页</a></li>
+                    <li><a href="#" data-toggle="dropdown" aria-expanded="true">期刊介绍 <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://www.jim.org.cn/CN/column/column218.shtml">刊物介绍</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/column/column219.shtml">编委会</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/column/column220.shtml">数据库收录</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/column/column221.shtml">影响因子</a></li>
+							<li><a href="https://www.jim.org.cn/CN/column/column231.shtml">青年编委会</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" data-toggle="dropdown" aria-expanded="true">读者中心 <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://www.jim.org.cn/CN/article/showNewArticle.do">最新录用</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/1000-324X/current.shtml">当期目录</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/article/showOldVolumn.do">过刊浏览</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/article/showBrowseTopList.do">阅读排行</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/article/showDownloadTopList.do">下载排行</a></li>
+							<li><a href="https://www.jim.org.cn/CN/column/column229.shtml">征订启事</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" data-toggle="dropdown" aria-expanded="true">作者中心 <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://wjclauthor.manuscriptcloud.com/">作者投稿</a></li>
+                            <!--<li><a href="https://www.jim.org.cn/CN/column/column222.shtml">投稿须知</a></li>-->
+                            <li><a href="https://www.jim.org.cn/CN/column/column223.shtml">作者指南</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/column/column224.shtml">下载中心</a></li>
+							
+							
+                        </ul>
+                    </li>
+                    <li><a href="#" data-toggle="dropdown" aria-expanded="true">审稿中心 <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://wjcleditor.manuscriptcloud.com/">编委登录</a></li>
+                            <li><a href="https://wjclauthor.manuscriptcloud.com/">专家审稿</a></li>
+                            <li><a href="https://wjcleditor.manuscriptcloud.com/">主编办公</a></li>
+                            <li><a href="https://wjcleditor.manuscriptcloud.com/">编辑办公</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" data-toggle="dropdown" aria-expanded="true">精彩推荐 <span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://www.jim.org.cn/CN/article/showSpecialIssues.do">专辑文章</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/article/showHotArticle.do">热点文章</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/subject/listSubject.do">虚拟专题</a></li>
+                            <li><a href="https://www.jim.org.cn/CN/column/column232.shtml">封面文章</a></li>
+                        </ul>
+                    </li>
+					<li><a href="https://www.jim.org.cn/CN/column/column225.shtml">联系方式</a></li>
+                    <li><a href="https://www.jim.org.cn/CN/alert/showAlertInfo.do">Email Alert</a></li>
+                    <li><a href="https://www.jim.org.cn/EN/1000-324X/home.shtml">English</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!--内容-->
+<div class="container whitebg">
+    <div class="row">
+<div class="col-md-9 col-sm-9 col-xs-12">
+            <!--轮播图-->            
+            <div class="border border-radius banner">
+                <div class="j-title"> <span class="pull-left"> 热点文章</span><a href="../article/showHotArticle.do" class="text-muted pull-right more">更多...</a></div>
+                <div style="padding:10px 0;">
+                    <div class="col-md-7 text-center">
+                        <!--轮播图-->
+                        <section class="banner">
+                            <div id="myCarousel" class="carousel slide" data-ride="carousel">
+			 <!--自动播放（data-ride="carousel"）　时间（data-interval="5000"）-->
+    <ol class="carousel-indicators hidden-xs">
+          			 <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+	    			 <li data-target="#myCarousel" data-slide-to="1"></li>
+        			 <li data-target="#myCarousel" data-slide-to="2"></li>
+        
+    </ol>
+			<div class="carousel-inner">
+				
+				 				 						 				                 <div class="item  active"> 
+		                 	<a href="../news/news1.shtml" target="_blank"><img src="../../fileup/1000-324X/NEWS/20190411102903.jpg"></a>
+			                <div class="container">
+								<div class="carousel-caption">
+									<h3>
+										 SCIE，EI，CSA，Scopus收录期刊
+									</h3>
+								</div>
+							</div>
+			                      
+			            </div>
+		       			 		       			 				 				       			 				 				       			 		       			 
+                                       		  		                    	                    <div class="item"> 
+	                  		<a href="../news/news2.shtml" target="_blank"><img src="../../fileup/1000-324X/NEWS/20190411102621.jpg"></a>
+			                <div class="container">
+								<div class="carousel-caption">
+									<h3>
+									  百强报刊、精品科技期刊<br><br>材料综合类期刊分级T1区
+									</h3>
+		
+									
+								</div>
+							</div>
+	                    </div>
+	                    	                    	                    <div class="item"> 
+	                  		<a href="../news/news3.shtml" target="_blank"><img src="../../fileup/1000-324X/NEWS/20190411102640.jpg"></a>
+			                <div class="container">
+								<div class="carousel-caption">
+									<h3>
+									 中国国际影响力优秀学术期刊
+									</h3>
+		
+									
+								</div>
+							</div>
+	                    </div>
+	                    	                    	                    
+				
+				
+			</div>
+			<a class="left carousel-control" href="#myCarousel" data-slide="prev"><span class="glyphicon glyphicon-chevron-left">
+			</span></a><a class="right carousel-control" href="#myCarousel" data-slide="next"><span
+				class="glyphicon glyphicon-chevron-right"></span></a>
+</div>
+
+
+
+                        </section>
+                        <!--轮播图-->
+                    </div>
+                    <div class="col-md-5" style="padding-right:0;">
+                        <div class="xinwen news" style="padding: 0">
+                            <ul>
+                                
+
+
+
+
+
+
+
+
+
+
+
+ 
+  
+	 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250449" target="_blank">脉冲激光沉积制备卤化物钙钛矿薄膜研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250397" target="_blank">叠层量子点发光二极管的研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250304" target="_blank">机械球磨法调控硅基负极材料结构与性能的研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250123" target="_blank">固体氧化物电池直孔电极结构的制备技术与性能研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250081" target="_blank">3C-SiC晶体制备研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250148" target="_blank">面向辐射探测应用的零维金属卤化物闪烁体研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20250094" target="_blank">CVD金刚石膜应力的产生、抑制、应用及测量</a>
+											  
+                       
+        		   </li>
+		            		             
+ 
+                                 
+		             <li>
+                        
+						  
+							<a href="../10.15541/jim20240525" target="_blank">高价态离子掺杂铌酸锂晶体光折变性能的研究进展</a>
+											  
+                       
+        		   </li>
+		            		             
+
+ 
+        
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!--封面及介绍END-->
+            </div>
+            <!--轮播图-->
+            <ul id="myTabs" class="nav nav-tabs aside home-biaoqiannav" role="tablist">
+                <li role="presentation" class="active"><a href="#zxly" role="tab" data-toggle="tab" aria-controls="ydph" aria-expanded="false" class="bgfff">最新录用</a></li>
+                <li role="presentation" ><a href="#byph" role="tab" data-toggle="tab" aria-controls="yyph" aria-expanded="false" class="bgfff">下载排行</a></li>
+            </ul>
+            <div id="myTabContent" class="tab-content home-biaoqian overflow1" style="margin-bottom: 20px;">
+                <!--最新录用-->
+                <div  class="tab-pane fade active in" id="zxly">
+                    
+
+
+
+
+
+
+
+
+
+<ul class="article-list">
+
+
+
+		<li>
+		  <div class="article-tit">
+		     
+		       
+					<a href="../10.15541/jim20260369" target="_blank" class="txt_biaoti_cn">Er<sup>3+</sup>/Pr<sup>3+</sup>共掺YSGG多晶浓度优化：制备、结构与光谱性能研究</a>
+				  
+		</div>
+		</li>
+		
+		<li><div class="abs_zuozhe">唐子豪, 孙敦陆, 张会丽, 权聪, 董昆鹏, 李泓沅, 豆世纪, 程毛杰</div></li>
+		
+		<li>
+		<div class="authorList">
+		doi:<a href="https://doi.org/10.15541/jim20260369" target="_blank">10.15541/jim20260369</a> 							                  			
+		
+		</div>
+		</li>	
+
+		<li>
+		  <div class="article-tit">
+		     
+		       
+					<a href="../10.15541/jim20260373" target="_blank" class="txt_biaoti_cn">从六方到立方：Ta掺杂诱导BaCoO<sub>3</sub>结构相变及抗CO<sub>2</sub>毒化研究</a>
+				  
+		</div>
+		</li>
+		
+		<li><div class="abs_zuozhe">郝鸿儒, 陈永涛, 王长虹, 徐玲玲, 吕喆, 魏波</div></li>
+		
+		<li>
+		<div class="authorList">
+		doi:<a href="https://doi.org/10.15541/jim20260373" target="_blank">10.15541/jim20260373</a> 							                  			
+		
+		</div>
+		</li>	
+
+		<li>
+		  <div class="article-tit">
+		     
+		       
+					<a href="../10.15541/jim20260395" target="_blank" class="txt_biaoti_cn">高Y<sub>2</sub>O<sub>3</sub>含量多组分Y<sub>2</sub>O<sub>3</sub>-Al<sub>2</sub>O<sub>3</sub>-SiO<sub>2</sub>系玻璃的表面析晶行为研究</a>
+				  
+		</div>
+		</li>
+		
+		<li><div class="abs_zuozhe">李石磊, 朱钦塨, 任海深, 熊德华, 谢俊, 林慧兴</div></li>
+		
+		<li>
+		<div class="authorList">
+		doi:<a href="https://doi.org/10.15541/jim20260395" target="_blank">10.15541/jim20260395</a> 							                  			
+		
+		</div>
+		</li>	
+
+ 	
+</ul>
+
+
+
+
+                    
+                    <div class="text-right"><a href="../article/showNewArticle.do">更多&gt;&gt;</a>&nbsp;&nbsp;&nbsp;</div>
+                </div>
+                <!--被引排行-->
+                <div role="tabpanel" class="tab-pane fade" id="byph">
+                     
+
+
+
+
+
+
+
+
+
+<ul class="article-list">     						
+	
+
+
+		<li>
+		  <div class="article-tit">
+                  		
+							<a href="../10.15541/jim20150487" target="_blank" class="txt_biaoti">表面活性剂对羟基磷灰石纤维形貌的影响</a>
+						 
+		</div>
+		</li>
+		
+		<li><div class="abs_zuozhe">齐美丽, 亓 佳, 肖桂勇, 吕宇鹏</div></li>
+		
+		<li><div class="authorList">
+		doi:<a href="https://doi.org/10.15541/jim20150487" target="_blank">10.15541/jim20150487</a> 							                  			
+		
+		　　CSRT:<a href="https://csrt.cn/32189.14.10.15541/jim20150487" target="_blank">32189.14.10.15541/jim20150487</a>							                  			
+		
+		</div>
+		</li>	
+
+		<li>
+		  <div class="article-tit">
+                  		
+							<a href="../Y2005/V20/I6/1457" target="_blank" class="txt_biaoti">不同层次界面对C/C复合材料断裂行为的影响</a>
+						 
+		</div>
+		</li>
+		
+		<li><div class="abs_zuozhe">孙万昌,李贺军,卢锦花,白瑞成,黄勇</div></li>
+		
+		<li><div class="authorList">
+		</div>
+		</li>	
+
+		<li>
+		  <div class="article-tit">
+                  		
+							<a href="../10.15541/jim20150641" target="_blank" class="txt_biaoti">石墨烯谐振特性研究进展</a>
+						 
+		</div>
+		</li>
+		
+		<li><div class="abs_zuozhe">邢维巍, 张晨霄, 樊尚春, 李 成</div></li>
+		
+		<li><div class="authorList">
+		doi:<a href="https://doi.org/10.15541/jim20150641" target="_blank">10.15541/jim20150641</a> 							                  			
+		
+		　　CSRT:<a href="https://csrt.cn/32189.14.10.15541/jim20150641" target="_blank">32189.14.10.15541/jim20150641</a>							                  			
+		
+		</div>
+		</li>	
+
+
+</ul>
+							    
+                    <div class="text-right"><a href="../article/showDownloadTopList.do">更多&gt;&gt;</a>&nbsp;&nbsp;&nbsp;</div>
+                </div>
+            </div>
+
+            <ul class="nav nav-tabs aside home-biaoqiannav" role="tablist">
+                <li role="presentation" class="active"><a href="#dqml" id="dqml-tab" role="tab" data-toggle="tab" aria-controls="dqml" aria-expanded="true" class="bgfff">当期目录</a></li>
+            </ul>
+            <div class="tab-content home-biaoqian overflow1">                    
+                 <div class="btn-box"> 
+                        <span class="date">  2026年  第11期
+                           　刊出日期：2026-11-20 </span> <span class="pre-btn">
+					    <a  href='../volumn/volumn_11584.shtml'>上一期</a>						&nbsp;&nbsp;
+						 					   </span>	   
+	              </div>
+
+              <a href="#综述" style="display:none;">综述</a>　
+<a href="#研究论文" style="display:none;">研究论文</a>　
+<a href="#数据论文" style="display:none;">数据论文</a>　
+<a href="#研究快报" style="display:none;">研究快报</a>　
+
+
+<FORM id="AbstractList" action="../article/uniteZhaiYao.do" method=post target=_blank>
+<TABLE border=0 cellSpacing=0 cellPadding=0 width="100%">
+<TR>
+<TD align=left>
+
+<div class="overflow2">
+<DIV class=articlesectionlisting>
+<a name="综述" style="margin-top:-40px;position: absolute"></a>
+<DIV class=dbt_header_cn>综述</DIV>
+</DIV>
+
+<DIV id='art15413' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15413' class=article_checkbox onclick="hightlightrowaction('art15413')" value='15413' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15413'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260020" class="txt_biaoti_cn">近红外长余辉发光纳米探针在肿瘤诊疗中的研究进展</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">朱雅琪, 李超, 陈天赐, 刘芷言, 陈怡菲, 王浩良</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260020" target="_blank">10.15541/jim20260020</a></span>					<br>
+<span>2026 Vol. 41 (11): 1541&#x96;1562</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15413').style.display=='block') document.getElementById('Abstract15413').style.display='none'; else document.getElementById('Abstract15413').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+316</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15413','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1541.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+12</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15413','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(28370KB)( <span style="color:red">
+
+
+
+
+184
+
+</span> )
+					
+							
+	
+		<div id="Abstract15413" class="white_content">
+			<p id="p00010">近红外长余辉发光纳米探针(Near-infrared Persistent Luminescence Nanoprobes, NIR-PLNPs)凭借独特的延迟发光特性, 可有效避免生物自荧光干扰, 显著提升成像信噪比与组织穿透深度, 成为肿瘤诊疗一体化领域的研究热点。通过材料设计与表面功能化, 可特异性识别肿瘤, 同时构建多功能纳米平台, 实现高对比度成像引导手术切除术, 以及对肿瘤的精准协同治疗。本文系统梳理了NIR-PLNPs的可控合成策略及成像应用。相比于以往综述, 本文重点针对其在肿瘤成像引导的精准手术切除、智能药物控释、光动力治疗及光热治疗等领域的最新研究进展进行归纳讨论, 提出了当前临床转化面临的生物安全性、余辉性能优化等关键瓶颈问题, 并展望了未来的发展方向, 旨在为NIR-PLNPs的临床转化提供系统性参考。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1778234444838-1243843732_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1778234444838-1243843732_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15441' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15441' class=article_checkbox onclick="hightlightrowaction('art15441')" value='15441' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15441'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260064" class="txt_biaoti_cn">高温电磁波吸收材料及其多功能一体化研究进展</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">王伟超, 汪刘应, 刘顾, 黄洁, 谷麒, 葛超群, 吴仁兵</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260064" target="_blank">10.15541/jim20260064</a></span>					<br>
+<span>2026 Vol. 41 (11): 1563&#x96;1578</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15441').style.display=='block') document.getElementById('Abstract15441').style.display='none'; else document.getElementById('Abstract15441').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+506</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15441','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1563.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+14</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15441','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(15881KB)( <span style="color:red">
+
+
+
+
+370
+
+</span> )
+					
+							
+	
+		<div id="Abstract15441" class="white_content">
+			<p id="p00020">电磁波吸收材料蓬勃发展刺激了其在不同领域的应用与功能集成。然而, 在变温服役环境下, 温度维度的引入使得现有电磁波吸收材料的类型与设计范式面临严重挑战。开发面向极端高温与变温环境的新型高温吸波材料、形成宽温域电磁波吸收材料的设计范式、提出高温电磁波吸收材料的多功能集成方法, 对于电磁波吸收材料在航空航天、隐身技术和先进电子技术等领域的应用具有重要意义。本文基于高温电磁波吸收材料近年来的研究成果, 梳理和综述了高温电磁波吸收材料的分类, 分析了各类材料面向变温环境时所存在的优缺点, 讨论了材料的设计策略、性能优化机制以及存在的应用挑战。进而针对高温电磁波吸收材料长期面临的服役温域狭窄的难题, 总结与归纳了温度不敏感型高温吸波材料的设计方法。最后, 基于电磁波吸收材料多功能一体化趋势, 探讨了高温吸波材料实现多功能一体化的途径与应用前景。本文通过聚焦与厘清上述高温电磁波吸收材料所面临的关键问题及其研究方向, 以期为高温电磁波吸收材料的进一步开发和应用提供参考。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1781764265680-903794057_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1781764265680-903794057_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+<DIV class=articlesectionlisting>
+<a name="研究论文" style="margin-top:-40px;position: absolute"></a>
+<DIV class=dbt_header_cn>研究论文</DIV>
+</DIV>
+
+<DIV id='art15392' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15392' class=article_checkbox onclick="hightlightrowaction('art15392')" value='15392' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15392'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260036" class="txt_biaoti_cn">耐高温低热导Al<sub>2</sub>O<sub>3</sub>-SiO<sub>2</sub>-Cr<sub>2</sub>O<sub>3</sub>气凝胶隔热复合材料的制备和性能研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">徐凛, 姜勇刚, 冯军宗, 胡艺洁, 冯坚</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260036" target="_blank">10.15541/jim20260036</a></span>					<br>
+<span>2026 Vol. 41 (11): 1579&#x96;1586</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15392').style.display=='block') document.getElementById('Abstract15392').style.display='none'; else document.getElementById('Abstract15392').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+332</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15392','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1579.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+6</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15392','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(4793KB)( <span style="color:red">
+
+
+
+
+205
+
+</span> )
+					
+							
+	
+		<div id="Abstract15392" class="white_content">
+			<p id="p00015">辐射传热对Al<sub>2</sub>O<sub>3</sub>-SiO<sub>2</sub>气凝胶隔热复合材料高温隔热性能影响显著。为了降低其高温热导率, 本研究采用液相先驱体引入红外遮光剂, 以仲丁醇铝、正硅酸乙酯和九水合硝酸铬为前驱体, 经溶胶-凝胶和乙醇超临界干燥工艺, 将具有良好红外遮光功能的Cr<sub>2</sub>O<sub>3</sub>引入Al<sub>2</sub>O<sub>3</sub>-SiO<sub>2</sub>气凝胶隔热复合材料(ASF), 制备出兼具优异耐温性能和隔热性能的Al<sub>2</sub>O<sub>3</sub>-SiO<sub>2</sub>-Cr<sub>2</sub>O<sub>3</sub>气凝胶隔热复合材料(ASCF)。系统研究了热处理温度对ASCF微观结构、物相组成、热稳定性及隔热性能的影响规律。结果表明, 引入Cr<sub>2</sub>O<sub>3</sub>后, ASCF不仅保持优异的耐温性能, 还具有较低的高温热导率, 其1100 ℃热导率仅为0.050 W/(m&#x000B7;K), 较ASF (0.072 W/(m&#x000B7;K))大幅降低30.6%; 经800~1100 ℃热处理后, ASCF高温热导率基本不衰减(1100 ℃热导率在0.052~0.055 W/(m&#x000B7;K)范围), 表现出优异的隔热性能, 在7次1000 ℃/3300 s石英灯红外辐射加热测试中, 材料冷面温升曲线近似重合, 实验结束时冷面温度仅为326~358 ℃, 且材料宏观形貌保持完整, 无明显变形、开裂、收缩, 展现出优异的可重复使用性能。本研究为气凝胶隔热复合材料的低热导率提供了新的研究思路。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1775200171305-1447595239_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1775200171305-1447595239_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15428' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15428' class=article_checkbox onclick="hightlightrowaction('art15428')" value='15428' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15428'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260040" class="txt_biaoti_cn">ZIF-67衍生LDHs中空结构复合硅负极储锂性能研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">秦宗步, 石文华, 王林东, 王瑞晴, 胡执一, 李昱</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260040" target="_blank">10.15541/jim20260040</a></span>					<br>
+<span>2026 Vol. 41 (11): 1587&#x96;1596</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15428').style.display=='block') document.getElementById('Abstract15428').style.display='none'; else document.getElementById('Abstract15428').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+369</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15428','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1587.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+4</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15428','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(7461KB)( <span style="color:red">
+
+
+
+
+210
+
+</span> )
+					
+							
+	
+		<div id="Abstract15428" class="white_content">
+			<p id="p00005">硅(Si)基锂离子电池负极材料具有理论比容量高(4200 mAh&#x000B7;g<sup>-1</sup>)、工作电位低、储量丰富及环境友好等优势。然而, 硅材料在嵌锂过程中会发生约400%的体积膨胀, 易导致电极开裂和粉化。鉴于此, 本研究提出一种蚀刻-掺杂-重构策略, 以钴基沸石咪唑酯骨架材料(ZIF-67)为自牺牲模板合成钴铁层状双金属氢氧化物(LDHs), 成功制备了具有中空结构的复合硅基负极材料(Si@CoFeO<i><sub>x</sub></i>)。制备的半电池在1 A&#x000B7;g<sup>-1</sup>电流密度下循环600圈后, 仍保持952.6 mAh&#x000B7;g<sup>-1</sup>的可逆比容量; 在2 A&#x000B7;g<sup>-1</sup>大电流下循环400圈后, 比容量仍达427.7 mAh&#x000B7;g<sup>-1</sup>, 这主要源于其中空结构有效缓冲了硅纳米颗粒在循环过程中的体积变化。本研究为高性能锂离子电池硅基负极材料的结构设计提供了借鉴。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895603928-1439406613_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895603928-1439406613_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15425' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15425' class=article_checkbox onclick="hightlightrowaction('art15425')" value='15425' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15425'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260098" class="txt_biaoti_cn">固体氧化物电池阻隔层致密化对电池性能提升的作用机制</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">徐毅飞, 王子恒, 李永鑫, 李文怀, 王习习, 周川, 周嵬</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260098" target="_blank">10.15541/jim20260098</a></span>					<br>
+<span>2026 Vol. 41 (11): 1597&#x96;1605</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15425').style.display=='block') document.getElementById('Abstract15425').style.display='none'; else document.getElementById('Abstract15425').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+279</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15425','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1597.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+6</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15425','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(3376KB)( <span style="color:red">
+
+
+
+
+155
+
+</span> )
+					
+							
+	
+		<div id="Abstract15425" class="white_content">
+			<p id="p00015">固体氧化物电池(SOCs)是一种高效的清洁能源技术, 在能源转换与氢能制备中具有重要应用前景。然而, 在SOCs的制备和运行过程中易发生有害的界面相反应, 特别是在Y<sub>0.16</sub>Zr<sub>0.84</sub>O<sub>2-</sub><i><sub>&#x003B4;</sub></i> (YSZ)电解质和SrCo<sub>0.8</sub>Nb<sub>0.1</sub>Ta<sub>0.1</sub>O<sub>3-</sub><i><sub>&#x003B4;</sub></i> (SCNT)等锶钴基氧电极组成的电池中, Sr迁移至电解质界面生成的SrZrO<sub>3</sub>等高电阻相严重制约了电池的性能。本研究采用磁控溅射技术在YSZ电解质上制备超薄致密的Gd<sub>0.1</sub>Ce<sub>0.9</sub>O<sub>2-</sub><i><sub>&#x003B4;</sub></i> (GDC)阻隔层, 系统研究了工艺条件对其微观结构及性能的影响。结果表明, 优化后磁控溅射法制备的GDC阻隔层厚度仅约为0.5 &#x003BC;m, 结构致密且界面结合良好。与传统的丝网印刷法(~5 &#x003BC;m)和喷涂法(~8 &#x003BC;m)相比, 厚度显著降低, 致密性明显提高。基于该磁控溅射GDC阻隔层的电池在750 ℃燃料电池模式下的最大功率密度达1.762 W&#x000B7;cm<sup>-2</sup>, 在1.3 V电解电压下的电流密度高达1.921 A&#x000B7;cm<sup>-2</sup>, 性能显著优于基于丝网印刷法与喷涂法制备的含GDC阻隔层的电池。电化学阻抗分析表明, 致密化GDC层有效降低了界面阻抗, 优化了氧离子传输。本研究阐明了GDC阻隔层致密化对SOCs性能提升的作用机制, 为高性能阻隔层的设计与制备提供了理论依据和技术途径。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159585488-1750927067_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159585488-1750927067_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15422' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15422' class=article_checkbox onclick="hightlightrowaction('art15422')" value='15422' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15422'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260073" class="txt_biaoti_cn">玉米秸秆担载CoNi合金催化氨硼烷制氢性能的研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">宋立之, 伍明, 刘鹏飞, 韩冬, 宋二红</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260073" target="_blank">10.15541/jim20260073</a></span>					<br>
+<span>2026 Vol. 41 (11): 1606&#x96;1614</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15422').style.display=='block') document.getElementById('Abstract15422').style.display='none'; else document.getElementById('Abstract15422').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+294</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15422','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1606.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+2</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15422','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(2268KB)( <span style="color:red">
+
+
+
+
+166
+
+</span> )
+					
+							
+	
+		<div id="Abstract15422" class="white_content">
+			<p id="p00015">氨硼烷(NH<sub>3</sub>BH<sub>3</sub>, AB)是一种固态储氢材料, 开发高效、低成本且稳定催化AB分解制氢的催化剂是其工业化应用的关键。本研究采用初加工粉末玉米秸秆(Corn straw)作为载体, 通过NaBH<sub>4</sub>还原制备玉米秸秆担载CoNi合金催化剂(Co<sub>0.75</sub>Ni<sub>0.25</sub>/CS-y, y=1, 5, 10, 20, 40)。室温条件下Co<sub>0.75</sub>Ni<sub>0.25</sub>/CS-y具有高效催化AB水解制氢活性, 最优样品Co<sub>0.75</sub>Ni<sub>0.25</sub>/CS-20的催化性能优于纯Co、纯Ni和Co<sub>0.75</sub>Ni<sub>0.25</sub>合金。玉米秸秆对Co<sub>0.75</sub>Ni<sub>0.25</sub>合金具有很好的分散和固定作用, 并且Co和Ni原子之间的相互作用促进了催化活性的提升。Co<sub>0.75</sub>Ni<sub>0.25</sub>/CS-20催化AB制氢的平均转换频率(TOF)为7.77 <inline-formula>$\mathrm&#x0007B;mol&#x0007D;_&#x0007B;\mathrm&#x0007B;H&#x0007D;_&#x0007B;2&#x0007D;&#x0007D; \cdot \mathrm&#x0007B;~mol&#x0007D;_&#x0007B;\text &#x0007B;cat. &#x0007D;&#x0007D;^&#x0007B;-1&#x0007D; \cdot \mathrm&#x0007B;~min&#x0007D;^&#x0007B;-1&#x0007D;$</inline-formula>, 活化能(E<sub>a</sub>)为20.17 kJ/mol。此外, Co<sub>0.75</sub>Ni<sub>0.25</sub>/CS-20催化AB水解制氢具有优异的稳定性, 第6次循环催化剂的产率和活性分别为初次反应的100%和82.3%, 性能优于多数已报道的非贵金属催化剂, 甚至优于部分已报道的贵金属催化剂。本研究还为非贵金属催化剂的设计提供了新思路, 也为生物质材料的高值化利用指明了新方向。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159582306-1497264733_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159582306-1497264733_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15433' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15433' class=article_checkbox onclick="hightlightrowaction('art15433')" value='15433' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15433'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260090" class="txt_biaoti_cn">钴钼共掺杂构筑CoMoNiS<i><sub>x</sub></i>/NF用于高效硫氧化反应</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">王浩, 李光兰, 张雅静, 肖永厚</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260090" target="_blank">10.15541/jim20260090</a></span>					<br>
+<span>2026 Vol. 41 (11): 1615&#x96;1622</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15433').style.display=='block') document.getElementById('Abstract15433').style.display='none'; else document.getElementById('Abstract15433').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+363</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15433','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1615.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+4</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15433','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(3796KB)( <span style="color:red">
+
+
+
+
+229
+
+</span> )
+					
+							
+	
+		<div id="Abstract15433" class="white_content">
+			<p id="p00015">将高能耗的析氧反应替换为热力学更有利的硫氧化反应(Sulfide Oxidation Reaction, SOR), 是实现节能制氢并协同回收高附加值硫产品的有效策略。但阳极表面不可控的固态硫沉积易钝化活性位点和阻滞反应动力学, 严重影响催化剂稳定性。本研究采用两步水热法在泡沫镍(NF)上制备了具有独特“无定形-微晶”异质结构的钴钼共掺杂镍基硫化物电催化剂(CoMoNiS<i><sub>x</sub></i>/NF)。得益于原位构建的CoMoO<sub>4</sub>/硫化物亲水界面与丰富的S<sub>2</sub><sup>2-</sup>缺陷位点, 该催化剂展现出优异的SOR性能, 仅需0.28 V (<i>vs</i>. RHE)的超低过电位即可驱动100 mA&#x000B7;cm<sup>-2</sup>的电流密度, 并稳定运行超过300 h。在碱性环境下, SOR过程中原位生成的多硫化物可溶解于电解液体系, 显著抑制了固态硫在电极表面的沉积, 避免了电极钝化。此外, 组装的SOR||HER双电极电解槽仅需约1.0 V的槽压即可达到100 mA&#x000B7;cm<sup>-2</sup>, 制氢法拉第效率高达98.6%。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895618850-2093624039_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895618850-2093624039_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15431' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15431' class=article_checkbox onclick="hightlightrowaction('art15431')" value='15431' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15431'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260065" class="txt_biaoti_cn">CuCoNiCeMn高熵氧化物的制备及烧结烟气CO催化氧化性能</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">刘健, 安伟佳, 高勤, 李建华, 杨宗翔, 王骁, 梁英华, 葛佳琪, 崔文权</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260065" target="_blank">10.15541/jim20260065</a></span>					<br>
+<span>2026 Vol. 41 (11): 1623&#x96;1630</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15431').style.display=='block') document.getElementById('Abstract15431').style.display='none'; else document.getElementById('Abstract15431').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+279</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15431','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1623.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+8</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15431','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(3127KB)( <span style="color:red">
+
+
+
+
+153
+
+</span> )
+					
+							
+	
+		<div id="Abstract15431" class="white_content">
+			<p id="p00020">钢铁烧结工序是工业CO排放的主要来源, 具有风量大、组分复杂、波动范围广等特点, 治理难度较高。针对上述问题, 本研究利用高熵氧化物(HEO)中多组分的协同效应, 围绕制备工艺优化开展系统研究, 探讨了高熵合金氧化物对CO催化氧化性能的影响规律, 考察了其抗水、抗硫性能, 并提出了其在CO催化氧化过程中的作用机制。结果表明, 采用溶胶-凝胶法制备的催化剂具有丰富的多价态金属离子及氧空位, 在160 ℃、空速48000 mL&#x000B7;g<sup>-1</sup>&#x000B7;h<sup>-1</sup>条件下CO转化率达到95%以上, 低温活性(CO转化率达到50%时的温度<i>T</i><sub>50</sub>为101 ℃)显著优于共沉淀法和水热法, 并详细讨论了制备参数(柠檬酸比例、溶液pH、煅烧温度)等对CO催化氧化性能的影响规律。表征结果证实, 多价态金属离子之间的电子转移与氧空位的协同作用是提升催化活性的关键。该催化剂在10%(体积分数)H<sub>2</sub>O环境中仍保持98%的CO转化率, 并在280 ℃、72000 mL&#x000B7;g<sup>-1</sup>&#x000B7;h<sup>-1</sup>空速下稳定运行24 h, 展现出优异的抗水性与热稳定性, 推测其催化氧化CO遵循Mars-van Krevelen (MvK)机制。本研究揭示了HEO中多金属价态协同、晶格氧与吸附氧共存及氧空位主导的反应机理, 为设计低成本、高性能的非贵金属CO催化氧化催化剂提供了新的理论与实验依据。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895617026-633639519_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895617026-633639519_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15411' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15411' class=article_checkbox onclick="hightlightrowaction('art15411')" value='15411' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15411'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260004" class="txt_biaoti_cn">锰掺杂磷酸钙纳米团簇多级结构的构建及性能研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">陈俊锐, 汤新丽, 曹妩青, 韩颖超</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260004" target="_blank">10.15541/jim20260004</a></span>					<br>
+<span>2026 Vol. 41 (11): 1631&#x96;1639</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15411').style.display=='block') document.getElementById('Abstract15411').style.display='none'; else document.getElementById('Abstract15411').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+367</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15411','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1631.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+2</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15411','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(4933KB)( <span style="color:red">
+
+
+
+
+176
+
+</span> )
+					
+							
+	
+		<div id="Abstract15411" class="white_content">
+			<p id="p00010">锰(Mn)因其多价态特性在抗肿瘤和促成骨等生物医学领域应用广泛, 在肿瘤治疗中仍面临着催化与光热性能难以协同提升的挑战。本研究以(2.50±0.64) nm的锰掺杂磷酸钙纳米团簇(Mn:nCaP)为结构单元, 采用赖氨酸(Lys)偶联及pH调控策略构建纳米团簇多级结构聚集体(Mn:nCaP@Lys), 探究多级结构化对Mn:nCaP光热转换和催化性能的影响, 以期优化Mn的生物学效应。实验结果表明, 采用1-乙基-(3-二甲基氨基丙基)碳二亚胺盐酸盐/<i>N</i>-羟基琥珀酰亚胺(0.09 mol/L)介导的Lys (0.04 mol/L)偶联反应, 通过调控pH (7.0~11.0)成功构建了系列尺度的Mn:nCaP@Lys; 随着pH从7.0增加到11.0, 实现了Mn:nCaP@Lys尺寸从(57.27±7.83) nm至(95.70±14.16) nm的可控调节。与Mn:nCaP相比, Mn:nCaP@Lys在4 h内展现出更高的催化活性, pH 9.0条件下催化活性达到最强。多级结构在pH 9.0条件下保留了良好的升温能力, 但在pH 10.0、11.0条件下升温能力弱于单体。Mn:nCaP@Lys具有良好的生物安全性, 与Mn:nCaP相比展现出增强的肿瘤细胞抑制效果以及化疗增敏效应。本研究为优化Mn的生物学效应提供了一种有效的技术方案, 有助于推动Mn在生物医学领域的应用。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1778234432438-1945390309_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1778234432438-1945390309_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15430' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15430' class=article_checkbox onclick="hightlightrowaction('art15430')" value='15430' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15430'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260062" class="txt_biaoti_cn">中空花状Cu-Co/ZnFeO<i><sub>x</sub></i>催化二氧化碳加氢合成乙醇</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">张强, 卓懋, 查飞, 孟文亮, 田海锋, 唐小华, 郭效军</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260062" target="_blank">10.15541/jim20260062</a></span>					<br>
+<span>2026 Vol. 41 (11): 1640&#x96;1648</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15430').style.display=='block') document.getElementById('Abstract15430').style.display='none'; else document.getElementById('Abstract15430').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+299</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15430','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1640.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+2</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15430','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(2548KB)( <span style="color:red">
+
+
+
+
+138
+
+</span> )
+					
+							
+	
+		<div id="Abstract15430" class="white_content">
+			<p id="p00015">CO<sub>2</sub>加氢制乙醇具有实现碳中和与解决能源危机的双重效应, 但其复杂的多步反应机制对催化剂设计提出了严格要求。传统双金属催化剂存在活性组分易团聚, 致密颗粒结构导致比表面积小及界面调控能力弱等问题。本研究采用溶剂热法制备了中空花状Cu-Co双金属, 与ZnFeO<i><sub>x</sub></i>机械混合, 开发了Cu-Co/ZnFeO<i><sub>x</sub></i>复合催化剂。Cu-Co/ZnFeO<i><sub>x</sub></i>具有分级中空结构、丰富的介孔网络以及较大的比表面积。在H<sub>2</sub> : CO<sub>2</sub>=3 : 1(体积比)、空速GHSV=12000 mL/(g<sub>cat</sub>&#x000B7;h)、300 ℃和1.5 MPa的反应条件下, 与Cu-Co相比, Cu-Co/ZnFeO<i><sub>x</sub></i>的CO<sub>2</sub>转化率由16.9%提高至21.4%, 高碳醇(C<sub>2&#x0002B;</sub>OH)选择性由17.0%提高至26.7%, 乙醇在C<sub>2&#x0002B;</sub>OH中的选择性为61.8%。中空花状的Cu-Co骨架提供了高效的传质通道和丰富的H<sub>2</sub>活化位点, ZnFeO<i><sub>x</sub></i>增强了CO<sub>2</sub>吸附与活化能力, Cu-Co和ZnFeO<i><sub>x</sub></i>之间形成强电子耦合, 协同促进H<sub>2</sub>解离和CO<sub>2</sub>活化, 其内在电子协同机制表明Cu-Co双金属与ZnFeO<i><sub>x</sub></i>间存在强金属-载体相互作用。这种协同效应促进了中间体(CH<i><sub>x</sub></i>*)的生成与C-C偶联, 有利于关键中间体CH<sub>3</sub>CO*和CH<sub>3</sub>CH<sub>2</sub>O*的形成与稳定, 从而促进乙醇的生成。本研究为设计高效、稳定、低成本的CO<sub>2</sub>加氢转化催化剂提供了参考。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895616108-1545362534_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895616108-1545362534_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15429' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15429' class=article_checkbox onclick="hightlightrowaction('art15429')" value='15429' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15429'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260056" class="txt_biaoti_cn">脱油硅藻土改性及其对甲基紫的吸附性能</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">崔萌萌, 李小燕</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260056" target="_blank">10.15541/jim20260056</a></span>					<br>
+<span>2026 Vol. 41 (11): 1649&#x96;1657</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15429').style.display=='block') document.getElementById('Abstract15429').style.display='none'; else document.getElementById('Abstract15429').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+271</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15429','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1649.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+4</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15429','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(4599KB)( <span style="color:red">
+
+
+
+
+126
+
+</span> )
+					
+							
+	
+		<div id="Abstract15429" class="white_content">
+			<p id="p00015">在铝加工过程中使用硅藻土过滤轧制油后会得到含油硅藻土, 采用热脱附技术回收油的同时会产生脱油硅藻土。为了减少填埋和二次环境污染, 需对脱油硅藻土进行资源化利用。本研究采用两种方法对脱油硅藻土进行改性, 分析表面官能团、元素形态、孔结构、微观结构等变化; 开展改性脱油硅藻土对模拟染料废水中甲基紫的吸附实验, 研究吸附动力学和热力学, 并探讨吸附机理; 通过与硅藻土样品的对比, 探索利用脱油硅藻土制备硅藻土助滤剂及在染料废水处理中应用的可行性。结果表明, 煅烧改性的最佳温度为900 ℃, 所制备材料具备高渗透率, 且SiO<sub>2</sub>含量达到I级硅藻土助滤剂要求。与煅烧改性脱油硅藻土相比, 铁改性脱油硅藻土结晶度提高, 晶格氧增多, 表面Si-OH和Fe<sup>3&#x0002B;</sup>/Fe<sup>2&#x0002B;</sup>比值增加, 比表面积增大; 七次循环使用后铁改性脱油硅藻土对废水中甲基紫去除率为82.11%, 远高于900 ℃煅烧改性脱油硅藻土的58.34%; 其较佳的吸附效果主要与铁负载后引入新表面、微孔填充以及构建新孔隙有关。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895615149-256272563_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895615149-256272563_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15420' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15420' class=article_checkbox onclick="hightlightrowaction('art15420')" value='15420' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15420'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260054" class="txt_biaoti_cn">等离子辅助球磨制备煤基稀土催化剂及其对盐酸四环素的降解性能</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">南天翔, 王立昇, 郭立童, 吴震, 陶雪钰, 范贺良, 郑明, 冯培忠</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260054" target="_blank">10.15541/jim20260054</a></span>					<br>
+<span>2026 Vol. 41 (11): 1658&#x96;1666</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15420').style.display=='block') document.getElementById('Abstract15420').style.display='none'; else document.getElementById('Abstract15420').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+302</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15420','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1658.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+3</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15420','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(4976KB)( <span style="color:red">
+
+
+
+
+288
+
+</span> )
+					
+							
+	
+		<div id="Abstract15420" class="white_content">
+			<p id="p00015">有机污染废水的高效处理对水环境安全和实现资源可持续发展具有重要意义。目前, 基于过一硫酸盐(PMS)的高级氧化技术虽在降解有机物方面展示出独特优势, 但开发兼具高活性、稳定性与低成本的实用型催化剂仍是该领域面临的主要挑战。本研究采用基于等离子辅助球磨的制备技术合成了煤基稀土-过渡金属多组分催化剂(Vm@PC-FeCoNiSm), 并将其应用于PMS体系降解有机污染物盐酸四环素(TC)。结果表明, 所制备的催化剂具有均匀的微棒状形貌和微-介孔复合结构, 比表面积达789.2 m<sup>2</sup>/g。在PMS 2.0 mmol/L、催化剂0.10 g/L条件下, Vm@PC-FeCoNiSm可在30 min内降解96.3%的TC, 其效率显著优于未经等离子处理的对比样品。经过五次循环使用后, 降解效率仍保持在91%以上, 且在实际水体中仍能稳定发挥降解性能。该降解过程由自由基(O<sub>2</sub><sup>&#x02022;-</sup>、&#x02022;OH、SO<sub>4</sub><sup>&#x02022;-</sup>)与非自由基(<sup>1</sup>O<sub>2</sub>)共同驱动, 其中O<sub>2</sub><sup>&#x02022;-</sup>与<sup>1</sup>O<sub>2</sub>起主导作用, 稀土元素Sm与过渡金属间的电子协同效应是提升PMS活化效率与生成高活性物种的关键。本研究不仅为复杂有机废水的深度处理提供了高性能新材料, 也为煤基碳材料与稀土元素在环境催化中的高值化应用提供了新策略与理论依据。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159580310-727511395_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159580310-727511395_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15432' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15432' class=article_checkbox onclick="hightlightrowaction('art15432')" value='15432' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15432'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260088" class="txt_biaoti_cn">MIL-53(Fe)衍生Fe<sub>3</sub>O<sub>4</sub>/HNTs/C复合材料活化单过硫酸盐降解四环素性能及机制研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">雷馨宇, 吴丽梅, 王晓龙, 陈思全, 牛蒙蒙, 胡宸恺, 王玮, 唐宁</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260088" target="_blank">10.15541/jim20260088</a></span>					<br>
+<span>2026 Vol. 41 (11): 1667&#x96;1676</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15432').style.display=='block') document.getElementById('Abstract15432').style.display='none'; else document.getElementById('Abstract15432').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+262</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15432','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1667.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+5</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15432','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(6312KB)( <span style="color:red">
+
+
+
+
+131
+
+</span> )
+					
+							
+	
+		<div id="Abstract15432" class="white_content">
+			<p id="p00015">Fe<sub>3</sub>O<sub>4</sub>因来源广泛、成本低廉常被用作过硫酸盐高级氧化技术的非均相催化剂, 但Fe<sub>3</sub>O<sub>4</sub>纳米颗粒易团聚的特性严重制约了其催化活性与稳定性。本研究以埃洛石纳米管(HNTs)为载体, 通过溶剂热法将MIL-53(Fe)前驱体原位生长于HNTs外表面, 经惰性气氛煅烧制得MIL-53(Fe)衍生Fe<sub>3</sub>O<sub>4</sub>/HNTs/C复合材料, 并系统探究了其活化单过硫酸盐(PMS)降解四环素(TC)的性能及机制。结果表明, Fe<sub>3</sub>O<sub>4</sub>/HNTs/C活化PMS对TC的降解效率达89.66%, 相较于Fe<sub>3</sub>O<sub>4</sub>/C和HNTs物理混合的降解效率提升了8.37%。Fe<sub>3</sub>O<sub>4</sub>/HNTs/C&#x0002B;PMS体系在pH 3~11范围内的降解效率均在82%以上, 在自来水和模拟海水中的降解效率均达到60%以上, 循环使用5次后降解效率仍保持在80%以上, 展现出优异的稳定性与可重复使用性。自由基捕获实验与电子顺磁共振测试证实, 体系中&#x000B7;SO<sub>4</sub><sup>-</sup>、&#x000B7;OH、&#x000B7;O<sub>2</sub><sup>-</sup>和<sup>1</sup>O<sub>2</sub>共同参与TC降解, 其中&#x000B7;O<sub>2</sub><sup>-</sup>发挥主导作用。本研究还探索了反应过程中可能的中间产物以及TC降解路径。毒性评估显示中间产物的急性毒性、致突变性及发育毒性总体低于原始TC, 有效降低了环境风险。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895617926-206757999_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1780895617926-206757999_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15423' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15423' class=article_checkbox onclick="hightlightrowaction('art15423')" value='15423' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15423'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260078" class="txt_biaoti_cn">掺钇氟化钡闪烁晶体的伽马射线辐照损伤研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">许家炜, 李翔, 张晶, 谢坚生, 邓明雪, 齐雪君, 陈俊锋</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260078" target="_blank">10.15541/jim20260078</a></span>					<br>
+<span>2026 Vol. 41 (11): 1677&#x96;1685</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15423').style.display=='block') document.getElementById('Abstract15423').style.display='none'; else document.getElementById('Abstract15423').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+247</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15423','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1677.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+4</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15423','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(1550KB)( <span style="color:red">
+
+
+
+
+122
+
+</span> )
+					
+							
+	
+		<div id="Abstract15423" class="white_content">
+			<p id="p00015">掺钇氟化钡(BaF<sub>2</sub>:Y)晶体是一种亚纳秒级超快闪烁体, 具有慢成分被有效抑制、可生长大尺寸高质量单晶等优势, 在超快辐射探测领域展现出良好应用前景。然而, 其辐照损伤机制与钇掺杂的关联性尚不明确。本研究对0~20.0% Y掺杂量(原子百分数)的系列BaF<sub>2</sub>:Y晶体样品, 系统开展了10 krad~10 Mrad剂量范围内的伽马射线辐照实验。结果表明, 晶体的辐照诱导吸收及相对光输出损失呈现显著Y掺杂量依赖性。在1.0%~7.5%(原子百分数)范围内, Y掺杂晶体的发射加权辐照诱导吸收系数(Emission-weighted radiation-induced absorption coefficient, EWRIAC)与相对光输出损失均低于未掺杂晶体, 且在2.0%(原子百分数)时达到最优, 此时快、慢成分的EWRIAC分别为4.6和4.0 m<sup>-1</sup> (@10 Mrad), 相对光输出损失约29%@10 Mrad; 而在10.0%~20.0%(原子百分数)区间, Y掺杂晶体的EWRIAC和光输出损失均高于未掺杂晶体。磷光光谱中的发射峰表现出不同行为: 宽带峰在所有样品中出现, 随掺杂量增加而红移; Y掺杂晶体中具有多个明显的窄带峰, 强度占比随Y掺杂量增加而提升。本研究揭示了钇掺杂对BaF<sub>2</sub>:Y晶体辐照损伤特性的影响规律, 为BaF<sub>2</sub>:Y晶体抗辐照性能提升与实际应用中优化掺杂量设计提供了关键实验依据。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159583337-1337854955_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159583337-1337854955_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15442' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15442' class=article_checkbox onclick="hightlightrowaction('art15442')" value='15442' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15442'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260106" class="txt_biaoti_cn">Tm<sup>3&#x0002B;</sup>掺杂YScO<sub>3</sub>激光晶体的生长、光谱和激光性能研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">苏骏扬, 杨闯, 刘坚, 姜正元, 张俊, 刘龙鑫, 潘忠奔, 徐晓东, 徐军</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260106" target="_blank">10.15541/jim20260106</a></span>					<br>
+<span>2026 Vol. 41 (11): 1686&#x96;1692</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15442').style.display=='block') document.getElementById('Abstract15442').style.display='none'; else document.getElementById('Abstract15442').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+228</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15442','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1686.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+5</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15442','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(922KB)( <span style="color:red">
+
+
+
+
+168
+
+</span> )
+					
+							
+	
+		<div id="Abstract15442" class="white_content">
+			<p id="p00015">2.1 &#x003BC;m波段的中红外激光晶体在人眼安全、遥感及医疗手术等领域应用较为广泛。本工作采用提拉法(Czochralski method)成功生长高质量的2.5%Tm:YScO<sub>3</sub>单晶(2.5%为原子百分数), 测试了室温吸收、荧光光谱与荧光寿命, 基于Judd-Ofelt理论计算关键光谱参数, 并且测试了连续激光性能。结果表明: 该晶体在793 nm处的吸收截面为0.33&#x000D7;10<sup>-20</sup> cm<sup>2</sup>, 半高宽为23.5 nm; Judd-Ofelt强度参数<i>&#x003A9;</i><sub>2</sub>、<i>&#x003A9;</i><sub>4</sub>和<i>&#x003A9;</i><sub>6</sub>分别为2.55&#x000D7;10<sup>-20</sup>、0.80&#x000D7;10<sup>-20</sup>和0.66&#x000D7;10<sup>-20</sup> cm<sup>2</sup>, <sup>3</sup>F<sub>4</sub>能级辐射寿命为6.522 ms。晶体在1960 nm处的发射截面为0.44&#x000D7;10<sup>-20</sup> cm<sup>2</sup>, 半高宽为86.63 nm, 测试所得的荧光寿命为3.855 ms。在20 W泵浦功率下, 激光器最大输出功率为2.78 W, 吸收斜率效率为22.66%, 光束质量因子为<i>M<sub>x</sub></i><sup>2</sup>=1.18、<i>M<sub>y</sub></i><sup>2</sup>=1.09。较宽的发射带宽与较好的光束质量表明, Tm:YScO<sub>3</sub>特别适用于可调谐及超快激光应用。综上所述, 提拉法生长的2.5%Tm:YScO<sub>3</sub>晶体展现出卓越的光谱与激光性能, 是新一代2.1 &#x000B5;m固态激光系统极具潜力的候选材料。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1781764278189-414623771_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1781764278189-414623771_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15405' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15405' class=article_checkbox onclick="hightlightrowaction('art15405')" value='15405' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15405'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260066" class="txt_biaoti_cn">一锅法制备Cs<sub>3</sub>Cu<sub>2</sub>I<sub>5</sub>钙钛矿纳米晶及其X射线成像应用</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">苏都那, 胡晓博, 吴传丽, 马景盛, 王连军, 江莞, 韩修训</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260066" target="_blank">10.15541/jim20260066</a></span>					<br>
+<span>2026 Vol. 41 (11): 1693&#x96;1702</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15405').style.display=='block') document.getElementById('Abstract15405').style.display='none'; else document.getElementById('Abstract15405').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+292</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15405','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1693.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+6</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15405','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(9874KB)( <span style="color:red">
+
+
+
+
+163
+
+</span> )
+					
+							
+	
+		<div id="Abstract15405" class="white_content">
+			<p id="p00015">全无机Cs<sub>3</sub>Cu<sub>2</sub>I<sub>5</sub>钙钛矿具有无铅特性、高发光效率及独特的自陷激子(STE)发光性质, 是极具潜力的X射线成像材料, 然而如何实现其纳米晶形态的高效可控制备与性能调控仍然面临挑战。本研究发展了一种简便的一锅法合成策略, 通过系统优化Cs/Cu比例与油酸(OA)/油胺(OAm)双重配体浓度, 成功制备出高结晶度、高发光效率及高稳定性的Cs<sub>3</sub>Cu<sub>2</sub>I<sub>5</sub>纳米晶, 并评估其作为闪烁体材料在X射线成像中的应用潜力。Cs/Cu摩尔比为0.67 : 1时有利于形成纯相Cs<sub>3</sub>Cu<sub>2</sub>I<sub>5</sub>纳米晶, 配体浓度为650 mmol/L时可以促进OA和OAm有效钝化纳米晶的表面缺陷、抑制非辐射复合, 合成的Cs<sub>3</sub>Cu<sub>2</sub>I<sub>5</sub>纳米晶光致发光量子产率(PLQY)高达83%, 且在室温环境下储存35 d后, 其发光强度仍能保持初始值的90%以上, 展现出优异的发光性能和卓越的环境稳定性。基于Cs<sub>3</sub>Cu<sub>2</sub>I<sub>5</sub>纳米晶与柔性聚二甲基硅氧烷(PDMS)构筑的复合薄膜具备良好的闪烁性能, 光产额达到14019 ph/MeV, 探测限低至1.3 &#x003BC;Gy<sub>air</sub>/s, 实现了12 lp/mm的空间分辨率, 可以获得清晰的X射线成像照片。本研究为高性能X射线成像无铅钙钛矿纳米晶闪烁体的高效制备和性能调控提供了参考。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1776332631176-237033953_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1776332631176-237033953_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+<DIV class=articlesectionlisting>
+<a name="数据论文" style="margin-top:-40px;position: absolute"></a>
+<DIV class=dbt_header_cn>数据论文</DIV>
+</DIV>
+
+<DIV id='art15424' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15424' class=article_checkbox onclick="hightlightrowaction('art15424')" value='15424' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15424'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260093" class="txt_biaoti_cn">碱金属掺杂碘化亚铜缺陷性质的第一性原理研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">任若天, 白锐荣, 陈肖健, 林振南, 杨长, 吴宇宁</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260093" target="_blank">10.15541/jim20260093</a></span>					<br>
+<span>2026 Vol. 41 (11): 1703&#x96;1710</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15424').style.display=='block') document.getElementById('Abstract15424').style.display='none'; else document.getElementById('Abstract15424').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+235</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15424','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1703.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+3</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15424','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(3764KB)( <span style="color:red">
+
+
+
+
+138
+
+</span> )
+					
+							
+	
+		<div id="Abstract15424" class="white_content">
+			<p id="p00010">透明半导体<i>&#x003B3;</i>相碘化铜(<i>&#x003B3;</i>-CuI)是一种极具应用前景的新一代光电器件材料, 碱金属掺杂被视为能提高其电学和光学性能的调控手段。本研究基于第一性原理计算, 系统研究了碱金属(Na、K和Cs)掺杂CuI引入的缺陷性质。研究发现, Na掺杂倾向于形成点缺陷和简单缺陷簇, 而原子半径更大的K和Cs则倾向于形成更复杂的缺陷簇。此外, Na掺杂引入的缺陷浓度比CuI本征缺陷浓度更高, 进而增强CuI的p型导电性。相较之下, K和Cs掺杂引入的缺陷浓度远低于本征缺陷, 对CuI导电性的调控作用有限。在红外吸收方面, 碱金属掺杂引入的高浓度缺陷并没有在禁带中形成缺陷能级, 相反部分低浓度缺陷可以在禁带中引入缺陷能级进而吸收红外光子, 表明缺陷能级吸收对<i>&#x003B3;</i>-CuI红外透射率的影响可以忽略不计。本工作揭示了碱金属掺杂在提高碘化亚铜p型电导性的同时, 不会引起由缺陷能级引起的不可控的红外光子吸收, 为开发需要同时优化电学和光学性能的基于CuI的器件提供了理论基础。本文数据集可通过 <uri>https://www.doi.org/10.57760/sciencedb.013h4访问获取。</uri></p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159584456-1754794187_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159584456-1754794187_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+
+<DIV id='art15421' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15421' class=article_checkbox onclick="hightlightrowaction('art15421')" value='15421' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15421'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260068" class="txt_biaoti_cn">固态电解质界面非共价相互作用机制研究</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">于谨硕, 黄健, 杨义, 杨群, 王一丹, 王亮</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260068" target="_blank">10.15541/jim20260068</a></span>					<br>
+<span>2026 Vol. 41 (11): 1711&#x96;1722</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15421').style.display=='block') document.getElementById('Abstract15421').style.display='none'; else document.getElementById('Abstract15421').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+279</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15421','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1711.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+3</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15421','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(14242KB)( <span style="color:red">
+
+
+
+
+147
+
+</span> )
+					
+							
+	
+		<div id="Abstract15421" class="white_content">
+			<p id="p00010">固体电解质界面(SEI)的组成与微结构高度依赖电解液组成结构及其与无机相表面的相互作用, 但分子层面非共价相互作用(NCI)对SEI构筑规律仍缺乏统一认识。本研究基于密度泛函理论(DFT)计算和约化密度梯度(RDG)的非共价相互作用(NCI)分析方法, 系统分析了18种典型溶剂/添加剂分子及其在Li<sub>2</sub>CO<sub>3</sub>(001)、Li<sub>2</sub>O(111)、LiF(001)、LiOH(001)四类无机SEI表面的吸附体系, 结合RDG散点图、差分电荷密度与Bader电荷定量解析界面相互作用与电子重排。结果表明, 环状碳酸酯及磺酰基/磺内酯基团表现出强烈的定向吸引作用; 而链状碳酸酯则以弱范德瓦耳斯力为主导, 从而具有更高的结构柔性。Li<sub>2</sub>O表面对含氧(O)或含硫(S)的极性分子表现出最强的界面极化效应。Bader电荷分析显示, 体系的净电荷转移量(&#x02206;<i>Q</i>)介于0.440e~0.798e之间。具体而言, 亚硫酸乙烯酯和4,5-二甲基-1,3-二氧杂环戊烯-2-酮在Li<sub>2</sub>O表面上的电荷转移量最高(分别为0.796e和0.798e); 而碳酸二甲酯和碳酸丙烯酯在Li<sub>2</sub>CO<sub>3</sub>表面上的电荷转移量则显著较低(分别为0.440e和0.479e)。LiF表面的整体吸附作用较弱, 但与含氟分子(如氟代碳酸乙烯酯LiF体系, 为0.672e)表现出较高的相容性; 同时, LiOH表面则表现出中等程度的极化作用(0.618e~0.679e)。极性添加剂与稳定无机相(Li<sub>2</sub>O、LiF)之间强烈的定向非共价相互作用, 为致密且稳定的SEI结构提供了微观基础; 而链状碳酸酯则主要发挥促进界面润湿和缓冲应力的作用。本工作阐明了电解液与SEI的相容性机制, 为设计富含无机组分的SEI膜提供了理论指导。本研究数据集可通过 <uri>https://doi.org/10.57760/</uri> sciencedb.jim.00032访问获取。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159581325-2078786578_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1779159581325-2078786578_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+<DIV class=articlesectionlisting>
+<a name="研究快报" style="margin-top:-40px;position: absolute"></a>
+<DIV class=dbt_header_cn>研究快报</DIV>
+</DIV>
+
+<DIV id='art15414' class=noselectrow>
+<TABLE width="100%">
+<TBODY>
+<TR>
+	<TD align="left" vAlign=top class=article_checkbox_cell>
+		<INPUT id='thisart_15414' class=article_checkbox onclick="hightlightrowaction('art15414')" value='15414' alt=Select type=checkbox name=pid> 
+		<LABEL class=hidelabel for='thisart_15414'>Select</LABEL>
+	</TD>
+	<td align="left" style="PADDING-BOTTOM: 3px; PADDING-LEFT: 0px; WIDTH: 100%; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px">
+					<a target="_blank" href="https://www.jim.org.cn/CN/10.15541/jim20260037" class="txt_biaoti_cn">晶格热电臂结构参数与输出功率密度的定量化关系</a>
+		
+		<div class="authorList">
+			<span class="abs_zuozhe">周杰, 陈刚, 李国栋</span>　
+<br>
+<span class="doi-doi">DOI: <a href="https://doi.org/10.15541/jim20260037" target="_blank">10.15541/jim20260037</a></span>					<br>
+<span>2026 Vol. 41 (11): 1723&#x96;1732</span> 
+			<img src="https://www.jim.org.cn/images/abstract2.png" width="14" height="16" /> 
+			<a class="txt_zhaiyao1" href="javascript:void(0)" onclick= "if (document.getElementById('Abstract15414').style.display=='block') document.getElementById('Abstract15414').style.display='none'; else document.getElementById('Abstract15414').style.display='block'">摘要</a>( <span style="color:red">
+
+
+
+
+252</span> ) &nbsp; 
+			    							<img src="https://www.jim.org.cn/images/1000-324X/htm.png" width="16" height="16" />
+					<a class="txt_zhaiyao1" id="dage" href="#" target="_blank" onclick="lsdy1('RICH_HTML','15414','https://www.jim.org.cn','2026','article/2026/1000-324X/1000-324X-41-11-1723.shtml');return false;">HTML</a>(<FONT color=red>
+
+
+
+
+5</FONT>)&nbsp;&nbsp;
+									
+	        					    		 <img src="https://www.jim.org.cn/images/pdf.png" width="14" height="16" />&nbsp;
+	    		<a class="txt_zhaiyao1" href="#1" onclick="lsdy1('PDF','15414','https://www.jim.org.cn','2026','11585');return false;">PDF</a>(1734KB)( <span style="color:red">
+
+
+
+
+138
+
+</span> )
+					
+							
+	
+		<div id="Abstract15414" class="white_content">
+			<p id="p00010">与传统块状热电臂不同, 近期研究表明晶格结构热电臂是一种兼具经济性与高效性的策略, 可有效提升输出功率密度。然而, 目前针对晶格结构参数与热电性能之间的本征关联尚缺乏系统性分析。本研究探究了晶格热电臂的两个关键结构参数(杆径与晶格周期)在不同边界条件下与最大输出功率密度的关联规律。本研究采用一种近似计算方法, 用于求解晶格结构中广泛分布的斜向杆件的传热与导电特性。随后, 在从单一杆件单元向整体晶格结构的推演过程中, 研究纳入了杆件单元与整体结构的关联关系, 以及节点的影响作用。最终, 结合一维能量平衡理论, 推导得到了结构参数与输出功率密度的关联模型。研究结果表明: 在对流换热边界条件下, 晶格结构热电臂因高热阻特性, 在温差与输出功率密度方面较块体结构具备显著优势。当换热系数为200 W&#x000B7;m<sup>-2</sup>&#x000B7;K<sup>-1</sup>(实际应用中常见值)时, 通过调节结构参数, 晶格结构热电臂的温差可达块体结构的2.4倍, 输出功率密度可达块体结构的3.8倍。本研究可为研发高性价比的热电装置提供理论指导。</p>
+		</div>
+
+					 <div class="apwrap">
+				<a class="figureClass" href="https://www.jim.org.cn/fileup/1000-324X/PIC/1778234445835-93014361_pic.png" title="">
+				<img src="https://www.jim.org.cn/fileup/1000-324X/PIC/1778234445835-93014361_pic.png" width="350" height="200" class="picborder" onload="javascript:DrawImage(this,'350','200');"/>
+				</a>
+			</div> 
+			</td>
+</TR>
+</TBODY>
+</TABLE>
+</DIV>
+</div>
+</TD>
+</TR>
+</TABLE>
+</FORM>
+        </div>    
+        </div>
+        <!--右侧-->
+        <div class="col-md-3 col-sm-3 col-xs-12">
+            <aside class="cover border border-radius">
+                <div style="padding: 10px;overflow: hidden;">
+                    <div class="col-md-12 col-sm-12 col-xs-12 text-center small_pic">
+                        <div>
+                            <a href="https://www.jim.org.cn/CN/1000-324X/current.shtml" target="_blank">
+							
+		<img src="			https://www.jim.org.cn/fileup/1000-324X/COVER/20261117142014.jpg
+			" class="img img-responsive fm">
+			
+			</a>
+                        </div>
+                        <div class="cover-detail">
+						 <span class="nianjq"><strong><a href="https://www.jim.org.cn/CN/1000-324X/current.shtml">当期目录</a></strong></span>
+                        &nbsp;&nbsp;&nbsp;&nbsp;
+						<span class="nianjq"><strong><a href="https://www.jim.org.cn/CN/article/showOldVolumn.do">过刊浏览</a></strong></span>
+                        </div>
+                    </div>                    
+                </div>
+            </aside>
+
+            <aside style="margin-bottom: 10px;" class="office-btn">
+                <div class="row">
+                    <ul class="primary-menu">
+                        <li class="col-md-6 col-xs-12"><a href="https://wjclauthor.manuscriptcloud.com/" target="_blank">
+                            <button class="btn btn-warning btn-shadow journal-btn"><span class="glyphicon glyphicon-user"></span> 作者投稿</button>
+                        </a></li>
+                        <li class="col-md-6 col-xs-12"><a href="https://wjclauthor.manuscriptcloud.com/" target="_blank">
+                            <button class="btn btn-warning btn-shadow journal-btn"><span class="glyphicon glyphicon-education"></span> 专家审稿</button>
+                        </a></li>
+                        <li class="col-md-6 col-xs-12"><a href="https://wjcleditor.manuscriptcloud.com/" target="_blank">
+                            <button class="btn btn-warning btn-shadow journal-btn"><span class="glyphicon glyphicon-edit"></span> 编委登录</button>
+                        </a></li>
+                        <li class="col-md-6 col-xs-12"><a href="https://wjcleditor.manuscriptcloud.com/" target="_blank">
+                            <button class="btn btn-warning btn-shadow journal-btn"><span class="glyphicon glyphicon-pencil"></span> 主编办公</button>
+                        </a></li>
+                        <li class="col-md-6 col-xs-12"><a href="https://wjcleditor.manuscriptcloud.com" target="_blank">
+                            <button class="btn btn-warning btn-shadow journal-btn"><span class="glyphicon glyphicon-arrow-right"></span> 编辑办公</button>
+                        </a></li>
+						 <li class="col-md-6 col-xs-12"><a href="https://www.jim.org.cn/CN/column/column228.shtml" target="_blank">
+                            <button class="btn btn-warning btn-shadow journal-btn"><span class="glyphicon glyphicon-tasks"></span> 审稿指南</button>
+                        </a></li>
+                    </ul>
+                </div>
+            </aside>
+            <aside class="border border-radius">
+                <div class="j-title"> <span class="pull-left"><em class="glyphicon glyphicon-book"></em> 编辑部公告</span><a href="../column/column226.shtml" class="text-muted pull-right more">更多...</a> </div>
+                <div class="news">
+                    <ul>
+                       		              		              		                 <li><a  href="../column/item98.shtml" target='_blank'>《无机材料学报》数据论文征稿启事</a></li>
+		              		              		              		                 <li><a  href="../column/item99.shtml" target='_blank'>“先进陶瓷纤维材料”征稿启事</a></li>
+		              		              		              		                 <li><a  href="../column/item97.shtml" target='_blank'>《无机材料学报》优秀编委</a></li>
+		              		              		              		                 <li><a  href="../column/item96.shtml" target='_blank'>《无机材料学报》优秀青年编委</a></li>
+		              		              		              		                 <li><a  href="../column/item95.shtml" target='_blank'>“电磁波屏蔽与吸收材料”征稿启事</a></li>
+		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		              		                                     
+                    </ul>
+                </div>
+            </aside>
+            <aside class="border border-radius">
+                <div class="j-title">
+               <span class="pull-left"><em class="glyphicon glyphicon-book"></em>
+                                精彩推荐
+               </span>
+                </div>
+                <div class="news">
+                    <ul>
+					<!--<li><a target="_blank" href="https://www.jim.org.cn/images/1000-324X/web/index.html">庆祝中国科学院上海硅酸盐研究所独立建所60周年
+—《无机材料学报》论文精选</a></li>-->
+                        <li><a href="https://www.jim.org.cn/CN/article/showSpecialIssues.do">专辑文章</a></li>
+                        <li><a href="https://www.jim.org.cn/CN/article/showHotArticle.do">热点文章</a></li>
+                        <li><a href="https://www.jim.org.cn/CN/subject/listSubject.do">虚拟专题</a></li>
+                        <li><a href="https://www.jim.org.cn/CN/column/column232.shtml">封面文章</a></li>
+                    </ul>
+                </div>
+            </aside>
+            <aside class="border border-radius">
+                <div class="j-title"> <span class="pull-left"><em class="glyphicon glyphicon-book"></em> 在线期刊</span></div>
+                <div class="news">
+                    <ul>
+                        <li><a href="https://www.jim.org.cn/CN/1000-324X/current.shtml">当期目录 </a></li>
+                        <li><a href="https://www.jim.org.cn/CN/article/showOldVolumn.do">过刊浏览</a></li>
+                        <li><a href="https://www.jim.org.cn/CN/article/showBrowseTopList.do">阅读排行</a></li>
+                        <li><a href="https://www.jim.org.cn/CN/article/showDownloadTopList.do">下载排行</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+
+            <aside class="border border-radius">
+                <div class="j-title"> <span class="pull-left"><i class="glyphicon glyphicon-link"></i> 友情链接</span> <a href="../column/column227.shtml" class="text-muted pull-right more">更多...</a> </div>
+                <div class="news">
+                    <ul>
+                        		                		                		                   <li><a href="https://www.sciencedirect.com/journal/advanced-functional-crystals/about/aims-and-scope" target='_blank'>Advanced Functional Crystals</a></li>                
+		                		                		                		                   <li><a href="https://www.th-jac.com/home/nav" target='_blank'>JAC中文门户</a></li>                
+		                		                		                		                   <li><a href="https://www.sciengine.com/JIM/home" target='_blank'>SciEngine期刊平台</a></li>                
+		                		                		                		                   <li><a href="https://www.nature.com/npjcompumats/" target='_blank'>npj Computational Materials</a></li>                
+		                		                		                		                   <li><a href="http://www.whxb.pku.edu.cn/CN/1000-6818/home.shtml" target='_blank'>物理化学学报</a></li>                
+		                		                		                		                   <li><a href="http://www.sic.ac.cn" target='_blank'>中国科学院上海硅酸盐所</a></li>                
+		                		                                    </ul>
+                </div>
+            </aside>
+
+
+            <aside class="border border-radius">
+                <div class="j-title"> <span class="pull-left"><i class="glyphicon glyphicon-phone"></i> 微信二维码</span></div>
+                <div class="text-center"><img src="https://www.jim.org.cn/images/1000-324X/images/ewm.jpg" class="img img-responsive img-thumbnail fm" style="border: 0;width:80%;"></div>
+            </aside>
+            <aside class="border border-radius">
+                <div class="j-title"> <span class="pull-left"><i class="glyphicon glyphicon-phone"></i> 访问统计</span></div>
+                <div class="text-center" style="margin:10px 0;">
+				<script>record('306a39380e87459bb8d74972973fa083')</script>   
+				访问总数:<label id="pvVisitsSum"></label><br>
+				今日访问:<label id="pvDaySum"></label><br>
+				今日访问:<label id="pvDaySum"></label><br>
+				当前在线:<label id="currentOnLine"></label>
+				
+				</div>
+            </aside>
+
+            
+
+        </div>
+    </div>
+</div>    
+<!--底部-->
+<!--底部-->
+<footer class="text-center footer">
+    <p>
+        版权所有 © 2019 《无机材料学报》编辑部<br>
+        通信地址：上海市嘉定区和硕路585号  邮政编码:201899  电话: 021-69906267<br>
+        E-mail：jim@mail.sic.ac.cn<br>
+		<a href="https://beian.miit.gov.cn" target="_blank" style="color:#FFFFFF">沪ICP备05005480号-12</a>&nbsp;&nbsp;<a href="https://www.beian.gov.cn/portal/index.do" target="_blank" style="color:#FFFFFF"><img src="https://www.jim.org.cn/images/1000-324X/images/gongan.png">沪公网安备31011402010211号</a><br>
+        本系统由北京玛格泰克科技发展有限公司设计开发
+    </p>
+</footer>
+
+<!--返回顶部-->
+<div class="top" id="backtop" style="display:block;"> <span class="glyphicon glyphicon-chevron-up" aria-hidden="true" ></span> </div>
+<!--返回顶部end-->
+
+<!--返回顶部-->
+<script src="https://www.jim.org.cn/images/1000-324X/js/backtop.js"></script>
+</body>
+<!--图片显示  弹出窗口-->
+<link rel="stylesheet" href="https://www.jim.org.cn/js/colorbox/colorbox.css" />
+<script src="https://www.jim.org.cn/js/colorbox/jquery.colorbox.js"></script>
+<!--图片显示  弹出窗口   结束-->
+
+<script>
+MathJax = {
+tex: {
+inlineMath: [['$', '$'], ['\\(', '\\)']]
+},
+svg: {
+fontCache: 'global'
+}
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async src="https://www.jim.org.cn/js/mathJax3.0/tex-mml-chtml.js"></script>
+</HTML>
