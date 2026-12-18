@@ -1,0 +1,506 @@
+{
+ "B01": {
+  "doi": "10.1039/c3ta13303f",
+  "hash": "a7c7746957149704ceb2815e9102981afbef73a7298f726891336dfea8b8ae2e",
+  "title": "A versatile protocol for the ionothermal synthesis of nanostructured nickel compounds as energy storage materials from a choline chloride-based ionic liquid",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 279,
+   "I": 438,
+   "M": 492,
+   "R": 1887,
+   "F": 219,
+   "C": 215
+  }
+ },
+ "B02": {
+  "doi": "10.1021/jp411921p",
+  "hash": "10df03e348663f946c3c7f42164526669bf7a7ed126e3a1e682b11d44636fe69",
+  "title": "Correlation between Microstructure and Electrochemical Behavior of the Mesoporous Co3O4 Sheet and Its Ionothermal Synthesized Hydrotalcite-like α-Co(OH)2 Precursor",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 206,
+   "I": 773,
+   "M": 650,
+   "R": 4594,
+   "F": 418,
+   "C": 231
+  }
+ },
+ "B03": {
+  "doi": "10.1039/c4ta03789h",
+  "hash": "c5d7dafdd1726a784ab6fe78ece8c89bb00a496747bdfa36844b0bad4cce6d27",
+  "title": "Ionothermal synthesis of cobalt iron layered double hydroxides (LDHs) with expanded interlayer spacing as advanced electrochemical materials",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 198,
+   "I": 784,
+   "R": 2797,
+   "C": 151,
+   "M": 926,
+   "F": 256
+  }
+ },
+ "B04": {
+  "doi": "10.1039/c4cc07767a",
+  "hash": "b7ff9e71f7cadb4f571183d5176f06a7cec147555c8290ab273a7b903829757a",
+  "title": "Anomalous self-reduction of layered double hydroxide (LDH): from α-Ni(OH) 2 to hexagonal close packing (HCP) Ni/NiO by annealing without a reductant",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 51,
+   "I": 583,
+   "R": 1504,
+   "F": 135,
+   "C": 133
+  }
+ },
+ "B07": {
+  "doi": "10.1039/c5ta03140k",
+  "hash": "d0f398888094cc016fa78fed0e2f28fde2ab4ef53669f6eed7e4308e7bf46198",
+  "title": "Cation–anion double hydrolysis derived layered single metal hydroxide superstructures for boosted supercapacitive energy storage",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 196,
+   "I": 666,
+   "M": 797,
+   "R": 3580,
+   "F": 445,
+   "C": 195
+  }
+ },
+ "B08": {
+  "doi": "10.1016/j.nanoen.2015.12.020",
+  "hash": "fa38e1dab67920d9ccefbc17552735e3a23aea1fbe4285a15657d3f0b1eed8ff",
+  "title": "Periodic stacking of 2D charged sheets: Self-assembled superlattice of Ni–Al layered double hydroxide (LDH) and reduced graphene oxide",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 198,
+   "I": 509,
+   "M": 707,
+   "R": 2607,
+   "C": 77,
+   "F": 136
+  }
+ },
+ "B09": {
+  "doi": "10.1039/c7ta01659j",
+  "hash": "62de9c693c988c3676e070234526ebc9e4c1989bc5a38626e50bfa84f482b91d",
+  "title": "Deep eutectic solvents (DESs)-derived advanced functional materials for energy and environmental applications: challenges, opportunities, and future vision",
+  "type": "综述",
+  "version": "本地稿",
+  "tokens": {
+   "A": 309,
+   "I": 683,
+   "F": 749,
+   "V": 6687,
+   "C": 667
+  }
+ },
+ "B10": {
+  "doi": "10.1016/j.cej.2018.01.001",
+  "hash": "34141775fccbbbbf469fa2f31e97b93d5eb727c9574372bbe3bb75d302f6f71d",
+  "title": "Pseudocapacitive material with 928 mAh cm−3 particle-level volumetric specific capacity enabled by continuous phase-transition",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 179,
+   "I": 407,
+   "M": 616,
+   "F": 73,
+   "R": 1388,
+   "C": 161
+  }
+ },
+ "B11": {
+  "doi": "10.1002/celc.201801254",
+  "hash": "ae743c25483f80ac927fdcbb60011e5e0a867d0562611a840ad9c0628353f581",
+  "title": "Strain Redistribution in Metal‐Sulfide‐Composite Anode for Enhancing Volumetric Lithium Storage",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 156,
+   "I": 548,
+   "M": 509,
+   "F": 304,
+   "R": 2094,
+   "C": 122
+  }
+ },
+ "G01": {
+  "doi": "10.1016/j.ensm.2020.12.031",
+  "hash": "5fb1de2dbca3430cc6b660f8a2daf1430c77c2718ae7cf645517afb2532dd406",
+  "title": "Synchronized ion and electron transfer in a blue T-Nb2O5-x with solid-solution-like process for fast and high volumetric charge storage",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 158,
+   "I": 567,
+   "M": 916,
+   "R": 3539,
+   "F": 522,
+   "C": 178
+  }
+ },
+ "G02": {
+  "doi": "10.1021/acsomega.2c00742",
+  "hash": "721ae01b489b7f95b220a3e95d13dd835e50ad9194888a0070a7974cd14ec94c",
+  "title": "Ternary Deep Eutectic Solvent (DES) with a Regulated Rate-Determining Step for Efficient Recycling of Lithium Cobalt Oxide",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 212,
+   "I": 865,
+   "M": 432,
+   "R": 1425,
+   "F": 202,
+   "C": 185
+  }
+ },
+ "G03": {
+  "doi": "10.1016/j.jechem.2022.05.008",
+  "hash": "06d224aa83891c398f42d81da6a03c3e6f61d40b172575dbeb092a57678d30f8",
+  "title": "Closed-loop cobalt recycling from spent lithium-ion batteries based on a deep eutectic solvent (DES) with easy solvent recovery",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 173,
+   "I": 771,
+   "M": 553,
+   "R": 1767,
+   "F": 223,
+   "C": 121
+  }
+ },
+ "G04": {
+  "doi": "10.1021/acs.energyfuels.2c01602",
+  "hash": "553e5bd9fd024eacd4ecd21d2881447d27ff452df055f3ab07fd6dd1e2895aa7",
+  "title": "A Conjugately Configured Supercapacitor with Suppressed Self-Discharge by Coupling Pairs of Presodiated Manganese Oxides",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 121,
+   "I": 689,
+   "M": 558,
+   "R": 1148,
+   "F": 207,
+   "C": 146
+  }
+ },
+ "G05": {
+  "doi": "10.1016/j.cej.2022.137977",
+  "hash": "209b70b808b96072a9a0f96a45b90e89e4bd3719052ba1ac8e5a34f312c653d7",
+  "title": "Conjugately configured supercapacitors: Mitigating self-discharge based on pairs of pre-lithiated niobium oxides",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 181,
+   "I": 702,
+   "M": 521,
+   "R": 1323,
+   "F": 368,
+   "C": 133
+  }
+ },
+ "G06": {
+  "doi": "10.1007/s42461-022-00660-7",
+  "hash": "a7d41d6973b0e57eb71334ada23668790e5f4ff61bef79741d81b3db34032977",
+  "title": "Deep Eutectic Solvents (DESs) for Green Recycling of Wasted Lithium-Ion Batteries (LIBs): Progress on Pushing the Overall Efficiency",
+  "type": "综述",
+  "version": "本地稿",
+  "tokens": {
+   "A": 185,
+   "I": 1426,
+   "F": 290,
+   "V": 4792,
+   "C": 379
+  }
+ },
+ "G07": {
+  "doi": "10.1016/j.jpowsour.2022.232141",
+  "hash": "3ba027c3f4dfd4102468f64bc04c66c9990eecf7cd117708992fc11583f8ec5d",
+  "title": "A conjugately configured supercapacitor based on pairs of pre-lithiated Nb2O5/TiO2 with optimized retained energy upon aging enabled by suppressed self-discharge",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 197,
+   "I": 603,
+   "M": 442,
+   "R": 1656,
+   "F": 309,
+   "C": 134
+  }
+ },
+ "G08": {
+  "doi": "10.1002/adma.202206797",
+  "hash": "973b1ed79008ea9b5321ad16626ab794c446e458e344c14d6edf268d412fcc89",
+  "title": "Mechano‐Graded Electrodes Mitigate the Mismatch between Mechanical Reliability and Energy Density for Foldable Lithium‐Ion Batteries",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 191,
+   "I": 862,
+   "R": 2253,
+   "C": 197,
+   "F": 673
+  }
+ },
+ "G09": {
+  "doi": "10.1016/j.cej.2022.138913",
+  "hash": "a9f043080ee0ad7f32449e7e951f5837d173918c2e7b8fdb3646bfb9d9ad53e1",
+  "title": "Micro-tabless-pouch-cell (MTPC) with high energy density and exposed functional current collector for flexible device",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 198,
+   "I": 775,
+   "F": 292,
+   "R": 1671,
+   "C": 146,
+   "M": 1292
+  }
+ },
+ "G10": {
+  "doi": "10.1002/cnl2.55",
+  "hash": "78966c95b2836eacdffc1b193a96d17b92027fc723d9a48faf277a05d6b8852a",
+  "title": "Conjugated supercapacitor with suppressed self‐discharge constructed by pairs of prelithiated Nb 2 O 5 @C with optimized elemental and phase purity in the carbon shell",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 152,
+   "I": 690,
+   "R": 1756,
+   "F": 360,
+   "C": 139,
+   "M": 612
+  }
+ },
+ "G11": {
+  "doi": "10.1021/acsenergylett.3c00453",
+  "hash": "54bbd7fb0d9317196b69b91e5ab14de533e23fbeb8c7a0188ec21d7757ec02a2",
+  "title": "Deterministic Effect of the Solid-State Diffusion Energy Barrier for a Charge Carrier on the Self-Discharge of Supercapacitors",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 155,
+   "I": 635,
+   "R": 1792,
+   "F": 327,
+   "C": 163,
+   "M": 615
+  }
+ },
+ "G12": {
+  "doi": "10.1016/j.jechem.2023.05.019",
+  "hash": "8bc5f5db6f792fa3ab8b3bf1efe268464a20a0ce4ddedde5892d2ed2d43abbdd",
+  "title": "Regulating the synergy coefficient of composite materials for alleviating self-discharge of supercapacitors",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 218,
+   "I": 730,
+   "M": 519,
+   "R": 1568,
+   "F": 336,
+   "C": 160
+  }
+ },
+ "G13": {
+  "doi": "10.1039/d3ya00390f",
+  "hash": "1337ed272bf20803e84d4a70bc054b2639cf08790a88bcd1950d7a377fa63236",
+  "title": "Screening the deep eutectic electrolytes for supercapacitors with alleviated self-discharge",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 210,
+   "I": 516,
+   "M": 329,
+   "R": 1965,
+   "F": 290,
+   "C": 140
+  }
+ },
+ "G14": {
+  "doi": "10.1039/d3gc04166b",
+  "hash": "18b2178e3b4cf1e52aeeec17c743176327b931e32e2ab804f09ce7e910764f64",
+  "title": "Realizing the reusability of leachate for the hydrometallurgical recycling of spent lithium cobalt oxide by dynamically regulating the solubility product",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 165,
+   "I": 766,
+   "M": 534,
+   "R": 1492,
+   "F": 218,
+   "C": 147
+  }
+ },
+ "G15": {
+  "doi": "10.1016/j.cclet.2024.109726",
+  "hash": "2fdb5f2a9cabb70164f0befdb0cbbb2f9c0dec332469592c517300b2836de557",
+  "title": "Achieving reusability of leachate for multi-element recovery of the discarded LiNixCoyMn1-x-yO2 cathode by regulating the co-precipitation coefficient",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 220,
+   "I": 814,
+   "R": 1560,
+   "F": 316,
+   "C": 156
+  }
+ },
+ "G16": {
+  "doi": "10.1021/acsami.4c00784",
+  "hash": "510a10509b2ba7812679d1756f3417603e3077241236597bc5cf5973ea0d2684",
+  "title": "Realizing Lean-Leachate Recycling of Spent Lithium Nickel Oxides by Dynamically Stabilizing the Hole-Mediated Diffusion Kinetics",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 139,
+   "I": 633,
+   "F": 375,
+   "M": 575,
+   "R": 2610,
+   "C": 150
+  }
+ },
+ "G17": {
+  "doi": "10.1002/advs.202401635",
+  "hash": "b0f18a07f067d96e58e94bdf1adde3e09859bf6844aa86ab320faeb39ddad658",
+  "title": "Elastic Polyurethane as Stress‐Redistribution‐Adhesive‐Layer (SRAL) for Directly Integrated High‐Energy‐Density Flexible Batteries",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 156,
+   "I": 802,
+   "F": 304,
+   "R": 1537,
+   "C": 143,
+   "M": 1029
+  }
+ },
+ "G18": {
+  "doi": "10.1016/j.cej.2024.158996",
+  "hash": "88e23f31b0144a035ac336593798af74873e2f93b9ea6a2ab8b08c1c5b7c6733",
+  "title": "Alleviating self-discharge of printed interdigital supercapacitor based on conjugatedly configured pairs of pre-sodiated manganese oxide",
+  "type": "研究",
+  "version": "作者稿或校样",
+  "tokens": {
+   "A": 161,
+   "I": 613,
+   "M": 770,
+   "R": 1354,
+   "F": 225,
+   "C": 151
+  }
+ },
+ "G19": {
+  "doi": "10.1016/j.cej.2025.161792",
+  "hash": "e0095787e88a9fbb15c2223cada15da51c20625b7aa27a19beaf7acd1fdee031",
+  "title": "Realizing continuous recycling of wasted LCO based on extractants functioning as H+ diffusion pump",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 214,
+   "I": 781,
+   "M": 564,
+   "R": 1908,
+   "F": 388,
+   "C": 147
+  }
+ },
+ "G20": {
+  "doi": "10.1016/j.jpowsour.2025.236758",
+  "hash": "d8884d375a87cc367284dc9bff808e83837519b52179365b6289b9bd8ded9c6c",
+  "title": "Quantitive unravelling for the governing role of diffusion energy barrier on the self-discharge of supercapacitors",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 183,
+   "I": 674,
+   "F": 387,
+   "M": 405,
+   "R": 1300,
+   "C": 142
+  }
+ },
+ "G22": {
+  "doi": "10.1002/adsu.202500559",
+  "hash": "935b9dc0eae682a2d513e905f293f4fdbf5b1bb12203f84bd22ecf633f477794",
+  "title": "Realizing Reusability of Biomass Leachate for Closed‐Loop Recycling of Wasted NCM Cathode",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 197,
+   "I": 693,
+   "R": 1335,
+   "F": 158,
+   "C": 157,
+   "M": 579
+  }
+ },
+ "G24": {
+  "doi": "10.1002/anie.202521038",
+  "hash": "9c3a5a03f884edf9ffb871e149afb21ac6c2a53757da697d8b63d774ff15b3ed",
+  "title": "Hydrophobic Association Enabled Salt‐Concentrated all‐Cellulose Hydrogel Electrolytes for High‐Temperature Zinc‐Ion Hybrid Supercapacitors",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 148,
+   "I": 643,
+   "R": 2453,
+   "F": 281,
+   "C": 161
+  }
+ },
+ "G25": {
+  "doi": "10.1016/j.est.2026.120689",
+  "hash": "2f25abbe7e0c75f15dc2788d583c2c060598b6d8d70e13582e661762458b3fee",
+  "title": "Well-aligned crack-free high-loading printed interdigital electrodes enabled by wettability-regulated porous cellulose fabric substrates",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 170,
+   "I": 560,
+   "F": 613,
+   "M": 517,
+   "R": 1696,
+   "C": 133
+  }
+ },
+ "N01": {
+  "doi": "10.1016/j.jpowsour.2026.241233",
+  "hash": "4c74ae5e3fb35ba7f7299d836c78f572c50b5ee30e9264bfd3286ffa7d30f2b1",
+  "title": "Revealing the synergy effect on self-discharge of carbon-coated composite materials based on a conjugatedly configured supercapacitor platform",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 194,
+   "I": 609,
+   "M": 537,
+   "R": 1860,
+   "F": 430,
+   "C": 150
+  }
+ },
+ "N02": {
+  "doi": "10.1002/cssc.70978",
+  "hash": "0cd75236312a5ed5079173920540db6a3ce6d1d4c013e01d35e5f5d68be3983f",
+  "title": "Achieving Reusability of Leachate for Selective Recycling of Multiple Metal Elements From Spent NCM Based on Precipitant‐Free Preferential Extraction of Nickel",
+  "type": "研究",
+  "version": "本地稿",
+  "tokens": {
+   "A": 190,
+   "I": 514,
+   "M": 480,
+   "R": 2552,
+   "F": 274,
+   "C": 117
+  }
+ }
+}

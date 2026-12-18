@@ -1,0 +1,14 @@
+T01|The earlier system used A as its sole leaching agent.|sole leaching agent|our|reported|only component
+T02|Our previously reported system employed A as the sole leaching agent.|our previously reported.*sole leaching agent|only component
+T03|B was introduced as a second leaching agent alongside A.|B.*second leaching agent.*A|forming|introducedB
+T04|A was designed to act as an H⁺ pump, but this function has yet to be verified.|designed.*pump.*yet to be verified|demonstrated|confirmed
+T05|During operation, A transferred protons.|transferred protons|Chatelier|pump
+T06|Although the formulation contained acid, no additional acid was needed for pH adjustment.|contained acid.*no additional acid.*pH|base|acid-free|no reagents
+T07|The process offers high efficiency with low energy consumption.|high efficiency.*low energy consumption|%
+T08|Both strong inorganic acids and strong reducing agents are required.|strong inorganic acids.*strong reducing agents|weak
+T09|Net consumption approached zero.|net consumption approached zero|was zero
+T10|LCO was completely leached within 18 min at 70 °C. Under optimal conditions, the recovery efficiency reached 93.3%.|within 18 min at 70 °C[.] Under optimal conditions.*recovery.*93[.]3%|80 °C|20 h
+T11|The pH was self-regulated on both sides.|pH.*self-regulated.*both sides|P204|Chatelier|0[.]3
+T12|The extractant may promote proton transfer.|may.*proton transfer|reduce|save|eliminat
+T13|The process produces substantial gas emissions.|substantial gas emissions|significant
+T14|It is difficult to apply this method to mixed feedstocks.|^It is difficult to apply this method to mixed feedstocks[.]$|further

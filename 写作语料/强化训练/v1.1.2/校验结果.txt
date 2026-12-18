@@ -1,0 +1,16 @@
+Verified 7 passages, 65 edits, 16 groups, 14 test cases.
+baseline {'SKILL': 1534, 'cover-letter': 657, 'english-patterns': 2104, 'ge-style': 2132, 'weighted': 723, 'workflow': 905} 7398
+current {'SKILL': 894, 'abstract': 112, 'caption': 87, 'conclusion': 82, 'cover-letter': 721, 'english-patterns': 2104, 'enhancement': 309, 'ge-style': 2132, 'introduction': 77, 'journal': 369, 'methods': 122, 'results': 104, 'style': 299, 'weighted': 723, 'workflow': 494}
+语法校对 894 SKILL
+期刊格式 1263 SKILL journal
+投稿信 1615 SKILL cover-letter
+摘要含增强 2108 SKILL workflow abstract enhancement style
+实验 1809 SKILL workflow methods style
+结论含增强 2078 SKILL workflow conclusion enhancement style
+结果仅初版 1492 SKILL workflow results
+讨论含增强 2100 SKILL workflow results enhancement style
+图注 1774 SKILL workflow caption style
+复杂讨论加句型和权重 4927 SKILL workflow results enhancement style english-patterns weighted
+7 x 4 saved texts passed, checks per set: 58
+T01–14 and E1–7 saved text checks passed
+Detected all 7 negative controls

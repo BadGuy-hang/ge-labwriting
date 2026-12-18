@@ -1,0 +1,457 @@
+﻿匹配式,章节,涉及论文,可统计篇数,出现次数,论文编号
+herein,Abstract,19,32,19,B01 G01 G02 G03 G04 G05 G07 G09 G11 G12 G13 G14 G15 G16 G19 G20 G22 G24 N02
+herein,Introduction,22,32,22,B07 G01 G02 G03 G04 G05 G07 G09 G10 G11 G12 G13 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+herein,Methods,1,28,1,G09
+herein,Results and Discussion,11,32,11,B01 B10 B11 G01 G02 G03 G09 G15 G16 G18 G20
+herein,Conclusion,0,32,0,
+herein,Figure captions,0,32,0,
+"herein, we",Abstract,16,32,16,B01 G02 G03 G04 G05 G07 G09 G11 G13 G14 G15 G16 G19 G20 G24 N02
+"herein, we",Introduction,21,32,21,B07 G01 G02 G03 G04 G05 G07 G09 G10 G11 G13 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+"herein, we",Methods,1,28,1,G09
+"herein, we",Results and Discussion,6,32,6,B10 B11 G01 G02 G03 G15
+"herein, we",Conclusion,0,32,0,
+"herein, we",Figure captions,0,32,0,
+"herein, we report",Abstract,9,32,9,G03 G04 G05 G07 G14 G15 G16 G19 N02
+"herein, we report",Introduction,12,32,12,G01 G02 G03 G04 G05 G07 G09 G15 G16 G22 G24 N02
+"herein, we report",Methods,0,28,0,
+"herein, we report",Results and Discussion,0,32,0,
+"herein, we report",Conclusion,0,32,0,
+"herein, we report",Figure captions,0,32,0,
+in this work,Abstract,2,32,3,B02 B03
+in this work,Introduction,4,32,4,B02 B03 B11 G14
+in this work,Methods,0,28,0,
+in this work,Results and Discussion,7,32,9,B02 B10 G01 G03 G16 G17 G19
+in this work,Conclusion,4,32,4,B03 G02 G12 G20
+in this work,Figure captions,0,32,0,
+this work,Abstract,16,32,19,B02 B03 B04 B08 B10 B11 G08 G10 G11 G12 G17 G18 G22 G24 G25 N01
+this work,Introduction,14,32,16,B02 B03 B04 B08 B11 G11 G12 G13 G14 G16 G17 G22 G24 N01
+this work,Methods,0,28,0,
+this work,Results and Discussion,9,32,12,B02 B04 B10 G01 G03 G13 G16 G17 G19
+this work,Conclusion,15,32,16,B03 B04 B07 B11 G02 G03 G11 G12 G14 G17 G20 G22 G24 G25 N02
+this work,Figure captions,1,32,1,G22
+we,Abstract,24,32,29,B01 B03 B10 B11 G01 G02 G03 G04 G05 G07 G09 G10 G11 G12 G13 G14 G15 G16 G19 G20 G24 G25 N01 N02
+we,Introduction,29,32,60,B02 B03 B04 B07 B08 B11 G01 G02 G03 G04 G05 G07 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+we,Methods,8,28,14,B03 B07 B08 B10 B11 G01 G09 G11
+we,Results and Discussion,32,32,262,B01 B02 B03 B04 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+we,Conclusion,25,32,34,B01 B02 B03 B04 B07 B08 B10 G01 G04 G05 G07 G09 G10 G11 G13 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01
+we,Figure captions,0,32,0,
+our,Abstract,7,32,7,B08 G02 G15 G16 G18 G19 N02
+our,Introduction,17,32,24,B01 B02 B03 B07 B08 B10 G02 G05 G09 G15 G16 G18 G19 G22 G24 G25 N02
+our,Methods,2,28,2,B08 G01
+our,Results and Discussion,25,32,77,B01 B02 B03 B04 B07 B08 B11 G01 G02 G03 G05 G07 G10 G11 G14 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+our,Conclusion,8,32,10,B10 G04 G09 G16 G18 G19 G25 N02
+our,Figure captions,5,32,5,G14 G16 G18 G19 N02
+is expected to,Abstract,15,32,16,G02 G03 G04 G05 G09 G10 G12 G14 G15 G17 G19 G20 G22 G24 N02
+is expected to,Introduction,17,32,20,G02 G03 G04 G09 G11 G12 G13 G14 G15 G16 G17 G19 G22 G24 G25 N01 N02
+is expected to,Methods,0,28,0,
+is expected to,Results and Discussion,15,32,20,B08 G01 G02 G04 G07 G10 G13 G15 G19 G20 G22 G24 G25 N01 N02
+is expected to,Conclusion,18,32,18,B01 B07 G03 G04 G05 G07 G10 G11 G12 G14 G15 G16 G17 G18 G20 G22 N01 N02
+is expected to,Figure captions,0,32,0,
+are expected to,Abstract,3,32,3,G07 G13 G25
+are expected to,Introduction,5,32,5,G07 G09 G10 G17 G25
+are expected to,Methods,0,28,0,
+are expected to,Results and Discussion,6,32,6,B11 G03 G11 G15 G18 G19
+are expected to,Conclusion,1,32,1,G13
+are expected to,Figure captions,0,32,0,
+expected to,Abstract,18,32,19,G02 G03 G04 G05 G07 G09 G10 G12 G13 G14 G15 G17 G19 G20 G22 G24 G25 N02
+expected to,Introduction,20,32,27,G02 G03 G04 G07 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+expected to,Methods,0,28,0,
+expected to,Results and Discussion,19,32,26,B08 B11 G01 G02 G03 G04 G07 G10 G11 G13 G15 G18 G19 G20 G22 G24 G25 N01 N02
+expected to,Conclusion,19,32,19,B01 B07 G03 G04 G05 G07 G10 G11 G12 G13 G14 G15 G16 G17 G18 G20 G22 N01 N02
+expected to,Figure captions,0,32,0,
+is anticipated to,Abstract,1,32,1,G18
+is anticipated to,Introduction,0,32,0,
+is anticipated to,Methods,0,28,0,
+is anticipated to,Results and Discussion,0,32,0,
+is anticipated to,Conclusion,0,32,0,
+is anticipated to,Figure captions,0,32,0,
+provide,Abstract,9,32,9,B02 B10 G07 G10 G12 G14 G20 G22 G24
+provide,Introduction,22,32,29,B02 B03 B07 B08 B10 G01 G03 G07 G08 G09 G10 G12 G14 G15 G16 G17 G18 G19 G22 G24 N01 N02
+provide,Methods,1,28,1,G09
+provide,Results and Discussion,21,32,39,B02 B04 B07 B08 G01 G02 G03 G05 G07 G08 G09 G11 G12 G13 G15 G17 G18 G19 G20 G22 N02
+provide,Conclusion,9,32,9,B11 G05 G07 G08 G10 G11 G14 G16 G22
+provide,Figure captions,2,32,2,G08 G09
+general,Abstract,12,32,14,B11 G04 G05 G07 G10 G11 G12 G14 G20 G22 G24 N02
+general,Introduction,18,32,23,B03 B04 B11 G02 G05 G07 G10 G11 G12 G14 G16 G17 G18 G19 G22 G24 G25 N02
+general,Methods,1,28,1,G17
+general,Results and Discussion,11,32,14,B03 B07 B08 G11 G13 G14 G16 G17 G18 G19 G24
+general,Conclusion,13,32,13,B03 B08 B11 G04 G05 G10 G11 G14 G16 G17 G18 G22 G24
+general,Figure captions,0,32,0,
+guidance,Abstract,6,32,6,B02 B11 G07 G10 G11 G20
+guidance,Introduction,6,32,7,G11 G12 G13 G17 G19 G24
+guidance,Methods,1,28,1,G09
+guidance,Results and Discussion,1,32,1,G22
+guidance,Conclusion,3,32,3,B11 G11 G14
+guidance,Figure captions,0,32,0,
+strategy,Abstract,19,32,23,B01 B02 B03 B08 G02 G05 G09 G10 G14 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+strategy,Introduction,23,32,47,B02 B03 B04 B07 B08 G02 G03 G04 G05 G07 G08 G09 G10 G14 G15 G16 G17 G18 G19 G22 G24 G25 N02
+strategy,Methods,1,28,1,G04
+strategy,Results and Discussion,17,32,48,B07 B08 G01 G02 G07 G10 G12 G13 G14 G15 G16 G17 G19 G20 G22 G25 N02
+strategy,Conclusion,21,32,28,B01 B02 B07 B08 G02 G04 G05 G07 G10 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+strategy,Figure captions,6,32,6,B03 G14 G16 G18 G24 N02
+based on,Abstract,13,32,19,B03 B07 G03 G04 G05 G09 G11 G14 G18 G20 G22 G25 N01
+based on,Introduction,28,32,63,B01 B02 B03 B04 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G15 G17 G18 G20 G24 G25 N01 N02
+based on,Methods,4,28,5,B07 B11 G11 G18
+based on,Results and Discussion,30,32,128,B01 B02 B03 B04 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G15 G16 G18 G19 G20 G22 G24 N01 N02
+based on,Conclusion,14,32,19,B01 B10 G01 G03 G04 G05 G08 G10 G12 G15 G18 G19 G22 G25
+based on,Figure captions,21,32,48,B07 B08 B10 G01 G02 G04 G05 G07 G08 G11 G12 G13 G14 G15 G16 G18 G19 G20 G25 N01 N02
+due to,Abstract,10,32,11,B02 B10 B11 G03 G07 G14 G16 G17 G19 G24
+due to,Introduction,28,32,67,B01 B02 B03 B04 B07 B08 B10 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G22 G24 G25 N01 N02
+due to,Methods,3,28,3,G05 G11 G22
+due to,Results and Discussion,23,32,57,B01 B02 B03 B04 B07 B08 G01 G02 G03 G07 G08 G09 G10 G12 G13 G16 G18 G19 G20 G22 G24 G25 N01
+due to,Conclusion,5,32,5,B02 B07 G16 G17 G24
+due to,Figure captions,5,32,6,B11 G02 G04 G05 G10
+using,Abstract,9,32,12,B07 G01 G05 G12 G13 G17 G20 G22 N02
+using,Introduction,18,32,35,B03 B07 B08 G03 G04 G05 G07 G08 G13 G14 G15 G16 G17 G18 G19 G22 G25 N01
+using,Methods,28,28,110,B01 B02 B03 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G09 G10 G11 G12 G13 G14 G16 G17 G18 G19 G20 G22 G25 N01 N02
+using,Results and Discussion,30,32,126,B01 B02 B03 B07 B08 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+using,Conclusion,13,32,19,B04 G01 G02 G05 G11 G12 G16 G17 G18 G19 G20 G25 N02
+using,Figure captions,14,32,31,G01 G05 G07 G08 G09 G10 G11 G12 G13 G15 G17 G19 G20 G25
+by using,Abstract,3,32,3,B07 G12 G17
+by using,Introduction,5,32,6,B03 G13 G16 G17 G19
+by using,Methods,6,28,7,B11 G07 G12 G16 G18 N02
+by using,Results and Discussion,9,32,12,B07 B11 G01 G04 G08 G09 G15 G19 G20
+by using,Conclusion,3,32,3,G12 G17 G19
+by using,Figure captions,2,32,2,G08 G19
+enabled by,Abstract,2,32,2,G16 N02
+enabled by,Introduction,2,32,2,G05 G17
+enabled by,Methods,1,28,1,G09
+enabled by,Results and Discussion,2,32,2,B11 G25
+enabled by,Conclusion,3,32,3,G09 G19 N02
+enabled by,Figure captions,1,32,1,G03
+realiz(?:e|ing|ed|ation),Abstract,11,32,20,G03 G08 G09 G10 G14 G15 G16 G19 G22 G24 N02
+realiz(?:e|ing|ed|ation),Introduction,12,32,44,B07 G02 G08 G09 G14 G15 G16 G17 G19 G22 G25 N02
+realiz(?:e|ing|ed|ation),Methods,4,28,4,G01 G17 G18 N02
+realiz(?:e|ing|ed|ation),Results and Discussion,16,32,42,B07 B11 G02 G03 G05 G07 G09 G10 G12 G14 G15 G16 G19 G22 N01 N02
+realiz(?:e|ing|ed|ation),Conclusion,12,32,14,G03 G05 G09 G10 G14 G15 G16 G19 G22 G24 G25 N02
+realiz(?:e|ing|ed|ation),Figure captions,6,32,10,G03 G08 G14 G16 G19 G22
+achiev(?:e|ed|ing|ement),Abstract,10,32,15,B11 G01 G02 G08 G14 G16 G19 G22 G24 G25
+achiev(?:e|ed|ing|ement),Introduction,21,32,44,B03 B07 B08 G01 G02 G03 G04 G05 G08 G09 G14 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+achiev(?:e|ed|ing|ement),Methods,4,28,4,B08 G03 G18 G25
+achiev(?:e|ed|ing|ement),Results and Discussion,21,32,55,B03 B07 B08 B10 B11 G01 G02 G03 G04 G08 G09 G10 G13 G14 G15 G16 G17 G19 G22 G25 N02
+achiev(?:e|ed|ing|ement),Conclusion,13,32,19,B01 B10 G01 G02 G03 G07 G14 G15 G16 G19 G24 G25 N02
+achiev(?:e|ed|ing|ement),Figure captions,3,32,5,G03 G09 N02
+hinder(?:s|ed|ing)?,Abstract,5,32,5,G01 G11 G17 G18 N01
+hinder(?:s|ed|ing)?,Introduction,4,32,6,B10 G09 G16 G20
+hinder(?:s|ed|ing)?,Methods,0,28,0,
+hinder(?:s|ed|ing)?,Results and Discussion,6,32,6,B02 B04 B10 G01 G11 G16
+hinder(?:s|ed|ing)?,Conclusion,0,32,0,
+hinder(?:s|ed|ing)?,Figure captions,0,32,0,
+challeng(?:e|es|ing),Abstract,7,32,7,B08 G03 G09 G12 G13 G16 G17
+challeng(?:e|es|ing),Introduction,23,32,37,B02 B03 B07 B08 B10 G01 G02 G03 G08 G09 G11 G12 G14 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+challeng(?:e|es|ing),Methods,0,28,0,
+challeng(?:e|es|ing),Results and Discussion,10,32,13,B01 B07 B08 G03 G09 G11 G14 G22 G25 N01
+challeng(?:e|es|ing),Conclusion,3,32,3,B04 G01 G25
+challeng(?:e|es|ing),Figure captions,0,32,0,
+limited by,Abstract,8,32,8,G04 G05 G07 G10 G12 G19 N01 N02
+limited by,Introduction,7,32,10,B04 B11 G01 G07 G09 G18 G19
+limited by,Methods,1,28,1,G09
+limited by,Results and Discussion,5,32,8,B10 G02 G08 G16 G25
+limited by,Conclusion,1,32,1,G02
+limited by,Figure captions,0,32,0,
+suffer(?:s|ed)? from,Abstract,0,32,0,
+suffer(?:s|ed)? from,Introduction,1,32,1,G08
+suffer(?:s|ed)? from,Methods,0,28,0,
+suffer(?:s|ed)? from,Results and Discussion,0,32,0,
+suffer(?:s|ed)? from,Conclusion,0,32,0,
+suffer(?:s|ed)? from,Figure captions,0,32,0,
+however,Abstract,6,32,6,G03 G05 G08 G11 G22 G24
+however,Introduction,30,32,58,B01 B02 B03 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G08 G09 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+however,Methods,0,28,0,
+however,Results and Discussion,20,32,44,B01 B02 B03 B04 B07 B08 B10 G01 G04 G07 G09 G10 G11 G13 G15 G17 G24 G25 N01 N02
+however,Conclusion,0,32,0,
+however,Figure captions,0,32,0,
+although,Abstract,1,32,1,B08
+although,Introduction,2,32,2,G08 G12
+although,Methods,0,28,0,
+although,Results and Discussion,3,32,4,B08 G16 N02
+although,Conclusion,0,32,0,
+although,Figure captions,0,32,0,
+despite,Abstract,2,32,2,G02 N01
+despite,Introduction,11,32,13,B10 G02 G03 G05 G09 G10 G15 G16 G20 G22 G25
+despite,Methods,0,28,0,
+despite,Results and Discussion,4,32,4,G07 G08 G10 G18
+despite,Conclusion,0,32,0,
+despite,Figure captions,0,32,0,
+therefore,Abstract,1,32,1,G20
+therefore,Introduction,17,32,22,B02 B03 B07 B08 B11 G01 G02 G03 G08 G11 G14 G16 G18 G19 G20 G22 G25
+therefore,Methods,2,28,2,B01 G25
+therefore,Results and Discussion,21,32,34,B01 B04 B07 B08 B10 B11 G01 G02 G03 G07 G08 G09 G10 G13 G16 G17 G18 G20 G22 G24 N02
+therefore,Conclusion,0,32,0,
+therefore,Figure captions,0,32,0,
+thus,Abstract,14,32,16,B02 B03 B10 B11 G03 G10 G11 G12 G14 G16 G19 G22 N01 N02
+thus,Introduction,26,32,46,B01 B02 B03 B08 B10 G01 G02 G03 G04 G05 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G24 N01 N02
+thus,Methods,3,28,4,B03 B07 G09
+thus,Results and Discussion,23,32,56,B01 B02 B04 B08 G01 G02 G03 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G22 G24 N01 N02
+thus,Conclusion,9,32,9,B02 B10 G02 G05 G08 G10 G15 G18 G19
+thus,Figure captions,2,32,2,G03 G13
+meanwhile,Abstract,1,32,1,G25
+meanwhile,Introduction,8,32,8,B02 B11 G01 G02 G10 G15 G19 G25
+meanwhile,Methods,0,28,0,
+meanwhile,Results and Discussion,13,32,24,B02 B03 B04 B07 B08 G03 G04 G12 G16 G17 G22 G24 N02
+meanwhile,Conclusion,2,32,2,B02 B03
+meanwhile,Figure captions,1,32,1,G03
+furthermore,Abstract,1,32,1,G02
+furthermore,Introduction,9,32,10,B02 B03 B08 G03 G09 G15 G19 G24 G25
+furthermore,Methods,1,28,1,G11
+furthermore,Results and Discussion,12,32,21,B01 B02 B11 G01 G10 G12 G18 G19 G24 G25 N01 N02
+furthermore,Conclusion,2,32,2,G08 G09
+furthermore,Figure captions,0,32,0,
+in addition,Abstract,1,32,1,B03
+in addition,Introduction,1,32,1,G24
+in addition,Methods,0,28,0,
+in addition,Results and Discussion,7,32,8,B02 B03 B11 G03 G08 G13 G22
+in addition,Conclusion,1,32,1,B02
+in addition,Figure captions,0,32,0,
+accordingly,Abstract,1,32,1,G17
+accordingly,Introduction,5,32,5,G08 G10 G11 G25 N01
+accordingly,Methods,1,28,1,B07
+accordingly,Results and Discussion,4,32,4,B03 G08 G16 G24
+accordingly,Conclusion,1,32,1,G17
+accordingly,Figure captions,0,32,0,
+consequently,Abstract,1,32,1,N02
+consequently,Introduction,1,32,1,G17
+consequently,Methods,0,28,0,
+consequently,Results and Discussion,6,32,9,G11 G13 G17 G25 N01 N02
+consequently,Conclusion,0,32,0,
+consequently,Figure captions,0,32,0,
+for comparison,Abstract,0,32,0,
+for comparison,Introduction,2,32,2,G08 G15
+for comparison,Methods,3,28,3,G04 G09 G16
+for comparison,Results and Discussion,11,32,16,B07 B11 G05 G09 G11 G16 G18 G20 G24 G25 N01
+for comparison,Conclusion,0,32,0,
+for comparison,Figure captions,1,32,1,B07
+compared with,Abstract,3,32,3,B07 G08 N01
+compared with,Introduction,11,32,13,B04 B07 G03 G04 G08 G09 G13 G15 G18 G25 N01
+compared with,Methods,0,28,0,
+compared with,Results and Discussion,20,32,48,B01 B02 B03 B04 B07 B08 G01 G02 G03 G04 G08 G09 G12 G14 G16 G17 G18 G24 N01 N02
+compared with,Conclusion,1,32,1,B07
+compared with,Figure captions,2,32,2,G07 G10
+compared to,Abstract,3,32,3,G05 G18 N01
+compared to,Introduction,11,32,13,B01 B08 G03 G05 G07 G13 G15 G17 G18 G19 G20
+compared to,Methods,0,28,0,
+compared to,Results and Discussion,26,32,43,B02 B03 B04 B07 B08 B11 G03 G05 G07 G08 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+compared to,Conclusion,4,32,4,G04 G05 G18 N01
+compared to,Figure captions,5,32,6,G05 G08 G16 G19 N01
+higher than,Abstract,1,32,1,G01
+higher than,Introduction,5,32,6,G01 G04 G05 G08 G19
+higher than,Methods,2,28,2,B07 G19
+higher than,Results and Discussion,18,32,31,B01 B02 B03 B04 B07 B11 G01 G03 G05 G07 G08 G10 G11 G12 G13 G16 G24 N01
+higher than,Conclusion,1,32,1,B10
+higher than,Figure captions,0,32,0,
+lower than,Abstract,0,32,0,
+lower than,Introduction,0,32,0,
+lower than,Methods,0,28,0,
+lower than,Results and Discussion,6,32,8,B02 B03 B07 B08 G07 N02
+lower than,Conclusion,0,32,0,
+lower than,Figure captions,0,32,0,
+as shown in,Abstract,0,32,0,
+as shown in,Introduction,0,32,0,
+as shown in,Methods,1,28,1,G01
+as shown in,Results and Discussion,20,32,65,B01 B02 B07 B10 B11 G01 G02 G03 G04 G07 G12 G13 G14 G15 G17 G18 G19 G22 G24 G25
+as shown in,Conclusion,0,32,0,
+as shown in,Figure captions,2,32,2,B11 G01
+as can be seen,Abstract,0,32,0,
+as can be seen,Introduction,0,32,0,
+as can be seen,Methods,0,28,0,
+as can be seen,Results and Discussion,0,32,0,
+as can be seen,Conclusion,0,32,0,
+as can be seen,Figure captions,0,32,0,
+illustrat(?:es|ed|ing),Abstract,0,32,0,
+illustrat(?:es|ed|ing),Introduction,0,32,0,
+illustrat(?:es|ed|ing),Methods,0,28,0,
+illustrat(?:es|ed|ing),Results and Discussion,10,32,12,B02 B08 G02 G09 G13 G15 G17 G19 N01 N02
+illustrat(?:es|ed|ing),Conclusion,0,32,0,
+illustrat(?:es|ed|ing),Figure captions,2,32,4,G01 G17
+shows?,Abstract,6,32,7,B10 G02 G11 G12 G15 G25
+shows?,Introduction,22,32,41,B01 B03 B04 B10 B11 G02 G03 G04 G05 G07 G08 G09 G12 G13 G15 G16 G17 G20 G22 G24 G25 N02
+shows?,Methods,1,28,1,G22
+shows?,Results and Discussion,31,32,249,B01 B02 B03 B04 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G24 G25 N01 N02
+shows?,Conclusion,12,32,15,B01 B02 B04 B07 B10 B11 G02 G09 G11 G12 G18 G22
+shows?,Figure captions,13,32,45,B07 B08 B10 B11 G01 G05 G08 G09 G12 G17 G18 G20 N02
+indicat(?:e|es|ed|ing),Abstract,1,32,1,B03
+indicat(?:e|es|ed|ing),Introduction,11,32,11,B02 B03 B11 G04 G05 G07 G08 G11 G13 G15 N01
+indicat(?:e|es|ed|ing),Methods,5,28,5,B02 G02 G03 G14 N02
+indicat(?:e|es|ed|ing),Results and Discussion,32,32,184,B01 B02 B03 B04 B07 B08 B10 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G15 G16 G17 G18 G19 G20 G22 G24 G25 N01 N02
+indicat(?:e|es|ed|ing),Conclusion,3,32,3,B03 G01 G11
+indicat(?:e|es|ed|ing),Figure captions,2,32,2,G03 G08
+suggest(?:s|ed|ing)?,Abstract,0,32,0,
+suggest(?:s|ed|ing)?,Introduction,2,32,2,B03 G03
+suggest(?:s|ed|ing)?,Methods,0,28,0,
+suggest(?:s|ed|ing)?,Results and Discussion,14,32,21,B01 B02 B03 B04 B07 B11 G01 G13 G14 G16 G18 G19 G24 N02
+suggest(?:s|ed|ing)?,Conclusion,0,32,0,
+suggest(?:s|ed|ing)?,Figure captions,0,32,0,
+demonstrat(?:e|es|ed|ing),Abstract,13,32,15,B01 B07 B08 B11 G01 G02 G09 G10 G14 G22 G24 G25 N01
+demonstrat(?:e|es|ed|ing),Introduction,12,32,20,B01 B02 B08 G09 G11 G15 G16 G17 G20 G22 G25 N01
+demonstrat(?:e|es|ed|ing),Methods,4,28,4,G01 G09 G19 G25
+demonstrat(?:e|es|ed|ing),Results and Discussion,26,32,70,B01 B02 B03 B07 B08 B10 B11 G02 G04 G05 G07 G08 G09 G10 G13 G14 G15 G16 G17 G18 G19 G22 G24 G25 N01 N02
+demonstrat(?:e|es|ed|ing),Conclusion,17,32,18,B02 G02 G03 G04 G07 G09 G10 G11 G13 G14 G15 G16 G17 G18 G22 N01 N02
+demonstrat(?:e|es|ed|ing),Figure captions,5,32,6,G07 G16 G17 G18 N01
+confirm(?:s|ed|ing)?,Abstract,1,32,1,G17
+confirm(?:s|ed|ing)?,Introduction,1,32,1,B11
+confirm(?:s|ed|ing)?,Methods,0,28,0,
+confirm(?:s|ed|ing)?,Results and Discussion,25,32,52,B01 B02 B03 B04 B08 B11 G03 G04 G05 G07 G08 G09 G10 G12 G13 G15 G16 G17 G18 G19 G20 G22 G25 N01 N02
+confirm(?:s|ed|ing)?,Conclusion,4,32,4,G04 G16 G17 G20
+confirm(?:s|ed|ing)?,Figure captions,0,32,0,
+can be attributed to,Abstract,0,32,0,
+can be attributed to,Introduction,0,32,0,
+can be attributed to,Methods,0,28,0,
+can be attributed to,Results and Discussion,4,32,8,B02 B03 G13 G24
+can be attributed to,Conclusion,0,32,0,
+can be attributed to,Figure captions,0,32,0,
+attributed to,Abstract,1,32,1,B01
+attributed to,Introduction,3,32,3,B02 G02 N01
+attributed to,Methods,0,28,0,
+attributed to,Results and Discussion,16,32,32,B01 B02 B03 B04 B07 B11 G04 G07 G13 G14 G16 G18 G19 G24 G25 N02
+attributed to,Conclusion,1,32,1,B04
+attributed to,Figure captions,0,32,0,
+consistent with,Abstract,0,32,0,
+consistent with,Introduction,0,32,0,
+consistent with,Methods,0,28,0,
+consistent with,Results and Discussion,19,32,26,B01 B02 B03 B04 B07 B11 G03 G05 G07 G08 G10 G11 G13 G14 G15 G16 G24 N01 N02
+consistent with,Conclusion,0,32,0,
+consistent with,Figure captions,0,32,0,
+to investigate,Abstract,0,32,0,
+to investigate,Introduction,1,32,1,B03
+to investigate,Methods,1,28,1,G02
+to investigate,Results and Discussion,8,32,11,B02 B03 G04 G09 G12 G13 G14 N02
+to investigate,Conclusion,1,32,1,B08
+to investigate,Figure captions,0,32,0,
+to further,Abstract,0,32,0,
+to further,Introduction,3,32,3,G01 G03 G07
+to further,Methods,1,28,1,B08
+to further,Results and Discussion,21,32,34,B01 B02 B10 B11 G01 G03 G05 G07 G08 G09 G10 G11 G12 G13 G16 G17 G18 G24 G25 N01 N02
+to further,Conclusion,1,32,1,G07
+to further,Figure captions,1,32,1,G14
+to demonstrate,Abstract,1,32,1,G01
+to demonstrate,Introduction,1,32,1,G25
+to demonstrate,Methods,3,28,3,G01 G09 G19
+to demonstrate,Results and Discussion,10,32,13,B02 B03 B08 G02 G10 G14 G17 G19 G25 N01
+to demonstrate,Conclusion,0,32,0,
+to demonstrate,Figure captions,0,32,0,
+in order to,Abstract,0,32,0,
+in order to,Introduction,0,32,0,
+in order to,Methods,1,28,1,B03
+in order to,Results and Discussion,8,32,10,B03 B08 B10 B11 G03 G13 G14 G22
+in order to,Conclusion,0,32,0,
+in order to,Figure captions,0,32,0,
+it is worth noting,Abstract,1,32,1,G11
+it is worth noting,Introduction,1,32,1,G11
+it is worth noting,Methods,0,28,0,
+it is worth noting,Results and Discussion,4,32,6,B07 B08 G11 G13
+it is worth noting,Conclusion,0,32,0,
+it is worth noting,Figure captions,0,32,0,
+it should be noted,Abstract,0,32,0,
+it should be noted,Introduction,0,32,0,
+it should be noted,Methods,0,28,0,
+it should be noted,Results and Discussion,0,32,0,
+it should be noted,Conclusion,0,32,0,
+it should be noted,Figure captions,0,32,0,
+in summary,Abstract,0,32,0,
+in summary,Introduction,0,32,0,
+in summary,Methods,0,28,0,
+in summary,Results and Discussion,1,32,1,B07
+in summary,Conclusion,5,32,5,B01 B02 G08 G15 G24
+in summary,Figure captions,0,32,0,
+in conclusion,Abstract,0,32,0,
+in conclusion,Introduction,0,32,0,
+in conclusion,Methods,0,28,0,
+in conclusion,Results and Discussion,2,32,2,G07 G13
+in conclusion,Conclusion,2,32,2,B04 G09
+in conclusion,Figure captions,0,32,0,
+for the first time,Abstract,1,32,1,B03
+for the first time,Introduction,1,32,1,G05
+for the first time,Methods,0,28,0,
+for the first time,Results and Discussion,0,32,0,
+for the first time,Conclusion,3,32,3,B03 B04 G24
+for the first time,Figure captions,0,32,0,
+novel,Abstract,2,32,2,B07 G05
+novel,Introduction,3,32,3,G13 G14 N01
+novel,Methods,0,28,0,
+novel,Results and Discussion,1,32,1,B11
+novel,Conclusion,1,32,1,B08
+novel,Figure captions,0,32,0,
+excellent,Abstract,4,32,4,B07 B11 G01 G08
+excellent,Introduction,3,32,4,B07 G13 G14
+excellent,Methods,1,28,1,G25
+excellent,Results and Discussion,9,32,14,G01 G08 G09 G17 G19 G24 G25 N01 N02
+excellent,Conclusion,1,32,1,B07
+excellent,Figure captions,1,32,1,G03
+significantly,Abstract,5,32,5,B02 B07 G07 G12 G15
+significantly,Introduction,10,32,10,B02 B03 B07 G04 G15 G16 G20 G25 N01 N02
+significantly,Methods,0,28,0,
+significantly,Results and Discussion,18,32,41,B02 B07 G02 G04 G05 G11 G12 G13 G14 G15 G16 G17 G18 G19 G24 G25 N01 N02
+significantly,Conclusion,6,32,7,G01 G04 G11 G12 G18 N01
+significantly,Figure captions,2,32,2,G02 G05
+superior,Abstract,2,32,2,B02 B11
+superior,Introduction,5,32,5,B07 G02 G05 G08 G14
+superior,Methods,0,28,0,
+superior,Results and Discussion,10,32,19,B01 B07 B11 G02 G08 G09 G13 G19 G25 N01
+superior,Conclusion,3,32,4,B07 B11 G08
+superior,Figure captions,1,32,1,N01
+were prepared,Abstract,0,32,0,
+were prepared,Introduction,0,32,0,
+were prepared,Methods,24,28,29,B01 B02 B03 B07 B08 B10 B11 G01 G03 G04 G05 G07 G09 G10 G12 G13 G14 G16 G17 G18 G19 G20 G22 N01
+were prepared,Results and Discussion,4,32,4,B03 G02 G07 G08
+were prepared,Conclusion,0,32,0,
+were prepared,Figure captions,0,32,0,
+was prepared,Abstract,0,32,0,
+was prepared,Introduction,0,32,0,
+was prepared,Methods,10,28,17,G05 G09 G10 G12 G17 G18 G19 G25 N01 N02
+was prepared,Results and Discussion,3,32,3,B02 B08 N01
+was prepared,Conclusion,0,32,0,
+was prepared,Figure captions,0,32,0,
+was used,Abstract,0,32,0,
+was used,Introduction,0,32,0,
+was used,Methods,24,28,56,B01 B02 B03 B07 B08 B10 B11 G01 G03 G04 G05 G09 G10 G11 G12 G13 G14 G16 G17 G19 G20 G22 G25 N02
+was used,Results and Discussion,19,32,31,B01 B02 B07 B10 G01 G02 G03 G05 G09 G10 G11 G13 G15 G16 G17 G19 G20 G24 N02
+was used,Conclusion,1,32,1,B07
+was used,Figure captions,0,32,0,
+were used,Abstract,0,32,0,
+were used,Introduction,0,32,0,
+were used,Methods,13,28,18,B01 B02 B07 G01 G02 G03 G05 G11 G13 G16 G17 G19 G25
+were used,Results and Discussion,4,32,5,B03 G17 G19 G22
+were used,Conclusion,0,32,0,
+were used,Figure captions,0,32,0,
+was performed,Abstract,0,32,0,
+was performed,Introduction,0,32,0,
+was performed,Methods,7,28,7,B02 B08 B10 G01 G02 G25 N02
+was performed,Results and Discussion,6,32,6,B07 G07 G08 G09 G12 G24
+was performed,Conclusion,0,32,0,
+was performed,Figure captions,0,32,0,
+were performed,Abstract,0,32,0,
+were performed,Introduction,0,32,0,
+were performed,Methods,18,28,23,B01 B02 B07 B10 B11 G01 G03 G04 G07 G09 G12 G14 G16 G17 G18 G19 G20 G22
+were performed,Results and Discussion,2,32,4,G24 N01
+were performed,Conclusion,0,32,0,
+were performed,Figure captions,0,32,0,
+schematic illustration,Abstract,0,32,0,
+schematic illustration,Introduction,0,32,0,
+schematic illustration,Methods,0,28,0,
+schematic illustration,Results and Discussion,0,32,0,
+schematic illustration,Conclusion,0,32,0,
+schematic illustration,Figure captions,26,32,33,B03 B04 B07 B08 B11 G01 G02 G03 G04 G05 G07 G08 G09 G10 G11 G12 G13 G14 G17 G18 G19 G22 G24 G25 N01 N02
+electrochemical performance,Abstract,2,32,4,G02 G09
+electrochemical performance,Introduction,9,32,15,B02 B03 B04 G03 G09 G12 G13 G14 G17
+electrochemical performance,Methods,5,28,6,G02 G04 G13 G14 N01
+electrochemical performance,Results and Discussion,20,32,49,B03 B07 B08 G01 G02 G03 G04 G08 G09 G10 G12 G13 G14 G15 G17 G18 G19 G20 G24 G25
+electrochemical performance,Conclusion,10,32,10,B02 B04 B07 G02 G03 G09 G13 G14 G22 G24
+electrochemical performance,Figure captions,14,32,17,G04 G05 G07 G09 G10 G11 G13 G14 G16 G17 G19 G20 G24 G25
+working mechanism,Abstract,2,32,2,G04 G05
+working mechanism,Introduction,0,32,0,
+working mechanism,Methods,0,28,0,
+working mechanism,Results and Discussion,5,32,6,G04 G05 G09 G10 G18
+working mechanism,Conclusion,1,32,1,G05
+working mechanism,Figure captions,4,32,4,G01 G04 G09 N01
+practical application(?:s)?,Abstract,2,32,2,G01 G03
+practical application(?:s)?,Introduction,4,32,4,B11 G02 G04 G17
+practical application(?:s)?,Methods,0,28,0,
+practical application(?:s)?,Results and Discussion,9,32,10,B07 B08 B10 G02 G09 G17 G18 G22 G24
+practical application(?:s)?,Conclusion,2,32,2,G03 G22
+practical application(?:s)?,Figure captions,0,32,0,
+wider application(?:s)?,Abstract,7,32,7,G04 G05 G07 G10 G12 G18 N01
+wider application(?:s)?,Introduction,6,32,6,G05 G07 G10 G13 G20 N01
+wider application(?:s)?,Methods,0,28,0,
+wider application(?:s)?,Results and Discussion,2,32,2,G05 G10
+wider application(?:s)?,Conclusion,0,32,0,
+wider application(?:s)?,Figure captions,0,32,0,

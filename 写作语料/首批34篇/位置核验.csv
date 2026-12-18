@@ -1,0 +1,97 @@
+﻿编号,章节,Herein 首次出现的字符位置比例,末句含 expected to,原文末句
+B01,A,0.3328,0,We expect that the ionothermal method will have implications for the use of ChCl–urea mixture-based ionic liquids in the large-scale synthesis of advanced functional materials.
+B01,I,,0,The supercapacitive performance of nanoflower-like (NF) NiO is also investigated.
+B01,C,,1,The environmentally benign strategy proposed in this study is expected to open up a method for the practical use of ionothermal synthesis for preparing energy storage materials.
+B02,A,,0,The underlying mechanism discussed in this work provides guidance on structural design of advanced energy storage materials.
+B02,I,,0,The underlying mechanism correlating microstructure and electrochemical performance of the Co-based compounds is discussed systematically.
+B02,C,,0,This study provides enough evidence that the electrode with a mesoporous nanosheet structure constructed by fine grains could benefit the electrochemical performance due to the higher strain-mediated capability of the architecture.
+B03,A,,0,"The innovative methodology developed in this work should be widely applicable based on the mechanism we investigated, thus providing a fast, simple and cheap way towards LDH with large interplanar spacings."
+B03,I,,0,"As a representative demonstration of the enhanced electrochemical activity of LDH with 11.3 Å (003) space, we provide their electrochemical performance when used as pseudocapacitor material and oxygen evolution reaction (OER) catalyst."
+B03,C,,0,The innovative synthetic route and formation mechanism should not be limited to the materials reported in this work but be of general interest.
+B04,A,,0,This work reports that an anomalous self-reduction phenomenon can occur for Ni LDH synthesized from an ionic liquid system.
+B04,I,,0,"Finally, we show that the introduction of HCP Ni into the NiO matrix can improve the electrochemical performance in a general way (electro-catalysis, supercapacitors and Li-ion cells) by enhancing conductivity and reducing phase-transition-strain."
+B04,C,,0,"This work reveals the mechanism of an unusual self-reduction phenomenon and provides a facile way to embed HCP Ni into NiO, which is challenging using traditional methods."
+B07,A,,0,A highloading asymmetric capacitor with excessive activated carbon (⟦缺字⟧10 mg 3D-ICHA a-Ni(OH)2 vs ⟦缺字⟧60 mg activated carbon) is demonstrated and it works very steadily even after 20 000 charge/discharge cycles.
+B07,I,0.673,0,"We also assembled a hybrid device based on the 3D-ICHA a-Ni(OH)2 positive electrode and the activated carbon (AC) negative electrode, which delivers an excellent supercapacitive performance."
+B07,C,,1,The environmentally benign strategy proposed in this study is expected to open up the practical use of the cation–anion double hydrolysis process for preparing energy storage materials.
+B08,A,,0,Our superlattice synthesis strategy and its energy applications demonstrate the potential to design artificial 2D materials.
+B08,I,,0,The full-cell device could maintain 67.4 % of its initial capacitance after 10000 charge/discharge cycles.
+B08,C,,0,"Such well-controlled, low-cost, high-yield process for self-assembling periodic stacks of 2D charged sheets opens new avenues to investigate vertically stacked artificial 2D materials and their applications in electrochemical energy storage and electrocatalysis."
+B10,A,,0,We propose the unique structural behavior of T-Nb2O5 is due to the existance of large amounts of intermediate phases between the original and lithiated state of T-Nb2O5.
+B10,I,,0,"Because sizing down the material to sub-10 nm is no longer a necessity, this type of mechanism would provide possibility to improve the volumetric loading of the active material, though to our knowledge, there are still no such reports."
+B10,C,,0,"It’s promising to find other materials that show capacitor-like electrochemical behavior with bulk reaction, if they have similar phase characteristics."
+B11,A,,0,"Such structure, involving a porous, stable and active matrix and a high-capacity filler in the pores could be a general structural guidance for making electrode materials with high volumetric specific capacity."
+B11,I,,0,"This result provides a general paradigm, namely loading high-capacity alloy-type material into a stable conversion-type porous matrix with moderate-capacity, to design material structures with high volumetric specific capacity while the lithiation strain is redistributed."
+B11,C,,0,"This result should provide a general guidance on designing materials with high volumetric capacity, namely integrating the alloying-type and the conversiontype materials in a bio-inspired brocosome structure, within which the two type of materials could mutually promote their volumetric specific capacity and cycle stability."
+G01,A,0.0901,0,An asymetric lithium-ion capacitor was assembled using active carbon as cathode to demonstrate its performance in practical device.
+G01,I,0.665,0,The results provide paradigm for designing pseudocapacitive materials with high volumetric specific capacity.
+G01,C,,0,Structural analysis indicates that a solid-solution type electrochemical reaction process is the key for the material to achieve batterylike capacity with capacitor-like electrochemical kinetic.
+G02,A,0.2547,1,Our design strategy of ternary DES with regulated RDS is expected to have both scientific and technological significance in the field of hydrometallurgical recycling of LIBs.
+G02,I,0.7839,1,Such a strategy of regulating the rate-determining step based on a ternary DES is expected to be a general approach for developing a green solvent with high efficiency in LIBs recycling.
+G02,C,,0,"The further extraction and regeneration of valuable materials from the leaching solution is easy and efficient, thus enabling the design strategy of ternary DES to be of both scientific and technological significance."
+G03,A,0.3434,1,"The simultaneous realization of high efficiency, green and closed-loop process is expected to push the DES into practical application for recycling the electrodes of LIBs."
+G03,I,0.7642,1,"The simultaneous achievement of high efficiency, mild reaction condition, and easy recovery in such proton-active DES is expected to provide practical pathway for the recycling of LIBs."
+G03,C,,1,"The simultaneous achievement of closed-loop, green and high efficiency is expected to push DES into practical applications."
+G04,A,0.3894,1,The successful suppression of self-discharge based on designing device configuration is expected to be universally viable for other capacitive materials.
+G04,I,0.7419,1,Such a strategy of designing device configuration for suppressing selfdischarge is expected to be universally viable for other capacitive materials where the charged/discharged state is achieved by the adsorption/desorption of one type of charge carrier.
+G04,C,,1,This provides a general strategy to suppress the self-discharge of supercapacitors and is expected to work for other materials systems.
+G05,A,0.2938,1,The successful suppressing of self-discharge based on the device-level conjugated configuration is expected to serve as a general strategy for various types symmetric supercapacitors.
+G05,I,0.6768,0,This result is far more superior to conventional AC/AC symmetric supercapacitor and provides a general strategy for suppressing self-discharge.
+G05,C,,1,Such strategy based on configuring device structure is expected to be provide a general method for suppressing the self-discharge of supercapacitors.
+G07,A,0.2798,1,These results are expected to provide a general guidance for designing materials specifically for constructing conjugated supercapacitors with high initial energy density and alleviated self-discharge.
+G07,I,0.7137,1,These results are expected to provide a general strategy for suppressing self-discharge based on conjugated device configuration as well as the further improvement of materials used for constructing such devices.
+G07,C,,1,Such design strategy combining rationally designed device-level configuration and stabilized materials for such conjugated device is expected to be generally feasible for constructing supercapacitors with alleviated selfdischarge and high energy density.
+G08,A,,0,This work proposes new insights for harmonizing mechanics and electrochemistry of energy storage devices to achieve high energy density under flexible extremes.
+G08,I,,0,"The strategy of mechano-graded electrodes is not limited to specific material systems, thus being generally applicable for fabricating other flexible power supply components with improved bendability while maintaining high energy density."
+G08,C,,0,"Such mechano-graded design should not only enable the commercialization of flexible LIBs, but also be useful for designing other flexible electronic devices with superior flexibility while not sacrificing other significant performance."
+G09,A,0.2048,1,"The simultaneous realization of robust electrochemical performance, capability for flexible integration, and function extensibility in MTPC is expected to push the developments for various high-end flexible electronics that require stable input of energy."
+G09,I,0.7918,1,"The MTPC design is expected to meet the demand of next-generation flexible devices which require high energy density, stable output, and function extensibility."
+G09,C,,0,Our research shows that MTPC has significant potential to be used in high-end flexible electronics where high electrochemical performance and function extensibility are necessary.
+G10,A,,1,This work is expected to provide general guidance for optimizing the active materials for conjugated supercapacitors.
+G10,I,0.6201,1,These results are expected to provide a general strategy to combat self-discharge based on device-scale configuration and shed light on mechanisms for optimizing suitable materials for such devices.
+G10,C,,1,The proposed conjugated configuration as well as the optimization strategy of active materials for such conjugated devices is expected to provide a general and powerful approach for alleviating the self-discharge behavior for supercapacitors.
+G11,A,0.3001,0,This work provides a general guidance for suppressing self-discharge for supercapacitors.
+G11,I,0.786,1,"This work is expected to unravel the influence of the solid-state diffusion energy barrier on the selfdischarge process, thus providing a general guidance for suppressing self-discharge."
+G11,C,,1,This work is expected to provide general guidance for suppressing self-discharge for fast charge/discharge electrochemical energy storage devices.
+G12,A,0.197,1,This work is expected to provide a general method for quantifying the synergistic effect and guide the design of composite materials with specific mode of forming the composite.
+G12,I,0.7378,1,This work is expected to provide a general guidance for evaluating synergistic effect and reveal the significant influence of modes for forming composite materials on self-discharge of supercapacitors.
+G12,C,,1,The experimental method reported in this work is not limited to specific material system and is expected to be generally applicable for evaluating other composite materials used for suppressing self-discharge.
+G13,A,0.2095,1,These results are expected to guide the further optimization of electrolytes with suppressed self-discharge.
+G13,I,0.6562,1,This work is expected to serve as preliminary guidance for the optimization of the electrolytes in supercapacitors.
+G13,C,,1,These results are expected to guide for designing high-performance electrolytes with suppressed self-discharge.
+G14,A,0.2936,1,The strategy based on the dynamic regulation of Ksp is expected to provide a general method for designing a reusable leachant for the hydrometallurgical recycling of the electrodes of spent LIBs.
+G14,I,,1,This work is expected to provide a general strategy for realizing the reusability of leachate in the hydrometallurgical recycling process for spent LIBs.
+G14,C,,1,This strategy is expected to provide a general guidance for realizing the reusability of other kinds of leachate for hydrometallurgical recycling of valuable elements from spent LIBs.
+G15,A,0.2566,1,Our strategy is expected to be generally applicable and highly competent for industrial applications.
+G15,I,0.6148,1,The successful realization of reusable leachate for multi-elements recycling is expected to provide significant advancement for large-scale hydrometallurgical recycling of EoL-LIBs with cost and environmental effectiveness.
+G15,C,,1,"The strategy presented here has fundamentally improved the recycling process for extracting multiple metal elements without adding precipitate to achieve reusability of the leachate, which is expected to push the frontiers for the practical recycling of EoL-LIBs with higher economic benefits."
+G16,A,0.2202,0,"Considering that our strategy is not limited to a specific materials system, it could be extended to recycle other valuable materials (including LCO or NCM 811) with minimal leachate usage."
+G16,I,0.6888,1,"Considering that our lean-leachate recycling strategy is not limited to specific chemicals, this work is expected to provide a general strategy for the realization of lean-leachate recycling for other valuable materials from spent LIBs."
+G16,C,,1,Our strategy for realizing leanleachate recycling is expected to provide a general method for the efficient and economic recycling of spent lithium-ion batteries.
+G17,A,,1,The SRAL strategy is expected to be generally applicable in various flexible devices that involve the integration of rigid components onto flexible substrates.
+G17,I,0.6382,1,"This work is expected to provide theoretical guidance and a general strategy for aligning the maximum produced stress and the maximum allowable stress in the device, thus pushing the design, and fabrication of directly integrated flexible batteries for high-end flexible electronics."
+G17,C,,1,The SRAL strategy is expected to be generally effective for other flexible electronics which involves the integration of rigid units on flexible substrates.
+G18,A,,0,Our strategy for suppressing self-discharge based on device-level design is anticipated to be generally applicable for various interdigital devices.
+G18,I,0.6422,1,"Our strategy is not limited to specific type of materials, thus being expected to provide a general strategy for inhibiting self-discharge of interdigital supercapacitors."
+G18,C,,1,The strategy based on device-level design is expected to offer a new yet general method for suppressing self-discharge for interdigital devices.
+G19,A,0.1518,1,"Our strategy, which utilizes the extractant as an H+ diffusion pump, is expected to be generally applicable for realizing continuous and efficient production in various hydrometallurgical processes."
+G19,I,0.6772,1,Our strategy by using extractant as a H+ diffusion pump is expected to provide general guidance for achieving continuous hydrometallurgical protocols with high efficiency.
+G19,C,,0,"Our strategy based on using the extractant as the H+ diffusion pump is not limited to specific materials, thus being expected for realizing highly efficient continuous protocol for various chemical engineering protocols."
+G20,A,0.2215,1,The quantitive unravelling of the governing role for diffusion barrier is expected to provide general guidance for suppressing self-discharge of supercapacitors.
+G20,I,,0,"The functioning process of such conjugatedly configured supercapacitors is accompanied with the transfer of single type of the charge carrier between similar electrode-electrolyte interface at both the cathode and anode, which can be used to monitor how the continuously tunable property of the electrode could determine the self-discharge process without involving asymmetric reaction environment at both electrodes."
+G20,C,,1,The quantitive unravelling for the previously unknown role of energy barrier on self-discharge is expected to shed light on new understanding and guide the strategy for suppressing self-discharge of supercapacitors.
+G22,A,0.2354,1,This work is expected to provide a general strategy for achieving the reusability of biomass leachate for the recovery of wasted NCM cathode.
+G22,I,0.7404,1,This work is expected to provide a general strategy for realizing the reusability of biomass leachate for the recycling of wasted NCM cathode.
+G22,C,,1,This work is expected to provide a general strategy for realizing the reusability of biomass leachate during the recycling of wasted NCM cathode and to promote the practical application of biomass leachate in EoL-LIBs.
+G24,A,0.2825,1,This work is expected to provide a general strategy to achieve high-temperature hydrogel electrolyte.
+G24,I,0.7724,1,"As the hydrophobic association effect and highly concentrated salt ions do not only occur in specific material systems, this work is expected to provide general guidance on achieving thermally stable hydrogels for various applications."
+G24,C,,0,This work opens up a general concept for the design of green hydrogel electrolytes with wide temperature range.
+G25,A,,1,"The advantages including high energy density, robustness, and broad slurry compatibility are expected to offer a universal strategy for high-energy flexible energy storage."
+G25,I,0.616,1,"Considering the fabrication protocol is efficient (electrodes with 0.7 mm thickness can be printed in one step) and versatile (the slurry is compatible with various active materials), our strategy is expected to be generally applicable for realizing well-aligned high-loading printed electrodes used in flexible electronics."
+G25,C,,0,"By realizing well-alignment and crack-free printed electrodes with high loading, this work establishes a scalable paradigm for flexible power sources with high energy density and robustness."
+N01,A,,0,"This work establishes a universal strategy for evaluating the synergistic self-discharge effects for composites, which could guide the targeted structural design of composite materials with alleviated self-discharge."
+N01,I,0.744,1,This work is expected to provide universal protocol for evaluating the synergistic effects of composite materials with similar composition but different structures on self-discharge.
+N01,C,,1,"Considering that the conjugatedly configured device for evaluating selfdischarge of supercapacitor materials is not limited to specific material system, it is expected to offer a universally applicable and quantified strategy for evaluating other composite materials designed to mitigate self-discharge."
+N02,A,0.2513,1,Our strategy for realizing reusability of leachate for selective recovery of multiple metal elements is expected to offer a general solution with high economic and environmental value for recycling of spent batteries.
+N02,I,0.6497,1,The successful realization of selective extraction of multiple metal elements while realizing reusability of leachate based on reversible regulation of solubility is expected to provide a general strategy for developing highly efficient hydrometallurgical recycling process for spent lithium batteries.
+N02,C,,1,"Considering the high leaching efficiency, mild reagents, and reusability of leachate, our protocol for selective separation of multiple elements using reusable leachate is expected to offer a universal strategy for developing green, economical, and efficient hydrometallurgical recovery processes."

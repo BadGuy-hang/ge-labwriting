@@ -1,0 +1,79 @@
+﻿匹配式,该表达增加的段落,该表达减少的段落,增加样本,减少样本
+herein,2,0,S046 S113,
+"herein, we",3,0,S113 S126 S133,
+"herein, we report",2,0,S114 S133,
+in this work,1,0,S111,
+this work,4,1,S087 S096 S111 S115,S152
+we,8,7,S096 S101 S113 S126 S133 S140 S148 S151,S007 S046 S049 S078 S087 S116 S186
+our,12,3,S007 S049 S068 S069 S088 S132 S149 S151 S152 S157 S165 S186,S046 S142 S156
+is expected to,6,1,S114 S115 S126 S130 S133 S152,S116
+are expected to,1,0,S007,
+expected to,7,1,S007 S114 S115 S126 S130 S133 S152,S116
+is anticipated to,0,0,,
+provide,8,1,S046 S049 S097 S126 S133 S142 S152 S157,S116
+general,5,1,S046 S126 S133 S151 S152,S088
+guidance,1,0,S133,
+strategy,2,1,S152 S186,S087
+based on,9,1,S033 S069 S087 S102 S106 S110 S115 S128 S133,S158
+due to,5,2,S091 S126 S145 S156 S157,S098 S152
+using,5,4,S049 S101 S110 S163 S164,S028 S046 S114 S133
+by using,0,0,,
+enabled by,1,0,S104,
+realiz(?:e|ing|ed|ation),9,0,S096 S098 S104 S111 S112 S113 S114 S115 S126,
+achiev(?:e|ed|ing|ement),6,8,S113 S115 S126 S133 S152 S186,S087 S096 S114 S129 S130 S156 S158 S165
+hinder(?:s|ed|ing)?,0,0,,
+challeng(?:e|es|ing),3,2,S096 S114 S157,S128 S129
+limited by,0,0,,
+suffer(?:s|ed)? from,0,0,,
+however,2,2,S114 S132,S145 S149
+although,0,1,,S007
+despite,1,0,S007,
+therefore,1,1,S007,S130
+thus,8,2,S007 S104 S113 S114 S126 S130 S158 S186,S142 S156
+meanwhile,3,1,S104 S140 S141,S091
+furthermore,1,1,S091,S156
+in addition,0,1,,S128
+accordingly,1,0,S140,
+consequently,0,0,,
+for comparison,1,0,S069,
+compared with,2,1,S033 S069,S148
+compared to,5,4,S092 S111 S131 S148 S164,S046 S049 S088 S158
+higher than,1,2,S149,S012 S144
+lower than,0,1,,S092
+as shown in,2,3,S113 S151,S069 S098 S145
+as can be seen,0,0,,
+illustrat(?:es|ed|ing),0,0,,
+shows?,11,2,S012 S033 S047 S069 S092 S098 S102 S113 S130 S133 S149,S022 S116
+indicat(?:e|es|ed|ing),10,2,S096 S097 S101 S102 S104 S144 S145 S148 S151 S164,S078 S088
+suggest(?:s|ed|ing)?,0,2,,S049 S151
+demonstrat(?:e|es|ed|ing),7,2,S069 S096 S115 S126 S140 S149 S151,S046 S078
+confirm(?:s|ed|ing)?,0,1,,S068
+can be attributed to,0,0,,
+attributed to,0,0,,
+consistent with,2,0,S102 S145,
+to investigate,0,0,,
+to further,2,1,S092 S109,S145
+to demonstrate,3,0,S096 S149 S151,
+in order to,0,3,,S001 S096 S109
+it is worth noting,0,0,,
+it should be noted,0,0,,
+in summary,0,0,,
+in conclusion,0,0,,
+for the first time,0,2,,S133 S152
+novel,0,2,,S087 S126
+excellent,1,5,S104,S068 S114 S116 S133 S148
+significantly,2,4,S088 S149,S049 S092 S144 S151
+superior,0,0,,
+were prepared,0,0,,
+was prepared,0,0,,
+was used,5,0,S068 S096 S101 S102 S141,
+were used,0,1,,S145
+was performed,0,0,,
+were performed,0,0,,
+schematic illustration,1,1,S104,S084
+electrochemical performance,2,5,S047 S115,S068 S133 S151 S152 S165
+working mechanism,0,2,,S049 S079
+practical application(?:s)?,3,0,S114 S115 S149,
+wider application(?:s)?,1,0,S087,
+indicating,8,3,S096 S097 S101 S102 S104 S148 S151 S164,S068 S078 S088
+show,8,0,S047 S069 S092 S098 S102 S113 S130 S133,
