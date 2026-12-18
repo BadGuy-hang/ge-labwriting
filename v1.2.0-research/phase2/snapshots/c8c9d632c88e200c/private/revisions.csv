@@ -1,0 +1,191 @@
+﻿id,record,paragraph,category,analysis,view,stage,action,function,cards,flags,analysis_author,family
+S001,R001,P12,论证与结构,从应用需求引出为何要去掉刚性封装,two_sided,style,derived_only,应用需求与封装,K02-3c5a1850236df0,placeholder_or_encoding near_revision,analyst,paper:G18
+S002,R001,P13,措辞与术语,把响应、反应部位与可选组分的关系说清,two_sided,none,manual_review,,,placeholder_or_encoding,analyst,paper:G18
+S003,R001,P14,措辞与术语,区分使用场景与测试条件，保留可能性,two_sided,style,derived_only,应用场景,K02-d0d7e72334331a,placeholder_or_encoding,analyst,paper:G18
+S004,R001,P15,证据与条件,点明正负极，比较时统一静置时长，xx 待补,embedded_cjk,draft_check,derived_only,静置时间与电压保持率,K02-73f8ff16593dbf,embedded_cjk number_delta placeholder_or_encoding long,analyst,paper:G18
+S005,R001,P26,措辞与术语,句中大小写,two_sided,none,manual_review,,,,analyst,paper:G18
+S006,R001,P42,排版与事务,行距要求,one_sided,none,excluded,,,administrative one_sided embedded_cjk number_delta short,analyst,paper:G18
+S007,R001,P52,论证与结构,用已有优势引出自放电瓶颈和电极不对称,two_sided,style,derived_only,优势转局限,K02-d350d2561738bb,number_delta long,analyst,paper:G18
+S008,R001,P54,图表与图注,示意图点明反应环境和浓度梯度,two_sided,style,derived_only,示意图,K02-634ae79cfd69ba,,analyst,paper:G18
+S009,R001,P77,排版与事务,图注细节，未见英文词序变化,same_text,style,derived_only,单位空格,K02-a2c22294df7a01,administrative same_text,analyst,paper:G18
+S010,R003,P36,措辞与术语,复合形容词、主谓一致和电极复数,two_sided,style,derived_only,复合修饰语,K02-04ea4613a54eda,long near_revision,analyst,paper:G18
+S011,R003,P37,论证与结构,先材料表征，再三电极，再器件,one_sided,draft_check,derived_only,材料到器件,K02-42407d8c6382c3,one_sided embedded_cjk number_delta,analyst,paper:G18
+S012,R003,P38,证据与条件,分写两种材料静置时的行为，按行文排图,embedded_cjk,style,derived_only,并列样品行为,K02-ca4ece3e382bbf,embedded_cjk number_delta long,analyst,paper:G18
+S013,R004,P106,图表与图注,把形貌与结构表征区分开,two_sided,draft_check,derived_only,形貌与结构,K04-d59a466e9f61ab,,analyst,paper:G18
+S014,R004,P122,图表与图注,精简并列项,two_sided,none,manual_review,,,,analyst,paper:G18
+S015,R004,P277,措辞与术语,补足电极角色,two_sided,draft_check,derived_only,电极身份,K04-e8c4a51c3aa7f6,,analyst,paper:G18
+S016,R004,P278,排版与事务,空白变动,empty_pair,none,excluded,,,administrative empty_pair short duplicate,analyst,paper:G18
+S017,R004,P279,证据与条件,以电压保持率表述衰减速率，表达式需看原稿,two_sided,draft_check,derived_only,自放电,K04-0408edd2f813dd,number_delta,analyst,paper:G18
+S018,R004,P280,证据与条件,对齐静置时间术语,one_sided,draft_check,derived_only,自放电,K04-0408edd2f813dd,one_sided short,analyst,paper:G18
+S019,R005,P95,图表与图注,组图高度对齐,embedded_cjk,none,layout_only,,,embedded_cjk,analyst,paper:G18
+S020,R005,P116,图表与图注,弱化分隔线，避免争夺注意力,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S021,R006,P49,排版与事务,随正文联动调整,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G18
+S022,R006,P52,图表与图注,列明电极及电解质，突出注意事项,two_sided,draft_check,derived_only,电极身份,K04-e8c4a51c3aa7f6,,analyst,paper:G18
+S023,R006,P63,措辞与术语,明确载流离子,embedded_cjk,none,manual_review,,,embedded_cjk,analyst,paper:G18
+S024,R006,P107,图表与图注,总述尺寸，再分述串联、并联,two_sided,style,derived_only,串并联图注,K02-688c90be004779,,analyst,paper:G18
+S025,R006,P120,图表与图注,总述动力学对象与测试体系，阻抗坐标等比例,embedded_cjk,draft_check,derived_only,阻抗图,K02-c0b0e6e1f10014,embedded_cjk number_delta,analyst,paper:G18
+S026,R006,P121,图表与图注,子图合并与对齐,one_sided,none,layout_only,,,one_sided embedded_cjk number_delta,analyst,paper:G18
+S027,R006,P122,图表与图注,统一子图标号的位置,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S028,R006,P124,证据与条件,识别三电极体系，不能从材料臆测电极作用,two_sided,draft_check,derived_only,电极身份,K04-e8c4a51c3aa7f6,,analyst,paper:G18
+S029,R006,P126,图表与图注,箭头与右轴同色,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S030,R006,P127,图表与图注,箭头从曲线指向对应轴,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S031,R006,P128,图表与图注,统一刻度数量,one_sided,none,layout_only,,,one_sided embedded_cjk number_delta short,analyst,paper:G18
+S032,R006,P130,排版与事务,非词汇改动,empty_pair,none,excluded,,,administrative empty_pair short,analyst,paper:G18
+S033,R006,P132,图表与图注,限定动力学指标和对照器件，联动纵轴,embedded_cjk,style,derived_only,动力学图注,K02-1a3aee62f89138,embedded_cjk number_delta,analyst,paper:G18
+S034,R006,P139,排版与事务,按图号复核备注,one_sided,none,excluded,,,administrative one_sided embedded_cjk number_delta short,analyst,paper:G18
+S035,R006,P140,图表与图注,统一引导箭头,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S036,R006,P141,图表与图注,组别文字与图一致,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S037,R006,P142,图表与图注,刻度范围和比例自查,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S038,R006,P143,图表与图注,判断新增面板是否必要,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S039,R006,P160,图表与图注,先交代器件集成，再按连接方式组织,two_sided,style,derived_only,串并联图注,K02-688c90be004779,number_delta,analyst,paper:G18
+S040,R006,P161,图表与图注,标号和字体一致,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S041,R006,P162,图表与图注,弱化虚线,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S042,R006,P163,图表与图注,标出读者应当关注的元素,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S043,R007,P158,措辞与术语,全文统一容量术语，勿混淆电容,one_sided,draft_check,derived_only,比容量与比电容,K04-e25b18fcdcf29b,one_sided embedded_cjk,analyst,paper:G18
+S044,R008,P28,排版与事务,实验段非词汇改动,same_text,none,excluded,,,administrative same_text long near_revision,analyst,paper:G18
+S045,R008,P36,证据与条件,扩散速率与能垒是不同物理量，需核实,two_sided,draft_check,derived_only,扩散,K04-a9ddfce3443baf,long near_revision,analyst,paper:G18
+S046,R008,P40,论证与结构,先说明高负载需求，再引出打印方案,two_sided,style,derived_only,应用限制引出设计,K02-90acebaf35e183,placeholder_or_encoding,analyst,paper:G18
+S047,R008,P41,论证与结构,明确组装前先检验材料结构与性能,two_sided,draft_check,derived_only,材料到器件,K02-42407d8c6382c3,number_delta long near_revision,analyst,paper:G18
+S048,R009,P28,排版与事务,单位大小写,two_sided,style,derived_only,压力量纲,K02-521efc1de48c16,administrative long near_revision,analyst,paper:G18
+S049,R009,P47,论证与结构,用明确储能性质代替泛称，交代预处理状态,embedded_cjk,draft_check,derived_only,比容量与比电容,K04-e25b18fcdcf29b,embedded_cjk number_delta placeholder_or_encoding long,analyst,paper:G18
+S050,R010,P52,图表与图注,图中文字与首句保持一致,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S051,R010,P124,排版与事务,数字与单位间距,one_sided,style,derived_only,单位空格,K02-a2c22294df7a01,administrative one_sided embedded_cjk short,analyst,paper:G18
+S052,R010,P125,图表与图注,相同材料与参数固定配色,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S053,R010,P136,措辞与术语,缩写首定义，避免把吸附与嵌入混称,embedded_cjk,draft_check,derived_only,充电状态,K04-88782b01707202,embedded_cjk,analyst,paper:G18
+S054,R010,P138,图表与图注,跨图配色一致,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S055,R010,P153,图表与图注,面板配色,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S056,R011,P2,措辞与术语,特定构型术语的拼法，限本稿,two_sided,style,derived_only,共轭构型,K02-4f169896d5ec2a,,analyst,paper:G18
+S057,R011,P105,排版与事务,图与图注对齐,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G18
+S058,R011,P111,图表与图注,提高图中文字对比度,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S059,R011,P112,图表与图注,字体字重,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S060,R011,P113,图表与图注,统一最终字号,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G18
+S061,R011,P275,措辞与术语,构型形容词形式,two_sided,style,derived_only,共轭构型,K02-4f169896d5ec2a,short,analyst,paper:G18
+S062,R012,P37,图表与图注,局部作用放在放大图中标,embedded_cjk,none,layout_only,,,embedded_cjk,analyst,paper:G18
+S063,R012,P38,措辞与术语,阴阳极名称与形容词区分,one_sided,draft_check,derived_only,正负极,K04-0c52be8afa4c5d,one_sided embedded_cjk,analyst,paper:G18
+S064,R012,P39,图表与图注,标清全电池两侧组成,one_sided,draft_check,derived_only,正负极,K04-0c52be8afa4c5d,one_sided embedded_cjk number_delta,analyst,paper:G18
+S065,R012,P42,措辞与术语,介词后动名词,two_sided,style,derived_only,组装措辞,K02-57d387b77f6685,long near_revision,analyst,paper:G18
+S066,R012,P49,证据与条件,精度与过去分词，禁止自动取整,two_sided,draft_check,derived_only,有效数字,K02-6489d9f093fbd8,number_delta,analyst,paper:G18
+S067,R012,P52,论证与结构,按论证主题合并小节,embedded_cjk,none,manual_review,,,embedded_cjk number_delta,analyst,paper:G18
+S068,R012,P53,证据与条件,从电压或电流需求引出串并联，指出缺少并联结果,embedded_cjk,draft_check,derived_only,应用演示,K02-907f36395836d3,embedded_cjk number_delta placeholder_or_encoding long,analyst,paper:G18
+S069,R012,P54,证据与条件,把同类器件对比前移，用不同静置时长说明应用边界,embedded_cjk,draft_check,derived_only,应用演示,K02-907f36395836d3,embedded_cjk number_delta,analyst,paper:G18
+S070,R012,P58,图表与图注,展示真实测试姿态，避免暗示只一组可弯,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S071,R012,P59,图表与图注,平面与曲面展示分组,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G18
+S072,R013,P9,证据与条件,说明两极共享的条件,two_sided,style,derived_only,两极共用条件,K02-fec0115a0cd4b3,long,analyst,paper:G18
+S073,R013,P18,措辞与术语,用具体封装限制代替含混简称,two_sided,style,derived_only,应用需求与封装,K02-3c5a1850236df0,near_revision,analyst,paper:G18
+S074,R013,P98,排版与事务,参考文献缩写,embedded_cjk,none,excluded,,,administrative embedded_cjk,analyst,paper:G18
+S075,R013,P150,排版与事务,提醒补近期文献，不能编造,one_sided,none,excluded,,,administrative one_sided embedded_cjk,analyst,paper:G18
+S076,R013,P151,排版与事务,引文域与字体处理,one_sided,none,excluded,,,administrative one_sided embedded_cjk number_delta,analyst,paper:G18
+S077,R013,P152,排版与事务,待办，另拟投稿材料,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G18
+S078,R018,P14,论证与结构,投稿信聚焦具体器件，按实际衰减速度校准描述,embedded_cjk,letter,derived_only,投稿信贡献,K06-49ddfe6ed7d566,embedded_cjk long,analyst,paper:G18
+S079,R018,P16,措辞与术语,用预钠化及制备方式替代泛称,two_sided,letter,derived_only,投稿信贡献,K06-49ddfe6ed7d566,,analyst,paper:G18
+S080,R021,P12,排版与事务,投稿信称呼,intent_only,none,excluded,,,intent_only administrative short,analyst,paper:G18
+S081,R025,P2,排版与事务,标题大小写,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G18
+S082,R026,P4,排版与事务,SI 作者信息,intent_only,none,excluded,,,intent_only administrative short,analyst,paper:G18
+S083,R026,P5,排版与事务,对齐方式,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G18
+S084,R026,P38,图表与图注,图题从画面类型转向理论问题,two_sided,style,derived_only,示意图,K02-634ae79cfd69ba,,analyst,paper:G18
+S085,R026,P39,图表与图注,强调设计图用途，清除残留拼接,two_sided,none,manual_review,,,,analyst,paper:G18
+S086,R026,P107,排版与事务,字体复查,one_sided,none,excluded,,,administrative one_sided embedded_cjk number_delta short,analyst,paper:G18
+S087,R027,P9,论证与结构,首句定位应用瓶颈，随后给出材料配对方案,two_sided,style,derived_only,应用限制引出设计,K02-90acebaf35e183,,analyst,paper:G18
+S088,R027,P10,证据与条件,同一静置时长列实验组和基准组，保留比较条件,two_sided,draft_check,derived_only,静置时间与电压保持率,K02-73f8ff16593dbf,number_delta placeholder_or_encoding,analyst,paper:G18
+S089,R027,P11,措辞与术语,关键词草稿存在拼接，禁仿,two_sided,none,excluded,,,,analyst,paper:G18
+S090,R027,P78,排版与事务,经费更新，不属于行文偏好,two_sided,none,excluded,,,administrative number_delta,analyst,paper:G18
+S091,R029,P11,论证与结构,从产业需求收束到废电池资源回收,two_sided,style,derived_only,回收需求,K02-eecd4b5b092055,,analyst,paper:G03
+S092,R029,P13,论证与结构,用常规溶剂作参照引出体系优势,two_sided,style,derived_only,比较基准,K02-cf2ee7058fbc4e,number_delta placeholder_or_encoding long,analyst,paper:G03
+S093,R029,P14,证据与条件,数值改动只能回查实验,two_sided,none,excluded,,,number_delta placeholder_or_encoding long,analyst,paper:G03
+S094,R030,P20,措辞与术语,小标题区分提取与回收,two_sided,draft_check,derived_only,浸出萃取与回收,K04-3d3c854572bde7,,analyst,paper:G03
+S095,R030,P24,措辞与术语,明确闭环对象是钴,two_sided,style,derived_only,闭环标题,K02-d432576384265b,,analyst,paper:G03
+S096,R030,P25,论证与结构,把绿色、高效和可复用同时实现作为挑战,two_sided,style,derived_only,多目标挑战,K02-0a5c7832f5f916,number_delta placeholder_or_encoding,analyst,paper:G03
+S097,R030,P26,论证与结构,为后续沉淀步骤先说明原因和现象,two_sided,draft_check,derived_only,操作与观察,K02-0697a067b44d96,placeholder_or_encoding,analyst,paper:G03
+S098,R030,P30,论证与结构,操作段提取必要步骤，观察与解释另放,two_sided,draft_check,derived_only,操作与观察,K02-0697a067b44d96,number_delta,analyst,paper:G03
+S099,R032,P2,措辞与术语,标题明确回收对象包含溶剂,two_sided,draft_check,derived_only,浸出萃取与回收,K04-3d3c854572bde7,,analyst,paper:G03
+S100,R032,P27,措辞与术语,动力学标题限定溶质和溶剂,two_sided,style,derived_only,定量目的,K02-0661fa42b97d18,,analyst,paper:G03
+S101,R032,P28,证据与条件,从笼统探索改为定量研究，带上改变的条件,two_sided,style,derived_only,定量目的,K02-0661fa42b97d18,number_delta placeholder_or_encoding long,analyst,paper:G03
+S102,R032,P29,证据与条件,给出特征峰、归属和定量依据，不能填造峰位,two_sided,draft_check,derived_only,谱峰归属,K02-cf85fde6e40dd8,number_delta placeholder_or_encoding,analyst,paper:G03
+S103,R032,P31,论证与结构,机理段后置，先给动力学证据,two_sided,draft_check,derived_only,动力学解释,K02-df07d0c29c37a1,,analyst,paper:G03
+S104,R032,P52,图表与图注,流程图强调时间和回收效果,two_sided,style,derived_only,组图总述,K02-8ed6ae26db3980,number_delta,analyst,paper:G03
+S105,R032,P56,图表与图注,概括变量，解释临界标记,two_sided,style,derived_only,组图总述,K02-8ed6ae26db3980,number_delta,analyst,paper:G03
+S106,R033,P3,论证与结构,标题突出闭环目标与可回收溶剂,one_sided,style,derived_only,闭环标题,K02-d432576384265b,one_sided,analyst,paper:G03
+S107,R033,P27,措辞与术语,明确钴为主语，去掉重复残词,two_sided,style,derived_only,指标归属,K02-eef74fee711014,placeholder_or_encoding long,analyst,paper:G03
+S108,R033,P29,措辞与术语,明确分析对象,two_sided,style,derived_only,指标归属,K02-eef74fee711014,,analyst,paper:G03
+S109,R033,P30,论证与结构,先说明动力学分析要回答的控制步骤,two_sided,draft_check,derived_only,动力学解释,K02-df07d0c29c37a1,placeholder_or_encoding,analyst,paper:G03
+S110,R033,P32,证据与条件,模型适用范围与拟合参数相连,two_sided,draft_check,derived_only,动力学解释,K02-df07d0c29c37a1,number_delta placeholder_or_encoding,analyst,paper:G03
+S111,R033,P34,证据与条件,用拟合获得的量解释过程，控制机理强度,two_sided,draft_check,derived_only,动力学解释,K02-df07d0c29c37a1,placeholder_or_encoding long,analyst,paper:G03
+S112,R033,P35,论证与结构,用可逆调节溶解度解释如何实现闭环,two_sided,draft_check,derived_only,提出可检验策略,K02-5142fbf73c9441,number_delta,analyst,paper:G03
+S113,R033,P36,论证与结构,从溶剂回收难点进入可验证的调控,two_sided,draft_check,derived_only,提出可检验策略,K02-5142fbf73c9441,number_delta placeholder_or_encoding,analyst,paper:G03
+S114,R034,P6,论证与结构,前置资源环境需求，压缩泛化背景,two_sided,style,derived_only,回收需求,K02-eecd4b5b092055,number_delta,analyst,paper:G03
+S115,R034,P45,论证与结构,结论改写围绕闭环和可复用的依据,one_sided,style,derived_only,结论收束,K02-e232f3b6826d95,one_sided placeholder_or_encoding,analyst,paper:G03
+S116,R034,P47,论证与结构,与前一新增段联读，不能视作另一次独立决策,one_sided,style,derived_only,结论收束,K02-e232f3b6826d95,one_sided,analyst,paper:G03
+S117,R037,P7,排版与事务,空白变动,empty_pair,none,excluded,,,administrative empty_pair short duplicate,analyst,paper:G24
+S118,R037,P8,排版与事务,SI 目录,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G24
+S119,R037,P9,排版与事务,百分号间距,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G24
+S120,R037,P93,证据与条件,追问具体测试条件,one_sided,draft_check,derived_only,复现条件,K02-67a6b24bd95522,one_sided embedded_cjk short,analyst,paper:G24
+S121,R037,P103,证据与条件,说明对照样品少了什么组分,two_sided,draft_check,derived_only,复现条件,K02-67a6b24bd95522,,analyst,paper:G24
+S122,R037,P104,证据与条件,补保温时间,one_sided,draft_check,derived_only,复现条件,K02-67a6b24bd95522,one_sided embedded_cjk short,analyst,paper:G24
+S123,R037,P188,图表与图注,阻抗图横纵轴等比例,embedded_cjk,draft_check,derived_only,阻抗图,K02-c0b0e6e1f10014,embedded_cjk,analyst,paper:G24
+S124,R038,P1,措辞与术语,标题删去多余修饰,two_sided,style,derived_only,标题中心词,K02-75d618983aa8e0,,analyst,paper:G24
+S125,R038,P2,排版与事务,作者顺序，非写作样本,intent_only,none,excluded,,,intent_only administrative short,analyst,paper:G24
+S126,R038,P7,论证与结构,先给应用理由，再说明高温失效,two_sided,style,derived_only,使用环境,K02-97c881dd0b05d3,long,analyst,paper:G24
+S127,R038,P8,排版与事务,关键词待办,one_sided,none,excluded,,,administrative one_sided short,analyst,paper:G24
+S128,R038,P12,论证与结构,删除偏离水凝胶主题的背景,two_sided,style,derived_only,背景压缩,K02-16099e433f749b,number_delta,analyst,paper:G24
+S129,R038,P13,论证与结构,从人体使用环境过渡到热稳定性约束,two_sided,style,derived_only,使用环境,K02-97c881dd0b05d3,number_delta,analyst,paper:G24
+S130,R038,P14,论证与结构,把抑制作用与结果串成有顺序的机制,two_sided,draft_check,derived_only,机理链条,K02-e9062a2c77eebb,number_delta,analyst,paper:G24
+S131,R038,P15,论证与结构,压缩材料环保性铺垫，保留选择依据,two_sided,style,derived_only,背景压缩,K02-16099e433f749b,number_delta,analyst,paper:G24
+S132,R038,P16,论证与结构,定义疏水缔合，追问既有方案未实现的原因,embedded_cjk,draft_check,derived_only,机理链条,K02-e9062a2c77eebb,embedded_cjk placeholder_or_encoding,analyst,paper:G24
+S133,R038,P17,论证与结构,撤掉首创宣称，要求解释溶剂特异性,embedded_cjk,draft_check,derived_only,首创性,K02-09e6434911f858,embedded_cjk number_delta placeholder_or_encoding long,analyst,paper:G24
+S134,R038,P18,排版与事务,引言长度仅限原稿,one_sided,none,excluded,,,administrative one_sided embedded_cjk number_delta short,analyst,paper:G24
+S135,R038,P19,论证与结构,引言先拟提纲再落笔,one_sided,draft_check,derived_only,论证结构,K02-6c342b86d93887,one_sided embedded_cjk,analyst,paper:G24
+S136,R038,P22,措辞与术语,明确溶液与组分的配比关系,two_sided,draft_check,derived_only,配比与阈值,K04-69bb736320e966,number_delta,analyst,paper:G24
+S137,R038,P24,论证与结构,按组装目的组织实验步骤,two_sided,style,derived_only,实验衔接,K02-d46396c228f97b,near_revision,analyst,paper:G24
+S138,R038,P28,措辞与术语,变量位置微调,two_sided,none,excluded,,,near_revision,analyst,paper:G24
+S139,R038,P31,论证与结构,按科学主题设小节,one_sided,draft_check,derived_only,论证结构,K02-6c342b86d93887,one_sided embedded_cjk number_delta placeholder_or_encoding short,analyst,paper:G24
+S140,R038,P32,论证与结构,从失效模式过渡到验证设计,two_sided,style,derived_only,验证目的,K02-68cda998f002f8,long,analyst,paper:G24
+S141,R038,P33,证据与条件,检查前后溶解条件是否矛盾,embedded_cjk,draft_check,derived_only,组分与溶解,K02-3be39dd2b6c4a4,embedded_cjk long near_revision,analyst,paper:G24
+S142,R038,P34,论证与结构,承接上一溶液与下一步操作，修正拼接残字,two_sided,style,derived_only,实验衔接,K02-d46396c228f97b,long,analyst,paper:G24
+S143,R038,P37,排版与事务,图示构思,one_sided,none,excluded,,,administrative one_sided embedded_cjk number_delta,analyst,paper:G24
+S144,R038,P39,证据与条件,先交代改变的组分比例再说响应,two_sided,style,derived_only,变量与响应,K02-be38528c734aaa,placeholder_or_encoding long near_revision,analyst,paper:G24
+S145,R038,P40,证据与条件,明确最大应力和失效前条件，避免把相近说成相同,two_sided,draft_check,derived_only,应力条件,K04-f84fd8aac0560d,student_format_only number_delta placeholder_or_encoding long,analyst,paper:G24
+S146,R038,P43,图表与图注,刻度、图框和单位样式,one_sided,none,layout_only,,,one_sided embedded_cjk number_delta,analyst,paper:G24
+S147,R038,P44,措辞与术语,少用非必要逗号，必要标点保留,one_sided,style,derived_only,标点,K02-515d1c89f5df67,one_sided embedded_cjk short,analyst,paper:G24
+S148,R038,P46,证据与条件,交代谁测量什么，弱化笼统优越性,two_sided,style,derived_only,测量主体,K02-e0f90d1292c519,long near_revision,analyst,paper:G24
+S149,R038,P47,论证与结构,先点出要验证的热稳定性，再呈现温度趋势,embedded_cjk,style,derived_only,验证目的,K02-68cda998f002f8,embedded_cjk number_delta long near_revision,analyst,paper:G24
+S150,R038,P50,图表与图注,Nyquist 图等比例,one_sided,draft_check,derived_only,阻抗图,K02-c0b0e6e1f10014,one_sided embedded_cjk,analyst,paper:G24
+S151,R038,P52,论证与结构,为验证可行性引出器件构建与测试,two_sided,style,derived_only,验证目的,K02-68cda998f002f8,long,analyst,paper:G24
+S152,R038,P57,论证与结构,结论删除首创措辞，回到策略及作用,two_sided,draft_check,derived_only,首创性,K02-09e6434911f858,long,analyst,paper:G24
+S153,R038,P82,排版与事务,参考文献页码,embedded_cjk,none,excluded,,,administrative embedded_cjk,analyst,paper:G24
+S154,R038,P100,排版与事务,文献上下标,embedded_cjk,none,excluded,,,administrative embedded_cjk,analyst,paper:G24
+S155,R039,P7,证据与条件,保持率绑定温度和循环数，区分另一温度下的比容量,two_sided,draft_check,derived_only,性能与条件,K02-bcf059276ed0fa,number_delta long,analyst,paper:G24
+S156,R039,P12,论证与结构,压缩高盐作用，尽快落到制备瓶颈,two_sided,draft_check,derived_only,制备瓶颈,K02-d48be90e593c10,number_delta,analyst,paper:G24
+S157,R039,P13,论证与结构,用相关物理现象解释疏水缔合为何值得引入,embedded_cjk,draft_check,derived_only,制备瓶颈,K02-d48be90e593c10,embedded_cjk placeholder_or_encoding,analyst,paper:G24
+S158,R039,P14,论证与结构,删除偏题背景，集中于体系和作用,two_sided,style,derived_only,背景压缩,K02-16099e433f749b,number_delta placeholder_or_encoding long,analyst,paper:G24
+S159,R039,P31,图表与图注,分图前用一句概括要说明的问题,embedded_cjk,style,derived_only,组图总述,K02-8ed6ae26db3980,embedded_cjk,analyst,paper:G24
+S160,R040,P20,证据与条件,精度变化不自动推广,two_sided,draft_check,derived_only,有效数字,K02-6489d9f093fbd8,number_delta near_revision,analyst,paper:G24
+S161,R040,P28,论证与结构,用纤维长度和体系条件解释组分选择,two_sided,draft_check,derived_only,组分与溶解,K02-3be39dd2b6c4a4,number_delta long near_revision,analyst,paper:G24
+S162,R040,P33,证据与条件,温区前置，明示图中比较对象,two_sided,style,derived_only,温度对照,K02-46f92f1feea599,long near_revision,analyst,paper:G24
+S163,R040,P34,证据与条件,区分曲线、测试与最大应力,two_sided,draft_check,derived_only,应力条件,K04-f84fd8aac0560d,number_delta long,analyst,paper:G24
+S164,R040,P38,证据与条件,给出对照温度，用证据支持温度依赖性,two_sided,style,derived_only,温度对照,K02-46f92f1feea599,number_delta long near_revision,analyst,paper:G24
+S165,R040,P39,证据与条件,明确温度变化与响应变量的方向,two_sided,style,derived_only,变量与响应,K02-be38528c734aaa,long near_revision,analyst,paper:G24
+S166,R041,P16,证据与条件,测试温度与适用样品绑定,two_sided,draft_check,derived_only,性能与条件,K02-bcf059276ed0fa,number_delta,analyst,paper:G24
+S167,R041,P27,图表与图注,峰位突出显示,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G24
+S168,R041,P51,图表与图注,图注照片复数和分散状态,two_sided,style,derived_only,照片与分散,K02-89dc8b6fc3ba71,,analyst,paper:G24
+S169,R041,P70,图表与图注,子图字号统一,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G24
+S170,R041,P79,图表与图注,明示纯组分、混合物及分散均匀性,two_sided,style,derived_only,照片与分散,K02-89dc8b6fc3ba71,,analyst,paper:G24
+S171,R041,P100,排版与事务,单位间距,empty_pair,style,derived_only,单位空格,K02-a2c22294df7a01,administrative empty_pair short,analyst,paper:G24
+S172,R041,P101,图表与图注,统一面板标号规则,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G24
+S173,R041,P144,图表与图注,斜率比较须等比例，检查终稿字号,empty_pair,draft_check,derived_only,阻抗图,K02-c0b0e6e1f10014,empty_pair short,analyst,paper:G24
+S174,R041,P194,图表与图注,双轴指示及局部尺度，避免视觉夸大,one_sided,none,layout_only,,,one_sided embedded_cjk number_delta,analyst,paper:G24
+S175,R041,P195,排版与事务,图形对象变化,one_sided,none,excluded,,,administrative one_sided embedded_cjk short,analyst,paper:G24
+S176,R041,P227,图表与图注,对比表突出本工作，核查文献覆盖,one_sided,none,layout_only,,,one_sided embedded_cjk,analyst,paper:G24
+S177,R041,P239,图表与图注,轴标签补足物理量,two_sided,none,layout_only,,,short,analyst,paper:G24
+S178,R043,P8,措辞与术语,组分比例和阈值措辞,two_sided,draft_check,derived_only,配比与阈值,K04-69bb736320e966,long,analyst,paper:G24
+S179,R043,P13,证据与条件,把未超过改作低于时需核实边界值,two_sided,draft_check,derived_only,配比与阈值,K04-69bb736320e966,long near_revision,analyst,paper:G24
+S180,R043,P22,措辞与术语,区分可观察现象和研究发现,two_sided,style,derived_only,观察语气,K02-061529a3e33763,long near_revision,analyst,paper:G24
+S181,R043,P59,排版与事务,期刊名缩写,one_sided,none,excluded,,,administrative one_sided embedded_cjk,analyst,paper:G24
+S182,R044,P18,排版与事务,测试段非词汇变动,same_text,none,excluded,,,administrative same_text near_revision,analyst,paper:G24
+S183,R044,P78,图表与图注,宽度统一,one_sided,none,layout_only,,,one_sided embedded_cjk short,analyst,paper:G24
+S184,R045,P12,排版与事务,称呼和学位,intent_only,none,excluded,,,intent_only administrative short,analyst,paper:G24
+S185,R045,P14,措辞与术语,参考投稿信的基材表述，材料身份不可随意泛化,two_sided,letter,derived_only,投稿信结构设计,K06-47ec647844d5cf,,analyst,paper:G24
+S186,R045,P15,论证与结构,参考投稿信先报结构，再写不同孔径的作用,two_sided,letter,derived_only,投稿信结构设计,K06-47ec647844d5cf,,analyst,paper:G24
+S187,R046,P5,论证与结构,从应用要求到高温失效，明确温度依赖性,two_sided,letter,derived_only,投稿信应用限制,K06-6a5b991b04d309,,analyst,paper:G24
+S188,R093,P6,排版与事务,作者顺序,intent_only,none,excluded,,,intent_only administrative short,analyst,draft:5901c27b1555
+S189,R113,P4,措辞与术语,标题补足负载质量这一物理量，不能推广为领域规范,two_sided,style,derived_only,标题中心词,K02-75d618983aa8e0,,analyst,draft:5901c27b1555
+CL_N03_Cover_Letter:P14,N03,P14,投稿信,测量局限与两极贡献,letter_note,letter,derived_only,测量局限,K06-dee42ca4d55873,privacy_review long,analyst,paper:N03

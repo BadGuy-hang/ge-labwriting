@@ -1,0 +1,250 @@
+﻿index,paper,label,children,chunks,local_match,purpose,status
+0,B02,Figure S1,2,1,True,caption,evidence_only
+1,B02,unlabeled,92,1,True,axes,evidence_only
+2,B02,Figure S2,2,1,True,caption,evidence_only
+3,B02,unlabeled,32,1,True,axes,evidence_only
+4,B02,Figure S3,2,1,True,caption,evidence_only
+5,B02,unlabeled,62,1,True,axes,evidence_only
+6,B02,Figure S4,2,1,True,caption,evidence_only
+7,B02,unlabeled,70,1,True,axes,evidence_only
+8,B02,Figure S5,4,1,True,caption,evidence_only
+9,B02,unlabeled,76,1,True,axes,evidence_only
+10,B02,Figure S6,2,1,True,caption,evidence_only
+11,B08,Figure S1,1,1,True,caption,evidence_only
+12,B08,Figure S2,1,1,True,caption,evidence_only
+13,B08,Figure S3,1,1,True,caption,evidence_only
+14,B08,Table S1,1,1,True,table,evidence_only
+15,B08,Figure S4,1,1,True,caption,evidence_only
+16,B08,Table S2,1,1,True,table,evidence_only
+17,B08,Figure S5,1,1,True,caption,evidence_only
+18,B08,Figure S6,1,1,True,caption,evidence_only
+19,B08,Figure S7,1,1,True,caption,evidence_only
+20,B08,Figure S1,1,1,True,caption,evidence_only
+21,B08,Figure S2,1,1,True,caption,evidence_only
+22,B08,Figure S3,1,1,True,caption,evidence_only
+23,B08,Table S1,19,1,True,table,evidence_only
+24,B08,Figure S4,1,1,True,caption,evidence_only
+25,B08,Table S2,28,1,True,table,evidence_only
+26,B08,Figure S5,1,1,True,caption,evidence_only
+27,B08,Figure S6,1,1,True,caption,evidence_only
+28,B08,Figure S7,1,1,True,caption,evidence_only
+29,G02,Figure S1,3,1,True,caption,evidence_only
+30,G02,Figure S2,3,1,True,caption,evidence_only
+31,G02,Figure S3,2,1,True,caption,evidence_only
+32,G02,Figure S4,3,1,True,caption,evidence_only
+33,G02,Figure S5,1,1,True,caption,evidence_only
+34,G02,Figure S6,1,1,True,caption,evidence_only
+35,G02,Figure S7,1,1,True,caption,evidence_only
+36,G02,unlabeled,1,1,True,page,evidence_only
+37,G02,Figure S1,3,1,True,caption,evidence_only
+38,G02,unlabeled,1,1,True,page,evidence_only
+39,G02,Figure S2,3,1,True,caption,evidence_only
+40,G02,unlabeled,1,1,True,page,evidence_only
+41,G02,Figure S3,2,1,True,caption,evidence_only
+42,G02,unlabeled,1,1,True,page,evidence_only
+43,G02,Figure S4,3,1,True,caption,evidence_only
+44,G02,unlabeled,1,1,True,page,evidence_only
+45,G02,Figure S5,1,1,True,caption,evidence_only
+46,G02,unlabeled,1,1,True,page,evidence_only
+47,G02,Figure S6,1,1,True,caption,evidence_only
+48,G02,unlabeled,1,1,True,page,evidence_only
+49,G02,Figure S7,1,1,True,caption,evidence_only
+50,G04,Figure S1,1,1,True,caption,evidence_only
+51,G04,Figure S1,1,1,True,caption,evidence_only
+52,G04,Figure S2,1,1,True,caption,evidence_only
+53,G04,Figure S3,1,1,True,caption,evidence_only
+54,G04,Figure S4,1,1,True,caption,evidence_only
+55,G04,Figure S5,1,1,True,caption,evidence_only
+56,G04,Figure S6,1,1,True,caption,evidence_only
+57,G04,Figure S7,1,1,True,caption,evidence_only
+58,G04,Figure S8,1,1,True,caption,evidence_only
+59,G04,Table S1,6,1,True,table,evidence_only
+60,G08,unlabeled,2,1,True,contents,evidence_only
+61,G08,Scheme S1,1,1,True,caption,evidence_only
+62,G08,Scheme S2,1,1,True,caption,evidence_only
+63,G08,Scheme S3,1,1,True,caption,evidence_only
+64,G08,Scheme S4,2,1,True,caption,evidence_only
+65,G08,Figure S1,1,1,True,caption,evidence_only
+66,G08,Figure S2,1,1,True,caption,evidence_only
+67,G08,Figure S3,1,1,True,caption,evidence_only
+68,G08,Figure S4,1,1,True,caption,evidence_only
+69,G08,Figure S5,1,1,True,caption,evidence_only
+70,G08,Figure S6,1,1,True,caption,evidence_only
+71,G08,Figure S7,1,1,True,caption,evidence_only
+72,G08,Figure S8,1,1,True,caption,evidence_only
+73,G08,Figure S9,1,1,True,caption,evidence_only
+74,G08,Figure S10,1,1,True,caption,evidence_only
+75,G08,Figure S11,1,1,True,caption,evidence_only
+76,G08,Figure S12,1,1,True,caption,evidence_only
+77,G08,Figure S13,1,1,True,caption,evidence_only
+78,G08,Figure S14,1,1,True,caption,evidence_only
+79,G08,Figure S15,21,9,True,caption method method method method method method note,evidence_only
+80,G08,Scheme S1,10,2,True,caption,evidence_only
+81,G08,Scheme S2,5,1,True,caption,evidence_only
+82,G08,Scheme S3,3,1,True,caption,evidence_only
+83,G08,Scheme S4,2,1,True,caption,evidence_only
+84,G08,Figure S1,2,1,True,caption,evidence_only
+85,G08,Figure S2,1,1,True,caption,evidence_only
+86,G08,Figure S3,1,1,True,caption,evidence_only
+87,G08,Figure S4,2,1,True,caption,evidence_only
+88,G08,Figure S5,1,1,True,caption,evidence_only
+89,G08,Figure S6,1,1,True,caption,evidence_only
+90,G08,Figure S7,1,1,True,caption,evidence_only
+91,G08,Figure S7,1,1,True,caption,evidence_only
+92,G08,Figure S8,1,1,True,caption,evidence_only
+93,G08,Figure S9,1,1,True,caption,evidence_only
+94,G08,Figure S10,2,1,True,caption,evidence_only
+95,G08,Figure S10c,1,1,True,caption,evidence_only
+96,G08,Figure S11,1,1,True,caption,evidence_only
+97,G08,Figure S12,1,1,True,caption,evidence_only
+98,G08,Figure S13,1,1,True,caption,evidence_only
+99,G08,Figure S14,1,1,True,caption,evidence_only
+100,G08,Figure S15,5,1,True,caption,evidence_only
+101,G11,Figure S1,2,1,True,caption,evidence_only
+102,G11,Figure S2,2,1,True,caption,evidence_only
+103,G11,Figure S3,1,1,True,caption,evidence_only
+104,G11,Figure S4,1,1,True,caption,evidence_only
+105,G11,Figure S5,1,1,True,caption,evidence_only
+106,G11,Figure S6,1,1,True,caption,evidence_only
+107,G11,Figure S7,2,1,True,caption,evidence_only
+108,G11,Figure S8,2,1,True,caption,evidence_only
+109,G11,Figure S9,2,1,True,caption,evidence_only
+110,G11,Figure S10,1,1,True,caption,evidence_only
+111,G11,Figure S11,2,1,True,caption,evidence_only
+112,G11,Figure S12,1,1,True,caption,evidence_only
+113,G11,Table S1,1,1,True,table,evidence_only
+114,G11,Table S2,1,1,True,table,evidence_only
+115,G11,Figure S1,17,3,True,caption note,evidence_only
+116,G11,unlabeled,10,2,True,fragment,evidence_only
+117,G11,Figure S2,1,1,True,caption,evidence_only
+118,G11,Figure S3,1,1,True,caption,evidence_only
+119,G11,Figure S4,1,1,True,caption,evidence_only
+120,G11,Figure S5,1,1,True,caption,evidence_only
+121,G11,Figure S6,1,1,True,caption,evidence_only
+122,G11,Figure S7,1,1,True,caption,evidence_only
+123,G11,Figure S8,1,1,True,caption,evidence_only
+124,G11,Figure S9,1,1,True,caption,evidence_only
+125,G11,Figure S10,1,1,True,caption,evidence_only
+126,G11,Figure S11,1,1,True,caption,evidence_only
+127,G11,Figure S12,1,1,True,caption,evidence_only
+128,G11,Table S1,40,1,True,table,evidence_only
+129,G11,unlabeled,2,1,True,fragment,evidence_only
+130,G11,Table S2,10,1,True,table,evidence_only
+131,G16,Table S1,2,1,True,table,evidence_only
+132,G16,Table S2,1,1,True,table,evidence_only
+133,G16,Table S3,2,1,True,table,evidence_only
+134,G16,Table S4,2,1,True,table,evidence_only
+135,G16,Figure S1,2,1,True,caption,evidence_only
+136,G16,Figure S2,1,1,True,caption,evidence_only
+137,G16,Figure S3,3,1,True,caption,evidence_only
+138,G16,Figure S4,2,1,True,caption,evidence_only
+139,G16,Figure S5,2,1,True,caption,evidence_only
+140,G16,Figure S6,1,1,True,caption,evidence_only
+141,G16,Figure S7,2,1,True,caption,evidence_only
+142,G16,unlabeled,1,1,True,page,evidence_only
+143,G16,Figure S8,4,1,True,caption,evidence_only
+144,G16,Figure S9,2,1,True,caption,evidence_only
+145,G16,Figure S10,2,1,True,caption,evidence_only
+146,G16,unlabeled,1,1,True,page,evidence_only
+147,G16,Table S1,85,2,True,table,evidence_only
+148,G16,unlabeled,17,1,True,fragment,evidence_only
+149,G16,unlabeled,1,1,True,page,evidence_only
+150,G16,Table S2,11,1,True,table,evidence_only
+151,G16,unlabeled,1,1,True,page,evidence_only
+152,G16,Table S3,74,1,True,table,evidence_only
+153,G16,unlabeled,19,1,True,fragment,evidence_only
+154,G16,unlabeled,1,1,True,page,evidence_only
+155,G16,Table S4,37,1,True,table,evidence_only
+156,G16,unlabeled,1,1,True,page,evidence_only
+157,G16,Figure S1,2,1,True,caption,evidence_only
+158,G16,unlabeled,1,1,True,page,evidence_only
+159,G16,Figure S2,1,1,True,caption,evidence_only
+160,G16,unlabeled,1,1,True,page,evidence_only
+161,G16,Figure S3,3,1,True,caption,evidence_only
+162,G16,unlabeled,1,1,True,page,evidence_only
+163,G16,Figure S4,3,1,True,caption,evidence_only
+164,G16,unlabeled,1,1,True,page,evidence_only
+165,G16,Figure S5,4,1,True,caption,evidence_only
+166,G16,unlabeled,1,1,True,page,evidence_only
+167,G16,Figure S6,3,1,True,caption,evidence_only
+168,G16,unlabeled,1,1,True,page,evidence_only
+169,G16,Figure S7,2,1,True,caption,evidence_only
+170,G16,unlabeled,1,1,True,page,evidence_only
+171,G16,Figure S8,4,1,True,caption,evidence_only
+172,G16,unlabeled,1,1,True,page,evidence_only
+173,G16,Figure S9,3,1,True,caption,evidence_only
+174,G16,unlabeled,1,1,True,page,evidence_only
+175,G16,Figure S10,2,1,True,caption,evidence_only
+176,G17,Figure S1,1,1,True,caption,evidence_only
+177,G17,Figure S2,1,1,True,caption,evidence_only
+178,G17,Figure S3,1,1,True,caption,evidence_only
+179,G17,Figure S4,1,1,True,caption,evidence_only
+180,G17,Figure S5,1,1,True,caption,evidence_only
+181,G17,Figure S6,1,1,True,caption,evidence_only
+182,G17,Figure S7,1,1,True,caption,evidence_only
+183,G17,Figure S8,1,1,True,caption,evidence_only
+184,G17,Figure S9,1,1,True,caption,evidence_only
+185,G17,Figure S10,1,1,True,caption,evidence_only
+186,G17,Figure S11,2,1,True,caption,evidence_only
+187,G17,Figure S1,1,1,True,caption,evidence_only
+188,G17,Figure S2,1,1,True,caption,evidence_only
+189,G17,Figure S3,2,1,True,caption,evidence_only
+190,G17,Figure S4,1,1,True,caption,evidence_only
+191,G17,Figure S5,1,1,True,caption,evidence_only
+192,G17,Figure S6,1,1,True,caption,evidence_only
+193,G17,Figure S7,1,1,True,caption,evidence_only
+194,G17,Figure S8,3,2,True,caption note,evidence_only
+195,G17,Figure S9,1,1,True,caption,evidence_only
+196,G17,Figure S10,1,1,True,caption,evidence_only
+197,G17,Figure S11,6,1,True,caption,evidence_only
+198,G18,Figure S1,1,1,True,caption,evidence_only
+199,G18,Figure S2,1,1,True,caption,evidence_only
+200,G18,Figure S3,1,1,True,caption,evidence_only
+201,G18,Figure S4,1,1,True,caption,evidence_only
+202,G18,Figure S5,1,1,True,caption,evidence_only
+203,G18,Figure S6,1,1,True,caption,evidence_only
+204,G18,Figure S7,1,1,True,caption,evidence_only
+205,G18,Figure S8,1,1,True,caption,evidence_only
+206,G18,Figure S9,1,1,True,caption,evidence_only
+207,G18,Figure S10,1,1,True,caption,evidence_only
+208,G18,Table S1,1,1,True,table,evidence_only
+209,G18,Figure S1,17,3,True,caption note,evidence_only
+210,G18,Figure S2,1,1,True,caption,evidence_only
+211,G18,Figure S3,1,1,True,caption,evidence_only
+212,G18,Figure S4,2,1,True,caption,evidence_only
+213,G18,Figure S5,1,1,True,caption,evidence_only
+214,G18,Figure S6,1,1,True,caption,evidence_only
+215,G18,Figure S7,1,1,True,caption,evidence_only
+216,G18,Figure S8,1,1,True,caption,evidence_only
+217,G18,Figure S9,1,1,True,caption,evidence_only
+218,G18,Figure S10,1,1,True,caption,evidence_only
+219,G18,Table S1,76,1,True,table,evidence_only
+220,G24,unlabeled,6,5,True,method method method method note,evidence_only
+221,G24,Figure S1,1,1,True,caption,evidence_only
+222,G24,Figure S2,1,1,True,caption,evidence_only
+223,G24,Figure S3,1,1,True,caption,evidence_only
+224,G24,Figure S4,1,1,True,caption,evidence_only
+225,G24,Figure S5,1,1,True,caption,evidence_only
+226,G24,Figure S6,1,1,True,caption,evidence_only
+227,G24,Figure S7,2,1,True,caption,evidence_only
+228,G24,Figure S8,1,1,True,caption,evidence_only
+229,G24,Figure S9,1,1,True,caption,evidence_only
+230,G24,Figure S10,1,1,True,caption,evidence_only
+231,G24,Figure S11,1,1,True,caption,evidence_only
+232,G24,Figure S12,1,1,True,caption,evidence_only
+233,G24,Figure S13,1,1,True,caption,evidence_only
+234,G24,Figure S14,1,1,True,caption,evidence_only
+235,G24,Figure S15,1,1,True,caption,evidence_only
+236,G24,Figure S16,1,1,True,caption,evidence_only
+237,G24,Figure S17,1,1,True,caption,evidence_only
+238,G24,Table S1,29,1,True,table,evidence_only
+239,G24,Table S2,49,2,True,table,evidence_only
+240,N03,Figure S1,1,1,True,caption,evidence_only
+241,N03,Figure S2,1,1,True,caption,evidence_only
+242,N03,Figure S3,1,1,True,caption,evidence_only
+243,N03,Figure S4,1,1,True,caption,evidence_only
+244,N03,Figure S5,34,4,True,caption caption note,evidence_only
+245,N03,Figure S2,2,1,True,caption,evidence_only
+246,N03,Figure S2,2,1,True,caption,evidence_only
+247,N03,Figure S4,3,1,True,caption,evidence_only
+248,N03,Figure S5,5,1,True,caption,evidence_only

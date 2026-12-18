@@ -1,0 +1,26 @@
+abstract|problem|wider application|应用受限|The wider application of [system] is limited by [constraint].|只表述已有证据的限制，不夸大普遍性。
+abstract|design|herein|引入设计|Herein, we report [design].|只用于本研究且作者身份已明确，避免重复开场。
+abstract|outlook|expected to|展望应用|[Design] is expected to [potential use].|仅翻述初版已有预期，不能把实测结果降格或新增前景。
+introduction|contrast|however,|转入局限|However, [specific limitation] ...|需存在真实对照，紧接相关背景。
+introduction|consequence|therefore,|论证承接|Therefore, [supported inference] ...|初版已有推理才能保留因果连接。
+introduction|design|herein|转向本研究|Herein, we [design action] ...|可用于研究目的过渡，非每段必用。
+methods|preparation|were prepared|样品制备|[Samples] were prepared by [procedure].|保留工艺顺序，条件紧跟对应步骤。
+methods|preparation|was prepared|单一样品制备|[Sample] was prepared by [procedure].|主语须为单数，不省略关键条件。
+methods|role|was used as|试剂角色|[Component] was used as [role].|多重角色须全部保留，不臆测用途。
+methods|operation|was added|加入步骤|[Reagent] was added to [mixture].|核对加入方向、先后和每份用量。
+methods|operation|was measured|物理量测量|[Quantity] was measured using [instrument].|不得补入未给的设备或型号。
+methods|control|for comparison|制备对照|For comparison, [control] was prepared ...|对照须真实存在，列明唯一差异仅限确已控制其他条件。
+results|contrast|compared with|对照比较|Compared with [control], [sample] ...|样品与样品、指标与指标对应，条件可比。
+results|contrast|compared to|定量比较|[Value] for [sample] was [comparison] compared to [baseline].|避免基准和分母歧义。
+results|figure|as shown in|图表定位|As shown in [figure], [observation].|仅用于原稿已有且匹配的图号。
+results|observation|exhibits|观测表现|[Sample] exhibits [property].|不要将测量对象由电极变为器件。
+results|control|for comparison|比较基准|For comparison, [control] ...|与主实验分组核对。
+results|interpretation|consistent with|解释相容性|[Observation] is consistent with [interpretation].|初稿已有解释时使用，不能升级为证明。
+results|interpretation|can be attributed to|机制语气|[Observation] can be attributed to [supported cause].|仅限初版已有相同确定性的归因，不能把 may 升为 can。
+results|trend|with increasing|条件响应|[Response] changed with increasing [variable].|保留变化方向及有限区间。
+results|reason|to further|验证目的|To further assess [question], we [action].|已有验证目标和作者归属时才用。
+conclusion|summary|this work|总结贡献|This work [reports or demonstrates] [outcome].|按既有证据选择动词，不新增机制。
+conclusion|summary|in summary|总结段|In summary, [main finding].|按语境选用，不强行加模板过渡。
+conclusion|outlook|expected to|适用边界|[Strategy] is expected to [stated use].|仅复述输入已有外推。
+caption|overview|schematic illustration|示意图|Schematic illustration of [object or process].|仅用于示意图，区分显微照片。
+caption|panels|photographs of|照片组|Photographs of [samples] ...|核对面板范围与复数。

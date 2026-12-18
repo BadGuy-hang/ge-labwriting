@@ -1,0 +1,906 @@
+﻿uid,paper,section,role,tokens,flags,locator
+B01:abstract:20b4111bf273c02e,B01,abstract,abstract,440,history,line:1@0
+B01:introduction:e19c6dc99095d2ab,B01,introduction,contrast,341,history,line:2@0
+B01:introduction:484f9e672bbed2d2,B01,introduction,limitation,316,history,line:2@1755
+B01:methods:929c34d44c91904a,B01,methods,preparation,92,history,line:3@0
+B01:methods:9e95a48212c4abf4,B01,methods,preparation,187,history,line:3@332
+B01:methods:749bc7540e991cfd,B01,methods,preparation,184,history,line:3@959
+B01:methods:6e7ab97dbe7d1a23,B01,methods,measurement,97,history,line:3@1725
+B01:methods:34f3780fe5107efe,B01,methods,measurement,264,history,line:3@2119
+B01:results:55edcd68c2cf6ea8,B01,results,limitation,404,history,line:4@0
+B01:results:cb24736dfdb4c084,B01,results,purpose,323,history,line:4@1492
+B01:results:7b2ada554462b3a3,B01,results,interpretation,111,history,line:4@2730
+B01:results:85cd06d2425da975,B01,results,limitation,411,history,line:4@3144
+B01:results:e9d71c52246081fe,B01,results,observation,259,history,line:4@4696
+B01:results:6e488af7b2f35010,B01,results,contrast,224,history,line:4@5781
+B01:results:989385ed32c72cd4,B01,results,interpretation,281,history,line:4@5781
+B01:results:6f8557b300bc39da,B01,results,interpretation,250,history,line:4@5781
+B01:results:faa61e361821a09e,B01,results,interpretation,146,boundary history,line:4@8579
+B01:results:36e60aa250a218ef,B01,results,interpretation,53,boundary history,line:4@9234
+B01:results:b26e8f70215e3266,B01,results,contrast,338,context history,line:4@9485
+B01:results:0cfed06b083a5bb8,B01,results,interpretation,166,history,line:4@9485
+B01:caption:b087e50efdb33d30,B01,caption,caption,48,history,line:5@0
+B01:caption:2b734c20bfadbe14,B01,caption,caption,40,history,line:5@145
+B01:caption:4c5195c7a212ba4e,B01,caption,caption,30,history,line:5@270
+B01:caption:d9e4650ddbf621ff,B01,caption,caption,76,history,line:5@383
+B01:caption:41846950cc4ddc99,B01,caption,caption,75,history,line:5@540
+B01:caption:242d349932610594,B01,caption,caption,56,history,line:5@695
+B01:caption:9cbbdbeba963f6f6,B01,caption,caption,81,history,line:5@847
+B01:caption:52a1434fa2d95c56,B01,caption,caption,78,history,line:5@1105
+B01:conclusion:18781ad1984e8d90,B01,conclusion,conclusion,327,history,line:6@0
+B02:abstract:a66a9a33be243127,B02,abstract,abstract,340,history,line:7@0
+B02:introduction:2523812651e72f19,B02,introduction,interpretation,213,history,line:8@0
+B02:introduction:4f05fe24809de329,B02,introduction,introduction,173,history,line:8@1093
+B02:introduction:43990eddc36370e9,B02,introduction,limitation,440,history,line:8@1786
+B02:introduction:fc14bf189ae29919,B02,introduction,introduction,365,history,line:8@3691
+B02:methods:4ba84dddc29d91c3,B02,methods,preparation,97,history,line:9@0
+B02:methods:3559259d1045447d,B02,methods,preparation,309,history,line:9@358
+B02:methods:a821d476f6d0d734,B02,methods,measurement,127,history,line:9@1422
+B02:methods:18bbdc73d34c8ad4,B02,methods,cell_assembly,184,history,line:9@1897
+B02:methods:f78416651c27a986,B02,methods,cell_assembly,169,history,line:9@2573
+B02:methods:60c3da391824f7c9,B02,methods,measurement,224,history,line:9@3273
+B02:results:e9fa38cd3795faf7,B02,results,observation,120,history,line:10@0
+B02:results:e497dcc6ace91d03,B02,results,contrast,335,history,line:10@531
+B02:results:b788a6270f325ff4,B02,results,interpretation,323,history,line:10@1851
+B02:results:934bff5a19d5a228,B02,results,limitation,344,history,line:10@1851
+B02:results:0f6e6e823cb13d49,B02,results,interpretation,297,history,line:10@3842
+B02:results:02b777b186e6aa06,B02,results,limitation,279,history,line:10@3842
+B02:results:8f4ef34cd4d8eae8,B02,results,limitation,223,history,line:10@3842
+B02:results:15b46307c83e7dbb,B02,results,interpretation,297,history,line:10@6981
+B02:results:57e8afdb5773d180,B02,results,observation,184,history,line:10@6981
+B02:results:2f7595c6fe753320,B02,results,observation,94,boundary history,line:10@8682
+B02:results:729db0a5284aafe4,B02,results,interpretation,113,history,line:10@8959
+B02:results:0b9da9ccfc6fa24d,B02,results,interpretation,258,history,line:10@9270
+B02:results:d473f94f742cc077,B02,results,limitation,253,history,line:10@9270
+B02:results:18c2631f1128d4ba,B02,results,contrast,284,history,line:10@11202
+B02:results:92b278b37fbf1b25,B02,results,interpretation,371,history,line:10@11202
+B02:results:01b5873fbe4a7195,B02,results,contrast,438,history,line:10@13547
+B02:results:e410432909f53cfe,B02,results,results,39,boundary history,line:10@15216
+B02:results:d13997fea34172cf,B02,results,results,52,boundary history,line:10@15388
+B02:results:6745b62e00350d00,B02,results,limitation,302,history,line:10@15598
+B02:results:cabbd64182e00cb2,B02,results,interpretation,309,history,line:10@15598
+B02:results:87224487b58a6282,B02,results,interpretation,233,history,line:10@15598
+B02:results:a6a979e0fcb2fe44,B02,results,limitation,285,history,line:10@18714
+B02:results:c8f6218a1e0eccf6,B02,results,observation,233,history,line:10@18714
+B02:results:1a2dbf1909fd807c,B02,results,observation,271,history,line:10@20782
+B02:results:5bae9569faa00b6a,B02,results,limitation,268,history,line:10@20782
+B02:results:34d7e08ef95ee35e,B02,results,contrast,304,history,line:10@23405
+B02:results:3a245c01e517d2f4,B02,results,interpretation,141,history,line:10@24921
+B02:results:081a271bd63dfb74,B02,results,limitation,352,history,line:10@25554
+B02:results:d222da41fcd59c62,B02,results,observation,51,boundary history,line:10@26931
+B02:results:fb5810311e399252,B02,results,limitation,163,history,line:10@27127
+B02:results:a702134d797d7bfe,B02,results,observation,217,history,line:10@27706
+B02:results:9116f2264ed2de1f,B02,results,limitation,156,history,line:10@28404
+B02:caption:13872f60a7b4128f,B02,caption,caption,34,history,line:11@0
+B02:caption:32000fdee81e8048,B02,caption,caption,71,history,line:11@86
+B02:caption:5d1e50836de1d556,B02,caption,caption,44,history,line:11@234
+B02:caption:dfaedfc6f9954535,B02,caption,caption,94,history,line:11@320
+B02:caption:6e49106eb09ccfe5,B02,caption,caption,70,history,line:11@514
+B02:caption:36bdc64001bea282,B02,caption,caption,36,history,line:11@741
+B02:caption:8b96adba30572823,B02,caption,caption,35,history,line:11@816
+B02:caption:110bdfdacebc15a7,B02,caption,caption,99,history,line:11@890
+B02:caption:c31f472011727aa4,B02,caption,caption,29,history,line:11@1148
+B02:caption:487ce77595fad557,B02,caption,caption,90,history,line:11@1249
+B02:caption:cfcfde8e9caa17bf,B02,caption,caption,137,history,line:11@1526
+B02:caption:5d210c4341495779,B02,caption,caption,67,history,line:11@2049
+B02:caption:46b61b9022d77bc8,B02,caption,caption,82,history,line:11@2266
+B02:conclusion:e17b05679f461a61,B02,conclusion,conclusion,379,history,line:12@0
+B03:abstract:ada20d222929bcee,B03,abstract,abstract,314,edition history,line:13@0
+B03:introduction:bee319f779861fe2,B03,introduction,limitation,359,edition history,line:14@0
+B03:introduction:0263bb0bee0f3aac,B03,introduction,limitation,84,edition history,line:14@1652
+B03:introduction:5e1316ffbbde3f86,B03,introduction,limitation,419,edition history,line:14@2047
+B03:introduction:91f1c8f725ee0e27,B03,introduction,purpose,364,edition history,line:14@3896
+B03:results:1aa22c1fae20a58e,B03,results,limitation,290,edition history,line:15@0
+B03:results:fc3f37032f4a0d29,B03,results,interpretation,212,edition history,line:15@0
+B03:results:c69759c576a60635,B03,results,observation,314,edition history,line:15@2492
+B03:results:4421a63567d4cf6d,B03,results,limitation,390,edition history,line:15@2492
+B03:results:401be96217076353,B03,results,contrast,280,edition history,line:15@5209
+B03:results:45f611080a4af9b4,B03,results,interpretation,373,edition history,line:15@5209
+B03:results:e80189f06ff4ad42,B03,results,contrast,423,edition history,line:15@7640
+B03:results:5777ab181db9431f,B03,results,contrast,290,edition history,line:15@9300
+B03:results:1ba09a66a9bbacf5,B03,results,contrast,294,edition history,line:15@9300
+B03:results:0bcd6a6ac5bd85fe,B03,results,contrast,167,context edition history,line:15@9300
+B03:results:54c4b0359516ccea,B03,results,results,12,edition history short,line:15@12105
+B03:results:61de4b139bbc7402,B03,results,limitation,282,edition history,line:15@12170
+B03:results:ecf802818847d2a3,B03,results,contrast,216,edition history,line:15@12170
+B03:results:9f37251428437913,B03,results,contrast,296,edition history,line:15@14099
+B03:results:9cdb435dc18caa80,B03,results,contrast,303,edition history,line:15@14099
+B03:results:f87a9e1df3757da8,B03,results,interpretation,249,edition history,line:15@16142
+B03:results:9bdf57771c79e2ec,B03,results,limitation,194,edition history,line:15@17228
+B03:conclusion:1b15f947d083fc36,B03,conclusion,conclusion,107,edition history,line:16@0
+B03:conclusion:71033c8b8e0594f6,B03,conclusion,conclusion,129,edition history,line:16@496
+B03:methods:edac381fe0bc0128,B03,methods,preparation,235,edition history,line:17@0
+B03:methods:f0ef6f0383fa05ee,B03,methods,preparation,218,edition history,line:17@837
+B03:methods:4f79b0ae56043d56,B03,methods,measurement,353,edition history,line:17@1701
+B03:methods:608d59a7896042fa,B03,methods,measurement,195,edition history,line:17@2912
+B03:methods:b35251d5602fdaae,B03,methods,cell_assembly,331,edition history,line:17@3741
+B03:methods:68ef9556bd46e39f,B03,methods,measurement,276,edition history,line:17@4923
+B03:caption:99047dff1eedd293,B03,caption,caption,312,edition history,line:18@0
+B03:caption:db2e232bf86937c7,B03,caption,caption,267,edition history,line:18@0
+B04:abstract:74a85238cc88912f,B04,abstract,abstract,70,history,line:19@0
+B04:introduction:0a6e078adcd1ab17,B04,introduction,introduction,87,history,line:20@0
+B04:introduction:ed7949eb1158c94c,B04,introduction,introduction,222,history,line:20@432
+B04:introduction:28b8053c54b1f955,B04,introduction,contrast,295,history,line:20@432
+B04:introduction:13c63f7a8c78808d,B04,introduction,limitation,182,context history,line:20@2580
+B04:introduction:386a5fddbcf8941e,B04,introduction,observation,51,history,line:20@3429
+B04:results:ccc96784c68f9003,B04,results,limitation,313,context history,line:21@0
+B04:results:4617601fadc78e9a,B04,results,results,76,history,line:21@1111
+B04:results:95d7e544c4c15b0a,B04,results,interpretation,218,history,line:21@1363
+B04:results:ee77ab3c91dc030d,B04,results,contrast,332,history,line:21@2153
+B04:results:43de1e6ae2fd9ba9,B04,results,interpretation,176,history,line:21@3368
+B04:results:d83bcde1ec07bc46,B04,results,interpretation,87,history,line:21@3990
+B04:results:ab20ac96332e57f0,B04,results,contrast,227,history,line:21@4372
+B04:results:328261faa7e6fc05,B04,results,limitation,310,history,line:21@5152
+B04:results:84c7b90194c4e02a,B04,results,contrast,251,history,line:21@5152
+B04:results:d18be0d6cca46f72,B04,results,observation,111,history,line:21@7055
+B04:results:4a5108de36e19172,B04,results,limitation,182,history,line:21@7523
+B04:results:1f2b2cb30f40d859,B04,results,contrast,61,history,line:21@8344
+B04:results:7d1c5a6d256f1733,B04,results,observation,123,history,line:21@8599
+B04:caption:c6a0079b8d48c258,B04,caption,caption,90,history,line:22@0
+B04:caption:76b013e506cfec3a,B04,caption,caption,49,history,line:22@241
+B04:caption:1eefa6ae7980920d,B04,caption,caption,49,history,line:22@375
+B04:caption:ec972269642c63d6,B04,caption,caption,63,history,line:22@513
+B04:conclusion:02f00a1fb488ff61,B04,conclusion,conclusion,182,history,line:23@0
+B05:abstract:f9c4572a31509b8d,B05,abstract,abstract,320,history,line:24@0
+B05:introduction:0624d677c993a065,B05,introduction,limitation,376,history,line:25@0
+B05:introduction:cb9aafd6e8454f7b,B05,introduction,limitation,293,history,line:25@2070
+B05:introduction:82c41107f68de559,B05,introduction,purpose,185,history,line:25@3524
+B05:methods:c72b1b4aab949fcf,B05,methods,methods,27,history,line:26@0
+B05:methods:97cb9ac1b3c09162,B05,methods,preparation,256,history,line:26@166
+B05:methods:92e4b1db2c608014,B05,methods,methods,179,history,line:26@1034
+B05:methods:9a4a779f7a0725a0,B05,methods,preparation,71,history,line:26@1737
+B05:methods:26e25da9d4f88947,B05,methods,measurement,193,history,line:26@2014
+B05:methods:6e3af002b4d3383f,B05,methods,measurement,158,history,line:26@2700
+B05:methods:3d17c3170a529a8b,B05,methods,preparation,117,history,line:26@3409
+B05:results:d7d3dc53001de477,B05,results,results,178,history,line:27@0
+B05:results:1cb6edfc66582e99,B05,results,limitation,317,history,line:27@767
+B05:results:db832fb5ac05372e,B05,results,observation,135,history,line:27@767
+B05:results:8a2e194cf2d37687,B05,results,interpretation,321,history,line:27@2585
+B05:results:3b986054cc6430eb,B05,results,limitation,214,history,line:27@2585
+B05:results:758adfd34548f2b0,B05,results,contrast,431,history,line:27@4877
+B05:results:9198de98d0a95a65,B05,results,limitation,245,history,line:27@6734
+B05:results:d9fbbcbf8b80b24b,B05,results,results,107,history,line:27@7946
+B05:results:1c5747aa4aa293b0,B05,results,interpretation,400,history,line:27@8386
+B05:results:c41de6f87c638a73,B05,results,limitation,237,history,line:27@9804
+B05:results:e34f74a75fc7538a,B05,results,limitation,150,history,line:27@10895
+B05:results:c96bf765d4c50e1b,B05,results,interpretation,355,history,line:27@11681
+B05:results:b018b568caabba0a,B05,results,limitation,149,boundary history,line:27@13240
+B05:results:395b87db9e2b0b78,B05,results,observation,249,history,line:27@14069
+B05:results:9e3e130f26ce10ac,B05,results,results,28,context history,line:27@15106
+B05:results:c673846a6899e72d,B05,results,observation,153,boundary history,line:27@15256
+B05:results:1f82e0e24fc602e8,B05,results,interpretation,326,history,line:27@15862
+B05:results:fd8afb7a56bbe470,B05,results,limitation,167,history,line:27@15862
+B05:results:cf0c18a10875d3c6,B05,results,purpose,48,history,line:27@18117
+B05:results:513ad41a4af74c1f,B05,results,limitation,353,history,line:27@18355
+B05:results:8736ba3e509f8ee3,B05,results,contrast,307,history,line:27@19488
+B05:results:d4acea3313a207f6,B05,results,contrast,326,history,line:27@19488
+B05:results:ead84ecca1e9b5cd,B05,results,observation,232,history,line:27@21957
+B05:caption:1b4bf25599a11b03,B05,caption,caption,43,history,line:28@0
+B05:caption:c3f5ebba0075075e,B05,caption,caption,53,history,line:28@127
+B05:caption:a9e6796ab3a82e64,B05,caption,caption,49,history,line:28@261
+B05:caption:40befdd719e9a301,B05,caption,caption,33,history,line:28@356
+B05:caption:2f12b44e94f26a09,B05,caption,caption,122,boundary history,line:28@421
+B05:caption:a1a31b0247adbfb0,B05,caption,caption,62,history,line:28@943
+B05:caption:e3fb85b002064b66,B05,caption,caption,51,history,line:28@1256
+B05:caption:da6f8f47a4e9742f,B05,caption,caption,39,history,line:28@1394
+B05:caption:802bcbb3a51f282d,B05,caption,caption,31,history,line:28@1489
+B05:caption:b691e4370eddf2f5,B05,caption,caption,133,history,line:28@1560
+B05:conclusion:71642248016a450c,B05,conclusion,conclusion,346,history,line:29@0
+B06:abstract:08f967105734ba66,B06,abstract,abstract,304,history,line:30@0
+B06:introduction:61a0cd79308772bc,B06,introduction,observation,354,history,line:31@0
+B06:introduction:8a7691e7b3b149c4,B06,introduction,limitation,229,history,line:31@1886
+B06:introduction:1606f53037791a75,B06,introduction,introduction,277,history,line:31@2928
+B06:introduction:1af2ad4c541448c1,B06,introduction,introduction,353,history,line:31@2928
+B06:methods:379aedfdc73f4601,B06,methods,preparation,221,history,line:32@0
+B06:methods:7878c857abeded1b,B06,methods,preparation,267,history,line:32@724
+B06:methods:537cf2133e7a6418,B06,methods,measurement,363,history,line:32@1759
+B06:methods:20c427d56fb78a84,B06,methods,preparation,171,history,line:32@3150
+B06:methods:5fb07c65724c56e4,B06,methods,preparation,183,history,line:32@3759
+B06:caption:e508c82718cd5773,B06,caption,caption,53,history,line:33@0
+B06:caption:af5bb510d7d2b48c,B06,caption,caption,45,history,line:33@121
+B06:caption:8b1433448564f9d8,B06,caption,caption,134,history,line:33@289
+B06:caption:aec9efe0657fc404,B06,caption,caption,73,history,line:33@735
+B06:caption:62ee3d5b3dfdc636,B06,caption,caption,55,history,line:33@988
+B06:caption:231aac57f247e257,B06,caption,caption,115,history,line:33@1122
+B06:caption:81559c025b15188d,B06,caption,caption,142,boundary history,line:33@1459
+B06:caption:3e712794e32d44f5,B06,caption,caption,69,history,line:33@2011
+B06:results:763eee523ac863c4,B06,results,limitation,323,history,line:34@0
+B06:results:2aa1347fb98df590,B06,results,contrast,187,history,line:34@0
+B06:results:1b1365418d3b1a5a,B06,results,observation,173,history,line:34@2119
+B06:results:2362b77844ee7dfd,B06,results,observation,391,history,line:34@2785
+B06:results:3d2a322d46211c81,B06,results,contrast,306,history,line:34@4481
+B06:results:aaa1d52dd464a1b5,B06,results,limitation,320,history,line:34@4481
+B06:results:ef8735f53ebe7c4b,B06,results,observation,200,history,line:34@4481
+B06:results:c2fe74941ba753ef,B06,results,interpretation,307,history,line:34@7786
+B06:results:478444112cb6c65b,B06,results,interpretation,371,history,line:34@8920
+B06:results:51868388afdb51e9,B06,results,interpretation,178,history,line:34@10292
+B06:results:7b4d174afab1209e,B06,results,interpretation,284,history,line:34@10978
+B06:results:2bff013ba5007cdb,B06,results,contrast,278,history,line:34@11910
+B06:results:4404b97c1f741067,B06,results,contrast,283,history,line:34@11910
+B06:results:d4f1db0affcb7323,B06,results,observation,213,history,line:34@11910
+B06:results:6229968598fc4517,B06,results,observation,238,history,line:34@15202
+B06:results:cee7433a332fdb64,B06,results,contrast,335,history,line:34@16173
+B06:results:14ecc602a4b21d73,B06,results,purpose,124,history,line:34@16173
+B06:conclusion:d3a533498c093b1a,B06,conclusion,conclusion,215,history,line:35@0
+B07:abstract:13d70721660f1767,B07,abstract,abstract,380,history,line:36@0
+B07:introduction:d321dab0205e2279,B07,introduction,limitation,237,history,line:37@0
+B07:introduction:baa063483a8a0c06,B07,introduction,limitation,310,history,line:37@1324
+B07:introduction:5ed8b3210810c4c8,B07,introduction,contrast,328,history,line:37@2800
+B07:introduction:1de2147f451b84a5,B07,introduction,contrast,127,history,line:37@2800
+B07:methods:11fbf68674f87ee7,B07,methods,measurement,355,history,line:38@0
+B07:methods:56ccd9b9446a39f3,B07,methods,preparation,93,history,line:38@1363
+B07:methods:33b16d387a5ac9c1,B07,methods,measurement,142,history,line:38@1684
+B07:methods:821fa07fdd10ff42,B07,methods,measurement,356,history,line:38@2231
+B07:methods:c2bc274eb468139c,B07,methods,cell_assembly,314,history,line:38@3683
+B07:methods:6c053a93c410da4c,B07,methods,methods,169,history,line:38@3683
+B07:results:5141893043806cb6,B07,results,observation,145,history,line:39@0
+B07:results:16c0c0b5865dd39b,B07,results,interpretation,236,history,line:39@681
+B07:results:e9a8207cada28eef,B07,results,interpretation,302,history,line:39@1515
+B07:results:e765396f64c4c4e3,B07,results,contrast,294,history,line:39@1515
+B07:results:da91860ff50cc3bc,B07,results,limitation,287,history,line:39@3676
+B07:results:ec65524085ab6e28,B07,results,contrast,278,history,line:39@4705
+B07:results:a2e20dc81c4539ce,B07,results,interpretation,174,history,line:39@4705
+B07:results:4bbdbf4caf5fa7ca,B07,results,interpretation,220,history,line:39@6500
+B07:results:4dbbd02522eb6d43,B07,results,contrast,276,history,line:39@6500
+B07:results:3ad7424c54c83cb6,B07,results,contrast,433,history,line:39@7871
+B07:results:9aa3dc2ebcd3c40d,B07,results,limitation,325,history,line:39@9322
+B07:results:cfc6321d734e5dd4,B07,results,observation,249,history,line:39@9322
+B07:results:984b70c8f97cc48b,B07,results,observation,227,history,line:39@11376
+B07:results:be09cb439edbe67a,B07,results,interpretation,228,history,line:39@12065
+B07:results:6dc3265b82740b87,B07,results,interpretation,105,history,line:39@12836
+B07:results:cb7dd5a396d67055,B07,results,limitation,149,history,line:39@13259
+B07:results:b456922526f0972f,B07,results,contrast,299,history,line:39@13999
+B07:results:1469dc2eb71448ea,B07,results,contrast,298,history,line:39@13999
+B07:results:cfaade42560aefa1,B07,results,limitation,261,history,line:39@13999
+B07:results:472ecedbeb3785a1,B07,results,interpretation,297,history,line:39@17091
+B07:results:05a0634ba9b4d726,B07,results,contrast,244,history,line:39@17091
+B07:results:442beec86a4104b4,B07,results,contrast,296,history,line:39@19119
+B07:results:51d27a06bd1294f7,B07,results,interpretation,288,history,line:39@19119
+B07:results:f4ada1b8defde29b,B07,results,observation,192,history,line:39@19119
+B07:results:f4bd7e019857e16c,B07,results,limitation,187,history,line:39@21546
+B07:caption:5bbbdb721b1494c5,B07,caption,caption,90,history,line:40@0
+B07:caption:40c1a74f8e3f9dc8,B07,caption,caption,41,history,line:40@432
+B07:caption:78ff70a2c8d561b4,B07,caption,caption,138,history,line:40@516
+B07:caption:aff5723b9e9283f1,B07,caption,caption,64,history,line:40@900
+B07:caption:bf0b9d8eae5b1b93,B07,caption,caption,41,history,line:40@1122
+B07:caption:9ccbeddd2a2bd6fc,B07,caption,caption,96,history,line:40@1206
+B07:caption:d4c5b42535f66f15,B07,caption,caption,58,history,line:40@1467
+B07:caption:803f1e8156418fbb,B07,caption,caption,198,history,line:40@1684
+B07:caption:c1fce49f0f795fa4,B07,caption,caption,31,history,line:40@2285
+B07:caption:0f8f806ac2e3a692,B07,caption,caption,119,history,line:40@2360
+B07:conclusion:56ac205e16cc1c30,B07,conclusion,conclusion,316,context history,line:41@0
+B08:abstract:2d24c72cf2addd74,B08,abstract,abstract,300,edition history,line:42@0
+B08:introduction:e544fb039448aef5,B08,introduction,limitation,291,edition history,line:43@0
+B08:introduction:25d4785061e51493,B08,introduction,contrast,188,edition history,line:43@0
+B08:introduction:4b926e3fd9503a1b,B08,introduction,introduction,298,context edition history,line:43@2244
+B08:methods:b5cc765b69591ff2,B08,methods,preparation,180,edition history,line:44@0
+B08:methods:95f41657d5816fd7,B08,methods,preparation,183,edition history,line:44@644
+B08:methods:3ab5b60e9bb114f2,B08,methods,preparation,96,edition history,line:44@1304
+B08:methods:323427df2a2be70a,B08,methods,preparation,126,edition history,line:44@1672
+B08:methods:59485d9acb26c494,B08,methods,preparation,216,edition history,line:44@2191
+B08:methods:52411c1cfd6c7d93,B08,methods,measurement,143,edition history,line:44@3098
+B08:methods:7bc3861d9e027e98,B08,methods,measurement,158,edition history,line:44@3649
+B08:methods:308a32a41580d86b,B08,methods,cell_assembly,88,edition history,line:44@4298
+B08:results:bbb88173be342ed7,B08,results,interpretation,328,edition history,line:45@0
+B08:results:346c87c31ccb76d2,B08,results,limitation,318,edition history,line:45@0
+B08:results:adecf873f32637b9,B08,results,observation,307,edition history,line:45@2470
+B08:results:f593889632dbd88c,B08,results,observation,300,edition history,line:45@2470
+B08:results:c9fa543ed0b49290,B08,results,interpretation,255,edition history,line:45@2470
+B08:results:7a9d0e6e39b5a98b,B08,results,limitation,293,edition history,line:45@5826
+B08:results:47c4be94f9640f79,B08,results,interpretation,224,edition history,line:45@5826
+B08:results:e360554b12e5c729,B08,results,interpretation,165,edition history,line:45@8069
+B08:results:b3d52c406a2b3b24,B08,results,interpretation,167,edition history,line:45@8784
+B08:results:aded38900d45406a,B08,results,observation,428,edition history,line:45@9441
+B08:results:50a9fe9cbd095268,B08,results,observation,82,edition history,line:45@11103
+B08:results:7e90a46af3953114,B08,results,contrast,295,edition history,line:45@11460
+B08:results:b0725dcd9187eda5,B08,results,observation,224,edition history,line:45@11460
+B08:results:567ddeb3516fff3f,B08,results,observation,382,edition history,line:45@13614
+B08:results:05d95aeae6b397ae,B08,results,contrast,321,edition history,line:45@15110
+B08:conclusion:e8bba3de1aa065d6,B08,conclusion,conclusion,112,edition history,line:46@0
+B08:caption:244e5bc120a365e9,B08,caption,caption,23,edition history short,line:47@0
+B08:caption:43fcd43dfa65f4ca,B08,caption,caption,27,edition history,line:47@103
+B08:caption:cc1c5597ecba673d,B08,caption,caption,52,boundary edition history,line:47@192
+B08:caption:1457f5c919a14b72,B08,caption,caption,146,edition history,line:47@349
+B09:abstract:5514539968e9b537,B09,abstract,abstract,366,history review_only,line:48@0
+B09:introduction:5b4500e989effff1,B09,introduction,limitation,326,history review_only,line:49@0
+B09:introduction:086aa4006892517b,B09,introduction,limitation,380,history review_only,line:49@1882
+B09:introduction:b27a0a9d5ddaca00,B09,introduction,limitation,108,history review_only,line:49@3717
+B09:introduction:2f64de69112e06da,B09,introduction,introduction,69,history review_only,line:49@4336
+B09:caption:9ce8bc7b2d4a5b4b,B09,caption,caption,55,history review_only,line:50@0
+B09:caption:80a9aa6bdcd25a82,B09,caption,caption,75,history review_only,line:50@225
+B09:caption:13f478fabbad833f,B09,caption,caption,35,history review_only,line:50@576
+B09:caption:ff55d106dd98e0c0,B09,caption,caption,37,history review_only,line:50@706
+B09:caption:69016ab3534d4b9f,B09,caption,caption,115,history review_only,line:50@819
+B09:caption:d1dd7850e949c0fd,B09,caption,caption,92,history review_only,line:50@1198
+B09:caption:62d0466c843daff4,B09,caption,caption,28,history review_only,line:50@1486
+B09:caption:c20336b9286e6941,B09,caption,caption,89,history review_only,line:50@1641
+B09:caption:a8bf2b8642b64af2,B09,caption,caption,93,history review_only,line:50@1909
+B09:caption:cd34da377b6fff9b,B09,caption,caption,56,history review_only,line:50@2235
+B09:caption:7a9093c051a1da7b,B09,caption,caption,67,history review_only,line:50@2475
+B09:caption:ff9d2995c8e3e8a5,B09,caption,caption,78,history review_only,line:50@2771
+B09:caption:2241d296c6564ab9,B09,caption,caption,89,history review_only,line:50@3059
+B09:caption:7f2b60cde1fc5faf,B09,caption,caption,57,history review_only,line:50@3471
+B09:caption:4fd6e1389720ce47,B09,caption,caption,73,history review_only,line:50@3724
+B09:caption:2c08bc9ba89554fb,B09,caption,caption,53,history review_only,line:50@3971
+B09:caption:03c30d4eeb601db7,B09,caption,caption,44,history review_only,line:50@4167
+B09:caption:809dde3a2374d49c,B09,caption,caption,94,history review_only,line:50@4407
+B09:caption:ac9e4a412727c11d,B09,caption,caption,26,history review_only,line:50@4769
+B09:review:6037404e49a42978,B09,review,review,269,history review_only,line:51@0
+B09:review:65c65d9075cf9c16,B09,review,review,291,history review_only,line:51@0
+B09:review:4cdf14abe913dccf,B09,review,review,208,history review_only,line:51@0
+B09:review:41d20c02eaef2b59,B09,review,review,254,history review_only,line:51@4094
+B09:review:13847c1fda9321f2,B09,review,review,369,history review_only,line:51@5527
+B09:review:b0625a783a212e85,B09,review,review,284,history review_only,line:51@7503
+B09:review:032ef7ab3ef4d2f4,B09,review,review,185,history review_only,line:51@7503
+B09:review:5ce77a10214e6145,B09,review,review,244,history review_only,line:51@9903
+B09:review:6af359127abfe766,B09,review,review,314,history review_only,line:51@10931
+B09:review:bc8a314d0744b8bc,B09,review,review,275,history review_only,line:51@12432
+B09:review:afdf1c13023b00fa,B09,review,review,228,history review_only,line:51@12432
+B09:review:c0f63b4e5fb3c59e,B09,review,review,344,history review_only,line:51@14726
+B09:review:c8eaa9910a505e29,B09,review,review,417,history review_only,line:51@16545
+B09:review:7e62cf6bd3ada041,B09,review,review,280,history review_only,line:51@18721
+B09:review:ea2b209df8fb347a,B09,review,review,252,history review_only,line:51@18721
+B09:review:3036f8912b92edf7,B09,review,review,287,history review_only,line:51@21059
+B09:review:543326325a7466a1,B09,review,review,206,history review_only,line:51@21059
+B09:review:9b4c4415cb133217,B09,review,review,284,history review_only,line:51@23509
+B09:review:a22fa0ae874ee174,B09,review,review,234,history review_only,line:51@23509
+B09:review:5269bceaf2556adc,B09,review,review,121,history review_only,line:51@25653
+B09:review:6843fb081cc38505,B09,review,review,232,history review_only,line:51@26134
+B09:review:5bc484308927257e,B09,review,review,329,history review_only,line:51@27117
+B09:review:4cc4086eed4f500b,B09,review,review,338,history review_only,line:51@28433
+B09:review:3e0f9eef54ac56b6,B09,review,review,149,history review_only,line:51@30110
+B09:review:d2c8db3b90cc482c,B09,review,review,283,history review_only,line:51@30796
+B09:review:90a7dccdbeb7de47,B09,review,review,203,history review_only,line:51@30796
+B09:review:7b98b6d5b3d1b8c5,B09,review,review,242,history review_only,line:51@33129
+B09:review:4f7d7525f3074047,B09,review,review,322,history review_only,line:51@34258
+B09:review:4753325a95381bd4,B09,review,review,341,history review_only,line:51@35690
+B09:review:fd903f49d19f6e28,B09,review,review,295,history review_only,line:51@37029
+B09:review:7061126d2ffe600d,B09,review,review,301,history review_only,line:51@38502
+B09:review:ad9e504933967277,B09,review,review,92,history review_only,line:51@39948
+B09:review:4a57813846ba4a78,B09,review,review,159,history review_only,line:51@40385
+B09:review:911395f2850c574a,B09,review,review,282,history review_only,line:51@41104
+B09:review:f34c82b46cd71a91,B09,review,review,237,history review_only,line:51@41104
+B09:review:d1fc223822bb88e5,B09,review,review,232,history review_only,line:51@43634
+B09:conclusion:deff5fee81c836c2,B09,conclusion,conclusion,164,history review_only,line:52@0
+B09:conclusion:f30cce0908bd0890,B09,conclusion,conclusion,346,history review_only,line:52@895
+B09:conclusion:4830ce49941ab4e3,B09,conclusion,conclusion,246,context history review_only,line:52@2720
+B09:conclusion:ab952b7410b47966,B09,conclusion,conclusion,94,history review_only,line:52@4066
+B10:abstract:258643786081d822,B10,abstract,abstract,260,history,line:53@0
+B10:introduction:4839b556566af0cb,B10,introduction,limitation,264,history,line:54@0
+B10:introduction:6d9c25101bb565d9,B10,introduction,limitation,307,history,line:54@1476
+B10:methods:58d7074d90fb4195,B10,methods,preparation,196,history,line:55@0
+B10:methods:44142ab1ea60c440,B10,methods,preparation,241,history,line:55@786
+B10:methods:38655549957f4a77,B10,methods,measurement,81,history,line:55@1672
+B10:methods:6d79b74df34d1c93,B10,methods,cell_assembly,125,history,line:55@2033
+B10:methods:b5f97b2d057b83df,B10,methods,methods,76,history,line:55@2530
+B10:methods:427ee7d25b9ff9c6,B10,methods,cell_assembly,253,history,line:55@2894
+B10:caption:ba3d9ba76f604720,B10,caption,caption,57,history,line:56@0
+B10:caption:53ba2393c5280e20,B10,caption,caption,61,history,line:56@261
+B10:results:cefd918c7ef85745,B10,results,limitation,415,history,line:57@0
+B10:results:44a43f3ed1112aea,B10,results,observation,315,history,line:57@1845
+B10:results:cfa6b12ccaa30ac9,B10,results,observation,171,history,line:57@1845
+B10:results:e2678a13ea4739ed,B10,results,limitation,316,history,line:57@3785
+B10:results:844d9d5e06488691,B10,results,contrast,407,history,line:57@3785
+B10:results:abd4847a3e8a5114,B10,results,observation,401,history,line:57@7010
+B10:conclusion:01ff875f46cc1a41,B10,conclusion,conclusion,225,history,line:58@0
+B11:abstract:fa52e67146ad9222,B11,abstract,abstract,215,edition history,line:59@0
+B11:introduction:8f532b72e191eab3,B11,introduction,limitation,114,edition history,line:60@0
+B11:introduction:32678422e8773795,B11,introduction,limitation,190,edition history,line:60@643
+B11:introduction:b752ff9440bea8dc,B11,introduction,limitation,203,edition history,line:60@1591
+B11:introduction:953cbb4fad07f9c2,B11,introduction,introduction,259,edition history,line:60@2601
+B11:methods:bc0d99cbba5fcd0d,B11,methods,preparation,268,edition history,line:61@0
+B11:methods:a1b8d22642a57ce4,B11,methods,measurement,245,edition history,line:61@917
+B11:methods:c31f8ec243ad082f,B11,methods,measurement,44,edition history,line:61@1909
+B11:methods:b10ee7c497d67337,B11,methods,cell_assembly,294,edition history,line:61@2027
+B11:methods:afa53f2be24755ba,B11,methods,methods,61,edition history,line:61@3111
+B11:caption:216d68a1b4aa2915,B11,caption,caption,64,edition history,line:62@0
+B11:caption:b46365353c08e585,B11,caption,caption,53,boundary edition history,line:62@316
+B11:caption:3782c5a017bd7dec,B11,caption,caption,49,edition history,line:62@568
+B11:caption:13e0937b9589e8e9,B11,caption,caption,34,boundary edition history,line:62@756
+B11:caption:0c2054db5f666b34,B11,caption,caption,255,boundary edition history,line:62@867
+B11:caption:d0ef76efe772170d,B11,caption,caption,129,edition history,line:62@1683
+B11:results:2a6b712c92ac7fa7,B11,results,interpretation,146,boundary edition history,line:63@0
+B11:results:094e72791767c1b1,B11,results,contrast,173,edition history,line:63@772
+B11:results:23f22fc5c5492f7c,B11,results,observation,275,edition history,line:63@1566
+B11:results:9ccdaa29084ef5af,B11,results,observation,266,edition history,line:63@2921
+B11:results:3e0a17d91357a288,B11,results,interpretation,49,edition history,line:63@4196
+B11:results:8c12634ff4e0b8fb,B11,results,purpose,336,edition history,line:63@4469
+B11:results:9b09b1564c9762b8,B11,results,observation,336,edition history,line:63@5993
+B11:results:9d24c9349c74c559,B11,results,interpretation,211,edition history,line:63@5993
+B11:results:7da136068bdd5c45,B11,results,interpretation,338,context edition history,line:63@8297
+B11:results:b65a52eaa32f9bec,B11,results,results,5,context edition history short,line:63@9396
+B11:results:3fb3e325c125a8f8,B11,results,contrast,300,edition history,line:63@9417
+B11:results:8708b29d492b76c9,B11,results,interpretation,221,edition history,line:63@9417
+B11:results:61edae37e65c6b32,B11,results,contrast,331,edition history,line:63@11341
+B11:results:27b48e7106296042,B11,results,purpose,163,edition history,line:63@11341
+B11:conclusion:060ffda1fed80f9f,B11,conclusion,conclusion,33,context edition history,line:64@0
+B11:conclusion:9d9c88b9aaf99ad5,B11,conclusion,conclusion,139,edition history,line:64@194
+G01:results:5cbfb526a4df71dd,G01,results,interpretation,144,boundary,line:68@16281
+G01:results:0acbe17102dabd29,G01,results,results,41,boundary,line:68@16914
+G01:results:7354fe35429c8b30,G01,results,results,44,boundary,line:68@16995
+G01:results:53f023a909366407,G01,results,observation,265,context,line:68@18435
+G02:conclusion:2753c0d06e066fe6,G02,conclusion,conclusion,235,context,line:76@0
+G03:results:e6479d4b5344775a,G03,results,interpretation,185,context,line:80@2533
+G03:conclusion:ed1fa2eb80d07977,G03,conclusion,conclusion,158,context,line:82@0
+G05:caption:a6439ba4aa32754d,G05,caption,caption,120,boundary,line:93@1950
+G06:abstract:95b0e70f388d4de0,G06,abstract,abstract,229,review_only,line:95@0
+G06:introduction:f3b06ecb7feb0016,G06,introduction,contrast,297,review_only,line:96@0
+G06:introduction:7e329890f0429f68,G06,introduction,observation,312,review_only,line:96@0
+G06:introduction:e6486a83a1e6fdc6,G06,introduction,observation,302,review_only,line:96@2929
+G06:introduction:da98d7c436d1dd5c,G06,introduction,introduction,276,review_only,line:96@4547
+G06:introduction:71274466f34596e7,G06,introduction,limitation,305,review_only,line:96@4547
+G06:introduction:7aedcce0da8d8f97,G06,introduction,purpose,354,review_only,line:96@4547
+G06:caption:421e1d0aabc2e012,G06,caption,caption,58,boundary review_only,line:97@0
+G06:caption:e51ba634c0cafd98,G06,caption,caption,12,review_only short,line:97@289
+G06:caption:10ffa91adf7d65e4,G06,caption,caption,11,boundary review_only short,line:97@344
+G06:caption:a8a02a0e3a6d1a06,G06,caption,caption,57,review_only,line:97@406
+G06:caption:76f53929bcce27bf,G06,caption,caption,73,boundary review_only,line:97@677
+G06:caption:5d5aebaf560bca4d,G06,caption,caption,42,review_only,line:97@1009
+G06:caption:cbbcf98a5d62c3bd,G06,caption,caption,48,review_only,line:97@1197
+G06:caption:80f1aba3b5301d70,G06,caption,caption,78,review_only,line:97@1425
+G06:caption:719c50163ad80081,G06,caption,caption,26,review_only,line:97@1739
+G06:review:6bed46477d90a188,G06,review,review,310,review_only,line:98@0
+G06:review:314481b9e70c4897,G06,review,review,323,review_only,line:98@0
+G06:review:edb09703fc9828d0,G06,review,review,375,review_only,line:98@3285
+G06:review:bebc70df0a871eb0,G06,review,review,250,review_only,line:98@4648
+G06:review:7a6bfcdd63962375,G06,review,review,392,review_only,line:98@5736
+G06:review:fbdc9db0ffd3e5a0,G06,review,review,305,review_only,line:98@7502
+G06:review:03d6e34b60c2c169,G06,review,review,242,review_only,line:98@7502
+G06:review:3c3532ac68b1202c,G06,review,review,367,context review_only,line:98@10115
+G06:review:d6016cc43c25e010,G06,review,review,287,context review_only,line:98@11717
+G06:review:c3fd361bb518550d,G06,review,review,281,review_only,line:98@11717
+G06:review:52299c5bc9515982,G06,review,review,431,review_only,line:98@11717
+G06:review:7906154b28f969c3,G06,review,review,95,review_only,line:98@16263
+G06:review:2142834e0de81a72,G06,review,review,310,context review_only,line:98@16748
+G06:review:9bb264c75e810ca2,G06,review,review,295,review_only,line:98@16748
+G06:review:1f92276db0f6d014,G06,review,review,326,review_only,line:98@16748
+G06:review:64cafd74f9060ec5,G06,review,review,284,review_only,line:98@21330
+G06:review:7679a281e0352096,G06,review,review,302,review_only,line:98@21330
+G06:review:a3c7ce8d37de4e22,G06,review,review,78,context review_only,line:98@24160
+G06:review:e7a6609cfb7b1d80,G06,review,review,59,review_only,line:98@24606
+G06:review:b5a2139e1d07f0c1,G06,review,review,291,review_only,line:98@24943
+G06:review:2cc7b212b152e17e,G06,review,review,161,review_only,line:98@24943
+G06:review:69d2ea69b7bc9d8e,G06,review,review,361,review_only,line:98@27023
+G06:review:ffe9304375d4c36a,G06,review,review,215,context review_only,line:98@28525
+G06:review:ccc7b8cb8abda6a3,G06,review,review,234,review_only,line:98@29664
+G06:conclusion:707faa8b58abf4c0,G06,conclusion,conclusion,54,review_only,line:99@0
+G06:conclusion:a96783af25123131,G06,conclusion,conclusion,391,context review_only,line:99@292
+G07:results:bdeb4cd7df9f163f,G07,results,interpretation,300,context,line:103@3836
+G08:abstract:d8dd803d47ba5bdb,G08,abstract,abstract,301,edition,line:106@0
+G08:introduction:80ef69e2945ec7f2,G08,introduction,limitation,347,edition,line:107@0
+G08:introduction:38ab6ef2e1de2bc7,G08,introduction,limitation,230,edition,line:107@1880
+G08:introduction:65a1e0dcb2724d1e,G08,introduction,observation,173,edition,line:107@3148
+G08:introduction:444301d35711a943,G08,introduction,contrast,444,edition,line:107@4111
+G08:results:3e1d9656c16b23b4,G08,results,interpretation,260,edition,line:108@0
+G08:results:ccad9d75b7ac57be,G08,results,observation,255,edition,line:108@1337
+G08:results:0effc745c35e9396,G08,results,contrast,207,edition,line:108@1337
+G08:results:b04803f87779ceed,G08,results,observation,172,boundary edition,line:108@3568
+G08:results:3d6d61169f0c1cc3,G08,results,results,267,edition,line:108@4536
+G08:results:b10c2c0a67189351,G08,results,observation,215,edition,line:108@4536
+G08:results:90a4ac2376e5a661,G08,results,interpretation,132,edition,line:108@7039
+G08:results:4f2c251c2e8f41a9,G08,results,observation,162,context edition,line:108@7725
+G08:results:8af6233f0ede9f11,G08,results,contrast,270,edition,line:108@8662
+G08:results:aa11d1b86a124ffc,G08,results,contrast,311,edition,line:108@8662
+G08:results:516c2cec559b507f,G08,results,observation,153,edition,line:108@8662
+G08:results:d3a9ae43120e905f,G08,results,limitation,332,edition,line:108@11966
+G08:results:a92571babffae2d0,G08,results,interpretation,428,edition,line:108@13425
+G08:conclusion:580568ff1f5361ad,G08,conclusion,conclusion,296,edition,line:109@0
+G08:caption:29a6e187705078fa,G08,caption,caption,164,edition,line:110@0
+G08:caption:8b0d9ae882a89955,G08,caption,caption,155,edition,line:110@902
+G08:caption:97e2e4122f1c53e8,G08,caption,caption,197,edition,line:110@1563
+G08:caption:cc1851f5ee9d9c2a,G08,caption,caption,192,edition,line:110@2599
+G08:caption:f8142243b8bf6af2,G08,caption,caption,229,edition,line:110@3644
+G10:introduction:5078a2e52cf6ad5d,G10,introduction,purpose,306,artifact,line:118@2590
+G10:results:5774360dc6e3e451,G10,results,observation,244,artifact,line:119@7126
+G10:caption:0cff56bda98b43c0,G10,caption,caption,127,artifact,line:120@864
+G10:conclusion:9264f8e3440074bc,G10,conclusion,conclusion,200,artifact,line:121@0
+G10:methods:865edef18f4e6f5c,G10,methods,preparation,196,artifact,line:122@898
+G10:methods:2ce868a4ee45caab,G10,methods,cell_assembly,255,artifact,line:122@2867
+G11:results:add25c22107604ad,G11,results,observation,274,boundary,line:125@0
+G12:abstract:fb73e36ab59eade2,G12,abstract,abstract,292,edition,line:129@0
+G12:introduction:b1a266e5dd5c981b,G12,introduction,limitation,233,edition,line:130@0
+G12:introduction:15b59a0230359eae,G12,introduction,limitation,299,edition,line:130@1248
+G12:introduction:1fc249435ee93363,G12,introduction,limitation,169,edition,line:130@1248
+G12:introduction:8f8a5a57c64c6667,G12,introduction,contrast,301,edition,line:130@3912
+G12:methods:d8f298121484aaec,G12,methods,preparation,183,edition,line:131@0
+G12:methods:7b718425b7e89e25,G12,methods,preparation,29,edition,line:131@655
+G12:methods:eb86a577883631e7,G12,methods,preparation,113,artifact edition,line:131@759
+G12:methods:6e75990b61e9d69d,G12,methods,preparation,82,edition,line:131@1109
+G12:methods:7e23cf969b4d4b55,G12,methods,measurement,109,edition,line:131@1434
+G12:methods:842e507dfdc2ed41,G12,methods,measurement,70,edition,line:131@1931
+G12:methods:c8378b2c835c873a,G12,methods,preparation,82,edition,line:131@2255
+G12:methods:8b1a505a815bbe4b,G12,methods,cell_assembly,62,edition,line:131@2591
+G12:methods:af444edda6b4368d,G12,methods,cell_assembly,138,edition,line:131@2851
+G12:results:153f822dd68301ec,G12,results,purpose,274,edition,line:132@0
+G12:results:f22fa5950b95a4ae,G12,results,contrast,301,edition,line:132@0
+G12:results:dca09a64834097c3,G12,results,contrast,311,edition,line:132@3041
+G12:results:f0f454c674eccc55,G12,results,contrast,291,artifact edition,line:132@3041
+G12:results:f079ce9adedaf4ee,G12,results,interpretation,298,edition,line:132@5311
+G12:results:e4c5e1bddf3a8593,G12,results,observation,202,edition,line:132@5311
+G12:results:3ff34d0c65aff7a4,G12,results,observation,307,edition,line:132@7453
+G12:results:c3f7bfd6dfe231e0,G12,results,contrast,426,artifact edition,line:132@7453
+G12:caption:596f385a0e2ae9f2,G12,caption,caption,83,edition,line:133@0
+G12:caption:398e9a56244c1720,G12,caption,caption,163,artifact edition,line:133@445
+G12:caption:2d582158c3f8e7f9,G12,caption,caption,118,edition,line:133@963
+G12:caption:620c838d80853f28,G12,caption,caption,178,edition,line:133@1453
+G12:conclusion:30569779a78f98b4,G12,conclusion,conclusion,211,artifact edition,line:134@0
+G14:conclusion:fcc39df32e4a945d,G14,conclusion,conclusion,201,context,line:146@0
+G15:abstract:e688853effd22af4,G15,abstract,abstract,317,edition,line:147@0
+G15:introduction:b5decfd191fc81e0,G15,introduction,limitation,330,edition,line:148@0
+G15:introduction:bdc60d4973165b6f,G15,introduction,limitation,355,edition,line:148@1737
+G15:introduction:24b3bac53082f8fc,G15,introduction,contrast,265,edition,line:148@3637
+G15:introduction:2b053292686253ec,G15,introduction,contrast,213,edition,line:148@3637
+G15:results:9a159b6dd381ebcd,G15,results,interpretation,343,edition,line:149@0
+G15:results:a8aeee6fb45fcb6b,G15,results,limitation,267,boundary edition,line:149@1616
+G15:results:85370d9743ad000c,G15,results,results,66,artifact context edition,line:149@2856
+G15:results:76565322b36306e8,G15,results,interpretation,363,edition,line:149@3058
+G15:results:ee76071df818ba05,G15,results,contrast,331,edition,line:149@4536
+G15:results:fba8c16020785947,G15,results,interpretation,241,edition,line:149@4536
+G15:results:40161ce67236b9cf,G15,results,interpretation,434,edition,line:149@7150
+G15:results:2dfa45eed744b241,G15,results,contrast,252,edition,line:149@8911
+G15:caption:20fb36bb132226e2,G15,caption,caption,148,edition,line:150@0
+G15:caption:26f017743c1e6d52,G15,caption,caption,126,edition,line:150@521
+G15:caption:19bbdbe53ef5216b,G15,caption,caption,122,edition,line:150@1080
+G15:caption:1a832f2f486e4d9d,G15,caption,caption,70,edition,line:150@1491
+G15:caption:8f31fe246ebc6421,G15,caption,caption,73,edition,line:150@1736
+G15:conclusion:bff7f7cb043fbb07,G15,conclusion,conclusion,242,edition,line:151@0
+G16:methods:74c60df968031057,G16,methods,methods,55,context,line:155@3622
+G16:results:0b66b7960830aba3,G16,results,interpretation,341,boundary,line:156@7355
+G16:results:f61d8f2e0f2e635e,G16,results,contrast,239,context,line:156@10234
+G17:conclusion:5c3fc33a9107a797,G17,conclusion,conclusion,163,context,line:162@0
+G18:abstract:8d00ac92e80f65dc,G18,abstract,abstract,253,edition,line:164@0
+G18:introduction:a3f8c7c7f021695c,G18,introduction,limitation,286,edition,line:165@0
+G18:introduction:8ce05693167a9d41,G18,introduction,limitation,246,edition,line:165@0
+G18:introduction:feaece30d4127dce,G18,introduction,contrast,269,edition,line:165@0
+G18:methods:dfcc0a9450a74a1e,G18,methods,cell_assembly,314,edition,line:166@0
+G18:methods:d8309ebc1bbf5e08,G18,methods,preparation,288,edition,line:166@0
+G18:methods:40bbd9f90d315463,G18,methods,preparation,290,edition,line:166@0
+G18:methods:52b8453cf5c5e37f,G18,methods,measurement,366,edition,line:166@0
+G18:results:450b917b59a52e74,G18,results,observation,335,edition,line:167@0
+G18:results:8e7afdb404eea41b,G18,results,observation,147,edition,line:167@0
+G18:results:33afee75691a99a5,G18,results,interpretation,255,edition,line:167@2454
+G18:results:72446b700f67dfd0,G18,results,interpretation,279,edition,line:167@2454
+G18:results:8f3ce10b7381dfc8,G18,results,purpose,292,edition,line:167@4935
+G18:results:c3e63742f531af21,G18,results,observation,226,edition,line:167@4935
+G18:results:2d600737cdc6f176,G18,results,contrast,278,edition,line:167@7212
+G18:results:0278ece418ac1a98,G18,results,contrast,174,edition,line:167@7212
+G18:caption:7b3ec8cc9a2a5c46,G18,caption,caption,68,edition,line:168@0
+G18:caption:51411ed5bac6222d,G18,caption,caption,46,edition,line:168@348
+G18:caption:241ed1c94adbbfee,G18,caption,caption,148,edition,line:168@598
+G18:caption:2e7d6d84cd882e12,G18,caption,caption,113,edition,line:168@1240
+G18:conclusion:dda8b07edc54bfd9,G18,conclusion,conclusion,198,edition,line:169@0
+G19:abstract:a6bd16347e1088ba,G19,abstract,abstract,312,hold_family,line:170@0
+G19:introduction:39063fbad90687fd,G19,introduction,contrast,67,hold_family,line:171@0
+G19:introduction:f7be22c21943b907,G19,introduction,limitation,304,hold_family,line:171@435
+G19:introduction:5a0ac5820ea11112,G19,introduction,limitation,294,hold_family,line:171@2254
+G19:introduction:781fab7e74cb954d,G19,introduction,purpose,350,hold_family,line:171@3779
+G19:methods:c69689fe70a5e9c0,G19,methods,preparation,93,hold_family,line:172@0
+G19:methods:556361213c63e25f,G19,methods,measurement,32,boundary hold_family,line:172@328
+G19:methods:5ad7b8342f82cff0,G19,methods,measurement,81,hold_family,line:172@463
+G19:methods:3795eb76229f8ad8,G19,methods,measurement,64,hold_family,line:172@810
+G19:methods:51930d82d2b5bfcb,G19,methods,preparation,82,hold_family,line:172@1061
+G19:methods:06199fb6e4f1066d,G19,methods,preparation,34,hold_family,line:172@1406
+G19:methods:f66ace0f473de2ee,G19,methods,measurement,149,hold_family,line:172@1579
+G19:methods:d36a4405abe7aec6,G19,methods,cell_assembly,286,hold_family,line:172@2214
+G19:methods:651d74aafa415762,G19,methods,methods,99,hold_family,line:172@3296
+G19:results:2d4cce8931cff360,G19,results,contrast,393,hold_family,line:173@0
+G19:results:fabd4adecaed8071,G19,results,observation,241,hold_family,line:173@2078
+G19:results:ec8c1e2e64c31314,G19,results,interpretation,224,hold_family,line:173@2078
+G19:results:de2d28bb539061a6,G19,results,observation,284,hold_family,line:173@4178
+G19:results:71f17f0aa59c8f4a,G19,results,interpretation,422,hold_family,line:173@4178
+G19:results:3c0b036bd6f03dcd,G19,results,contrast,418,hold_family,line:173@7435
+G19:results:0bdbc03379290dc5,G19,results,interpretation,290,hold_family,line:173@9133
+G19:results:4f1da565e65f421d,G19,results,interpretation,276,hold_family,line:173@9133
+G19:results:00f930e8eea2cdeb,G19,results,contrast,225,hold_family,line:173@9133
+G19:caption:3bffb138ed836c46,G19,caption,caption,167,hold_family,line:174@0
+G19:caption:5d38bbe83416db86,G19,caption,caption,126,hold_family,line:174@823
+G19:caption:8b3bd0a0ead78b8e,G19,caption,caption,112,hold_family,line:174@1274
+G19:caption:8abb3cbbf0b44e5f,G19,caption,caption,97,hold_family,line:174@1833
+G19:caption:df0d815df14604d2,G19,caption,caption,99,hold_family,line:174@2167
+G19:conclusion:68899af5b7c6b53f,G19,conclusion,conclusion,196,hold_family,line:175@0
+G20:caption:27322b96b7653e8c,G20,caption,caption,211,boundary,line:178@0
+G20:caption:e5069ab9799844c1,G20,caption,caption,172,boundary,line:178@2051
+G22:introduction:7d557bb7382c4779,G22,introduction,limitation,379,context,line:189@0
+G23:introduction:e494893def7acdf1,G23,introduction,limitation,235,boundary,line:195@0
+G23:introduction:35d2dd6c1e96767a,G23,introduction,limitation,136,context,line:195@1453
+G23:conclusion:6c647c6d1ca48b9e,G23,conclusion,conclusion,108,context,line:199@1004
+N01:caption:eb8a7bf976405008,N01,caption,caption,242,boundary,line:215@0
+N01:caption:57db9a17cbdf501e,N01,caption,caption,160,artifact boundary,line:215@2038
+N02:introduction:73a4d3b9c17cb69f,N02,introduction,introduction,24,short,line:218@760
+N02:conclusion:f9e2e0f97f0fa2e7,N02,conclusion,conclusion,165,context,line:222@0
+N03:abstract:b010f02ed0dd8b9f,N03,abstract,abstract,353,edition,line:223@0
+N03:introduction:42621f09eaf63efb,N03,introduction,limitation,188,edition,line:224@0
+N03:introduction:09ed26051b95c40d,N03,introduction,introduction,240,edition,line:224@1021
+N03:introduction:0e1145610f80a0f4,N03,introduction,purpose,365,edition,line:224@2431
+N03:methods:c6337905cd751e6d,N03,methods,preparation,227,edition,line:225@0
+N03:methods:2c8dab5e959b12d7,N03,methods,measurement,60,edition,line:225@980
+N03:methods:6c6b618a62559d9b,N03,methods,measurement,67,edition,line:225@1250
+N03:methods:b3b8d3f574c57575,N03,methods,preparation,151,edition,line:225@1591
+N03:methods:179ea6a7df7ffbe5,N03,methods,cell_assembly,154,edition,line:225@2227
+N03:methods:cacf65b38eeb1118,N03,methods,cell_assembly,202,edition,line:225@2715
+N03:results:a11507f7775adea0,N03,results,limitation,276,edition,line:226@0
+N03:results:a6f4836b2e68e534,N03,results,observation,255,edition,line:226@0
+N03:results:2ac35e83e5c4cd22,N03,results,contrast,292,edition,line:226@2699
+N03:results:91685446468b5b6e,N03,results,interpretation,376,edition,line:226@4063
+N03:results:2c02eca7cd1cbc3c,N03,results,observation,252,edition,line:226@5540
+N03:results:2a4c81cd93b8f998,N03,results,interpretation,292,edition,line:226@5540
+N03:results:7bb7864a361a528e,N03,results,interpretation,281,edition,line:226@5540
+N03:results:6a3d6abb4d7255a2,N03,results,contrast,261,edition,line:226@5540
+N03:conclusion:affd8220722b4b13,N03,conclusion,conclusion,225,edition,line:227@0
+N03:caption:e3d3f905338e9f97,N03,caption,caption,196,edition,line:228@0
+N03:caption:597c6d1b8457f9d6,N03,caption,caption,148,edition,line:228@1060
+N03:caption:1f493486e88d9752,N03,caption,caption,139,edition,line:228@1772
+N03:caption:023a7c8f16f19df3,N03,caption,caption,181,edition,line:228@2274
+B02:si_caption:b0e3d4015497c815,B02,si_caption,si_caption,84,boundary si_check,si:0@0
+B02:si_axes:4a121f56ea046a06,B02,si_axes,si_axes,421,axes boundary numeric_layout si_check,si:1@0
+B02:si_caption:1c72b86d6c1951b2,B02,si_caption,si_caption,74,si_check,si:2@0
+B02:si_axes:1f698eefa624e434,B02,si_axes,si_axes,239,axes boundary numeric_layout si_check,si:3@0
+B02:si_caption:f616428dacda3ccc,B02,si_caption,si_caption,41,si_check,si:4@0
+B02:si_axes:ea71a60ff6ce829e,B02,si_axes,si_axes,334,axes boundary numeric_layout si_check,si:5@0
+B02:si_caption:f95a1dfbf86412eb,B02,si_caption,si_caption,68,si_check,si:6@0
+B02:si_axes:41b3e24fd36d9b4b,B02,si_axes,si_axes,383,axes boundary numeric_layout si_check,si:7@0
+B02:si_caption:838458ec9bb86b98,B02,si_caption,si_caption,94,si_check,si:8@0
+B02:si_axes:8c1c6e6d77724b70,B02,si_axes,si_axes,375,axes boundary numeric_layout si_check,si:9@0
+B02:si_caption:43e250901d63e841,B02,si_caption,si_caption,48,si_check,si:10@0
+B08:si_caption:2e04601e4d38a4b3,B08,si_caption,si_caption,22,short si_check,si:11@0
+B08:si_caption:4d086564f1fffc00,B08,si_caption,si_caption,18,boundary short si_check,si:12@0
+B08:si_caption:1f7c40a7dc204892,B08,si_caption,si_caption,20,short si_check,si:13@0
+B08:si_table:bbfb7d397d246a2c,B08,si_table,si_table,16,short si_check table,si:14@0
+B08:si_caption:eac91be723154dbe,B08,si_caption,si_caption,21,short si_check,si:15@0
+B08:si_table:f948a5a2e4c070e9,B08,si_table,si_table,22,boundary short si_check table,si:16@0
+B08:si_caption:e6931cd8ef5a5ab1,B08,si_caption,si_caption,29,boundary si_check,si:17@0
+B08:si_caption:87b75432cd771281,B08,si_caption,si_caption,27,boundary si_check,si:18@0
+B08:si_caption:450afe620547ca3c,B08,si_caption,si_caption,36,si_check,si:19@0
+B08:si_caption:149383c94b6efe09,B08,si_caption,si_caption,81,si_check,si:20@0
+B08:si_caption:81971c116becc49d,B08,si_caption,si_caption,20,boundary short si_check,si:21@0
+B08:si_caption:85d0d48e8a119dd2,B08,si_caption,si_caption,50,boundary si_check,si:22@0
+B08:si_table:1492ab7138ecf159,B08,si_table,si_table,89,si_check table,si:23@0
+B08:si_caption:96bdb12f61e5022c,B08,si_caption,si_caption,111,si_check,si:24@0
+B08:si_table:413f88435932e07a,B08,si_table,si_table,291,si_check table,si:25@0
+B08:si_caption:e6931cd8ef5a5ab1:e1be06901c,B08,si_caption,si_caption,29,boundary repeat si_check,si:26@0
+B08:si_caption:e8cbb1e0e6345181,B08,si_caption,si_caption,139,si_check,si:27@0
+B08:si_caption:bdb8b81274a4a6ea,B08,si_caption,si_caption,134,si_check,si:28@0
+G02:si_caption:6406659729211323,G02,si_caption,si_caption,38,si_check,si:29@0
+G02:si_caption:089a659364642562,G02,si_caption,si_caption,61,si_check,si:30@0
+G02:si_caption:feaa61fcf1f5d6f7,G02,si_caption,si_caption,57,si_check,si:31@0
+G02:si_caption:5d190360fd641897,G02,si_caption,si_caption,67,si_check,si:32@0
+G02:si_caption:0e7766d0608d2eb6,G02,si_caption,si_caption,20,short si_check,si:33@0
+G02:si_caption:7c09160db07faf75,G02,si_caption,si_caption,15,short si_check,si:34@0
+G02:si_caption:f4898942bbdc50c6,G02,si_caption,si_caption,16,short si_check,si:35@0
+G02:si_page:44d6a8a73eddb284,G02,si_page,si_page,2,boundary page short si_check,si:36@0
+G02:si_caption:da4c75b0c5ad31c5,G02,si_caption,si_caption,38,si_check,si:37@0
+G02:si_page:b1d3eb8f32936fa9,G02,si_page,si_page,2,boundary page short si_check,si:38@0
+G02:si_caption:f66112d46b8172d6,G02,si_caption,si_caption,62,si_check,si:39@0
+G02:si_page:1cdcbd57e7e20491,G02,si_page,si_page,2,boundary page short si_check,si:40@0
+G02:si_caption:662256c34d554930,G02,si_caption,si_caption,57,si_check,si:41@0
+G02:si_page:b12f76a4b782e4ae,G02,si_page,si_page,2,boundary page short si_check,si:42@0
+G02:si_caption:6577b83f311e764b,G02,si_caption,si_caption,65,si_check,si:43@0
+G02:si_page:d53d113e9c01f438,G02,si_page,si_page,2,boundary page short si_check,si:44@0
+G02:si_caption:ad0cb671938ec3a4,G02,si_caption,si_caption,20,short si_check,si:45@0
+G02:si_page:9206ef16552ccd92,G02,si_page,si_page,2,boundary page short si_check,si:46@0
+G02:si_caption:92d9bba67899cfe7,G02,si_caption,si_caption,15,short si_check,si:47@0
+G02:si_page:00468253c62551ac,G02,si_page,si_page,2,boundary page short si_check,si:48@0
+G02:si_caption:613dadc9979e9a9f,G02,si_caption,si_caption,16,short si_check,si:49@0
+G04:si_caption:2b7ed1456edbf6af,G04,si_caption,si_caption,222,si_check,si:50@0
+G04:si_caption:5e565b97d9ad2462,G04,si_caption,si_caption,31,si_check,si:51@0
+G04:si_caption:f155262c18203a00,G04,si_caption,si_caption,18,short si_check,si:52@0
+G04:si_caption:acac2c1492f5bd64,G04,si_caption,si_caption,67,si_check,si:53@0
+G04:si_caption:9ba9f90a673d6c0e,G04,si_caption,si_caption,69,si_check,si:54@0
+G04:si_caption:ce09fe42a811358b,G04,si_caption,si_caption,75,si_check,si:55@0
+G04:si_caption:d02a44089e96f46d,G04,si_caption,si_caption,77,si_check,si:56@0
+G04:si_caption:04124004ab58f60b,G04,si_caption,si_caption,21,short si_check,si:57@0
+G04:si_caption:de01d841faafd87b,G04,si_caption,si_caption,29,si_check,si:58@0
+G04:si_table:ab5e3603b6e8227f,G04,si_table,si_table,71,si_check table,si:59@0
+G08:si_contents:9daa9ebafb5ce4e2,G08,si_contents,si_contents,23,boundary contents short si_check,si:60@0
+G08:si_caption:0e9e0d18bf3098a3,G08,si_caption,si_caption,17,short si_check,si:61@0
+G08:si_caption:4f3ce6a465a47f63,G08,si_caption,si_caption,24,short si_check,si:62@0
+G08:si_caption:29d7f5cea67497ca,G08,si_caption,si_caption,17,boundary short si_check,si:63@0
+G08:si_caption:63352656d51e59b9,G08,si_caption,si_caption,30,boundary si_check,si:64@0
+G08:si_caption:76be498386873eae,G08,si_caption,si_caption,17,boundary short si_check,si:65@0
+G08:si_caption:534f49c2cb6b12f1,G08,si_caption,si_caption,18,short si_check,si:66@0
+G08:si_caption:58d3a2a79acd8c40,G08,si_caption,si_caption,25,si_check,si:67@0
+G08:si_caption:bc0fb1a99e306d79,G08,si_caption,si_caption,18,short si_check,si:68@0
+G08:si_caption:21c869728bc10a35,G08,si_caption,si_caption,16,short si_check,si:69@0
+G08:si_caption:d6f94129b76d474e,G08,si_caption,si_caption,15,short si_check,si:70@0
+G08:si_caption:041d57ac915b24f3,G08,si_caption,si_caption,9,short si_check,si:71@0
+G08:si_caption:d71fd457226025bc,G08,si_caption,si_caption,25,si_check,si:72@0
+G08:si_caption:e6498346b58cbf68,G08,si_caption,si_caption,20,short si_check,si:73@0
+G08:si_caption:b4ccf9cf76704d8d,G08,si_caption,si_caption,15,short si_check,si:74@0
+G08:si_caption:1a0cca4a112d5a9a,G08,si_caption,si_caption,15,short si_check,si:75@0
+G08:si_caption:da27601ce007cd6c,G08,si_caption,si_caption,16,short si_check,si:76@0
+G08:si_caption:b12b2b9362006116,G08,si_caption,si_caption,17,short si_check,si:77@0
+G08:si_caption:7fefd70690b1c8e8,G08,si_caption,si_caption,20,short si_check,si:78@0
+G08:si_caption:5ad31d4f26c07315,G08,si_caption,si_caption,23,short si_check,si:79@0
+G08:si_method:36cbde0a2678fc46,G08,si_method,preparation,302,si_check,si:79@122
+G08:si_method:3115f0f660865620,G08,si_method,methods,199,si_check,si:79@122
+G08:si_method:225da7ff63db1822,G08,si_method,measurement,38,si_check,si:79@2098
+G08:si_method:df50cbeafe6f443d,G08,si_method,measurement,121,si_check,si:79@2251
+G08:si_method:9550bf277bb292b4,G08,si_method,methods,376,si_check,si:79@2879
+G08:si_method:593345d772bc8150,G08,si_method,cell_assembly,245,si_check,si:79@4676
+G08:si_method:3eb51db9ea26c0bb,G08,si_method,cell_assembly,209,si_check,si:79@5581
+G08:si_note:328182fabe6008d8,G08,si_note,si_note,299,note si_check,si:79@6325
+G08:si_caption:3ad75d1004f952cf,G08,si_caption,si_caption,312,si_check,si:80@0
+G08:si_caption:ebe9b82b2c271ede,G08,si_caption,si_caption,171,si_check,si:80@0
+G08:si_caption:ff7c44f5caea632a,G08,si_caption,si_caption,408,si_check,si:81@0
+G08:si_caption:84ed372742b6ac6b,G08,si_caption,si_caption,307,si_check,si:82@0
+G08:si_caption:9bd3e26e8d5610da,G08,si_caption,si_caption,30,boundary si_check,si:83@0
+G08:si_caption:5e0628d042c77d78,G08,si_caption,si_caption,155,si_check,si:84@0
+G08:si_caption:b059a704e28ddfd9,G08,si_caption,si_caption,54,si_check,si:85@0
+G08:si_caption:0794d3698a4c646e,G08,si_caption,si_caption,49,si_check,si:86@0
+G08:si_caption:3a7bd9cc1f3485ea,G08,si_caption,si_caption,260,si_check,si:87@0
+G08:si_caption:b224ead8dedf2649,G08,si_caption,si_caption,29,si_check,si:88@0
+G08:si_caption:b8bf840582411a98,G08,si_caption,si_caption,78,si_check,si:89@0
+G08:si_caption:66da7de23e9dc768,G08,si_caption,si_caption,10,short si_check,si:90@0
+G08:si_caption:ebb83cf8a48db744,G08,si_caption,si_caption,55,si_check,si:91@0
+G08:si_caption:63a268d5bd4ebac3,G08,si_caption,si_caption,124,si_check,si:92@0
+G08:si_caption:81aac392e2eb10ef,G08,si_caption,si_caption,60,si_check,si:93@0
+G08:si_caption:0e84922864dccc6e,G08,si_caption,si_caption,289,boundary si_check,si:94@0
+G08:si_caption:c8de2dc00b895386,G08,si_caption,si_caption,142,si_check,si:95@0
+G08:si_caption:6cb4918fdcf223b6,G08,si_caption,si_caption,116,si_check,si:96@0
+G08:si_caption:9b772b09d9820156,G08,si_caption,si_caption,62,si_check,si:97@0
+G08:si_caption:0de9b91a38dd842c,G08,si_caption,si_caption,123,si_check,si:98@0
+G08:si_caption:e1ef0bdd0bcf2ab4,G08,si_caption,si_caption,74,si_check,si:99@0
+G08:si_caption:17b1d73939c8e7d3,G08,si_caption,si_caption,197,si_check,si:100@0
+G11:si_caption:070af6ad4049380d,G11,si_caption,si_caption,31,si_check,si:101@0
+G11:si_caption:87c242f3f07460cf,G11,si_caption,si_caption,23,short si_check,si:102@0
+G11:si_caption:bfeb455c7fddf48c,G11,si_caption,si_caption,14,short si_check,si:103@0
+G11:si_caption:656f64de0780cb7e,G11,si_caption,si_caption,19,short si_check,si:104@0
+G11:si_caption:da9c160613409274,G11,si_caption,si_caption,37,si_check,si:105@0
+G11:si_caption:6ad268b152f5de5c,G11,si_caption,si_caption,38,si_check,si:106@0
+G11:si_caption:573cf7af56ff472d,G11,si_caption,si_caption,22,short si_check,si:107@0
+G11:si_caption:6ba02c6eb374efcb,G11,si_caption,si_caption,42,si_check,si:108@0
+G11:si_caption:5145a82fdf2cc54f,G11,si_caption,si_caption,39,si_check,si:109@0
+G11:si_caption:e8337724242c79bb,G11,si_caption,si_caption,15,short si_check,si:110@0
+G11:si_caption:0bc81f3527d66dcf,G11,si_caption,si_caption,17,short si_check,si:111@0
+G11:si_caption:7bfa75916f87ede9,G11,si_caption,si_caption,16,short si_check,si:112@0
+G11:si_table:8c2ab0335d0d1401,G11,si_table,si_table,12,short si_check table,si:113@0
+G11:si_table:742ebdd84deefdcb,G11,si_table,si_table,17,short si_check table,si:114@0
+G11:si_caption:f88d62c973273587,G11,si_caption,si_caption,46,si_check,si:115@0
+G11:si_note:2df6f4fe75e27d14,G11,si_note,si_note,282,note si_check,si:115@240
+G11:si_note:3c766542b9b204c9,G11,si_note,si_note,381,boundary note si_check,si:115@240
+G11:si_fragment:8a68573e4b928b15,G11,si_fragment,si_fragment,309,fragment si_check,si:116@0
+G11:si_fragment:5993be14eb5de926,G11,si_fragment,si_fragment,170,fragment si_check,si:116@0
+G11:si_caption:30d2b6e01c5551e0,G11,si_caption,si_caption,65,si_check,si:117@0
+G11:si_caption:a457c89fbe925edb,G11,si_caption,si_caption,53,si_check,si:118@0
+G11:si_caption:712340e475436bca,G11,si_caption,si_caption,15,short si_check,si:119@0
+G11:si_caption:007d910e592f90e2,G11,si_caption,si_caption,46,si_check,si:120@0
+G11:si_caption:532da1b27292ac27,G11,si_caption,si_caption,47,si_check,si:121@0
+G11:si_caption:0f0b67a29f5f379e,G11,si_caption,si_caption,99,si_check,si:122@0
+G11:si_caption:a42cbaba16be6304,G11,si_caption,si_caption,63,si_check,si:123@0
+G11:si_caption:47150d9137747c19,G11,si_caption,si_caption,96,si_check,si:124@0
+G11:si_caption:3b8f6171d858ee16,G11,si_caption,si_caption,61,si_check,si:125@0
+G11:si_caption:07ede41bc8b47989,G11,si_caption,si_caption,105,si_check,si:126@0
+G11:si_caption:888918bc855a4dbf,G11,si_caption,si_caption,99,si_check,si:127@0
+G11:si_table:723b6aa4b3fb27e8,G11,si_table,si_table,395,si_check table,si:128@0
+G11:si_fragment:be37412de0d1d01a,G11,si_fragment,si_fragment,47,boundary context fragment si_check,si:129@0
+G11:si_table:b51a4618aef3763a,G11,si_table,si_table,185,si_check table,si:130@0
+G16:si_table:4270a9b7e78efaf2,G16,si_table,si_table,24,short si_check table,si:131@0
+G16:si_table:a4d0d207321aa00b,G16,si_table,si_table,13,short si_check table,si:132@0
+G16:si_table:66671131fb8279f0,G16,si_table,si_table,26,si_check table,si:133@0
+G16:si_table:5375d9edbcb06b57,G16,si_table,si_table,29,si_check table,si:134@0
+G16:si_caption:a893cf864594125e,G16,si_caption,si_caption,39,boundary si_check,si:135@0
+G16:si_caption:ccaddf95bb266a59,G16,si_caption,si_caption,15,short si_check,si:136@0
+G16:si_caption:bf849e2ab04a9482,G16,si_caption,si_caption,48,si_check,si:137@0
+G16:si_caption:003b268d04819bb2,G16,si_caption,si_caption,25,si_check,si:138@0
+G16:si_caption:98e74c9aca93004e,G16,si_caption,si_caption,38,si_check,si:139@0
+G16:si_caption:018d87d613a1ebf8,G16,si_caption,si_caption,18,short si_check,si:140@0
+G16:si_caption:f4b8271051774754,G16,si_caption,si_caption,31,si_check,si:141@0
+G16:si_page:44d6a8a73eddb284,G16,si_page,si_page,2,boundary page short si_check,si:142@0
+G16:si_caption:a762316e3ea6634e,G16,si_caption,si_caption,84,si_check,si:143@0
+G16:si_caption:9d6155227f4c0e71,G16,si_caption,si_caption,18,short si_check,si:144@0
+G16:si_caption:0e61eeb0743b90c7,G16,si_caption,si_caption,20,short si_check,si:145@0
+G16:si_page:b1d3eb8f32936fa9,G16,si_page,si_page,2,boundary page short si_check,si:146@0
+G16:si_table:e06120b310c2db11,G16,si_table,si_table,278,si_check table,si:147@0
+G16:si_table:3e01cff9726f1b90,G16,si_table,si_table,259,boundary si_check table,si:147@0
+G16:si_fragment:62ad987f41469430,G16,si_fragment,si_fragment,284,fragment si_check,si:148@0
+G16:si_page:b12f76a4b782e4ae,G16,si_page,si_page,2,boundary page short si_check,si:149@0
+G16:si_table:79319c5c1a0218da,G16,si_table,si_table,107,si_check table,si:150@0
+G16:si_page:d53d113e9c01f438,G16,si_page,si_page,2,boundary page short si_check,si:151@0
+G16:si_table:75a134193853e20f,G16,si_table,si_table,448,boundary numeric_layout si_check table,si:152@0
+G16:si_fragment:745d48d9d65d8f50,G16,si_fragment,si_fragment,265,boundary fragment si_check,si:153@0
+G16:si_page:00468253c62551ac,G16,si_page,si_page,2,boundary page short si_check,si:154@0
+G16:si_table:bef7a3427e436c3f,G16,si_table,si_table,173,numeric_layout si_check table,si:155@0
+G16:si_page:3d16e90141e88e72,G16,si_page,si_page,2,boundary page short si_check,si:156@0
+G16:si_caption:e322cb7a887abebb,G16,si_caption,si_caption,37,boundary si_check,si:157@0
+G16:si_page:4a1bcaec718f10ed,G16,si_page,si_page,2,boundary page short si_check,si:158@0
+G16:si_caption:a3f4124be817de51,G16,si_caption,si_caption,15,short si_check,si:159@0
+G16:si_page:d30b6fedc77faaf5,G16,si_page,si_page,2,boundary page short si_check,si:160@0
+G16:si_caption:471bf409fda12ec2,G16,si_caption,si_caption,48,si_check,si:161@0
+G16:si_page:02cfcc7e2872c636,G16,si_page,si_page,2,boundary page short si_check,si:162@0
+G16:si_caption:8db0fcca771d1e29,G16,si_caption,si_caption,47,si_check,si:163@0
+G16:si_page:ec546f04a3d6c011,G16,si_page,si_page,2,boundary page short si_check,si:164@0
+G16:si_caption:edd3924568c79bf8,G16,si_caption,si_caption,76,si_check,si:165@0
+G16:si_page:dca468ba69cda665,G16,si_page,si_page,2,boundary page short si_check,si:166@0
+G16:si_caption:5eed397927881a12,G16,si_caption,si_caption,38,boundary si_check,si:167@0
+G16:si_page:8662203314894f22,G16,si_page,si_page,2,boundary page short si_check,si:168@0
+G16:si_caption:dde5ec41258abdaf,G16,si_caption,si_caption,31,si_check,si:169@0
+G16:si_page:b59848410d5d135a,G16,si_page,si_page,2,boundary page short si_check,si:170@0
+G16:si_caption:53ff2e836868f480,G16,si_caption,si_caption,84,si_check,si:171@0
+G16:si_page:d625318b6fb0a410,G16,si_page,si_page,2,boundary page short si_check,si:172@0
+G16:si_caption:4cb710bfffd0c87c,G16,si_caption,si_caption,36,si_check,si:173@0
+G16:si_page:d87f96c3835db619,G16,si_page,si_page,2,boundary page short si_check,si:174@0
+G16:si_caption:0e61eeb0743b90c7:44a5410940,G16,si_caption,si_caption,20,repeat short si_check,si:175@0
+G17:si_caption:c5249b7647acfd89,G17,si_caption,si_caption,13,short si_check,si:176@0
+G17:si_caption:6030e4e2c5fca3e6,G17,si_caption,si_caption,16,short si_check,si:177@0
+G17:si_caption:a70f59cb5487f02a,G17,si_caption,si_caption,24,short si_check,si:178@0
+G17:si_caption:17d88faf0ff08237,G17,si_caption,si_caption,11,short si_check,si:179@0
+G17:si_caption:22fbc9d0aca940ee,G17,si_caption,si_caption,30,si_check,si:180@0
+G17:si_caption:b5ad629d609ec182,G17,si_caption,si_caption,32,si_check,si:181@0
+G17:si_caption:2bad750eafb5fd08,G17,si_caption,si_caption,15,short si_check,si:182@0
+G17:si_caption:463b87811b0d927d,G17,si_caption,si_caption,20,short si_check,si:183@0
+G17:si_caption:9fcc27639fd4da6e,G17,si_caption,si_caption,19,short si_check,si:184@0
+G17:si_caption:c9cd916cffea3f3a,G17,si_caption,si_caption,19,short si_check,si:185@0
+G17:si_caption:413437312eceb876,G17,si_caption,si_caption,26,boundary si_check,si:186@0
+G17:si_caption:02b98997926b3f97,G17,si_caption,si_caption,21,short si_check,si:187@0
+G17:si_caption:d4970f02f3bac30e,G17,si_caption,si_caption,24,short si_check,si:188@0
+G17:si_caption:cbeee1950c0b21d5,G17,si_caption,si_caption,337,si_check,si:189@0
+G17:si_caption:9eecc09b44c80437,G17,si_caption,si_caption,11,short si_check,si:190@0
+G17:si_caption:c7934210ee658875,G17,si_caption,si_caption,32,si_check,si:191@0
+G17:si_caption:61f507dda56d43e3,G17,si_caption,si_caption,32,si_check,si:192@0
+G17:si_caption:9281d640d88077d0,G17,si_caption,si_caption,15,short si_check,si:193@0
+G17:si_caption:0ccd5c9bd79037b7,G17,si_caption,si_caption,46,si_check,si:194@0
+G17:si_note:0989db054580faea,G17,si_note,si_note,411,note si_check,si:194@138
+G17:si_caption:4a6f321a0a6f07dc,G17,si_caption,si_caption,44,si_check,si:195@0
+G17:si_caption:46ba0a152f1a0d34,G17,si_caption,si_caption,29,si_check,si:196@0
+G17:si_caption:447212a22ea97b12,G17,si_caption,si_caption,302,si_check,si:197@0
+G18:si_caption:a733694cbdcaa544,G18,si_caption,si_caption,21,short si_check,si:198@0
+G18:si_caption:acbf85fd60170c5d,G18,si_caption,si_caption,23,short si_check,si:199@0
+G18:si_caption:074362178193e911,G18,si_caption,si_caption,18,short si_check,si:200@0
+G18:si_caption:ca1ee440a610f5c3,G18,si_caption,si_caption,18,short si_check,si:201@0
+G18:si_caption:767efaa17fd8241d,G18,si_caption,si_caption,12,short si_check,si:202@0
+G18:si_caption:f93d1e4874a78629,G18,si_caption,si_caption,11,short si_check,si:203@0
+G18:si_caption:536494db9f3d1cc2,G18,si_caption,si_caption,21,short si_check,si:204@0
+G18:si_caption:8224fc7a64b845d6,G18,si_caption,si_caption,17,short si_check,si:205@0
+G18:si_caption:e33049b6906476ef,G18,si_caption,si_caption,15,short si_check,si:206@0
+G18:si_caption:67532f8ffba69324,G18,si_caption,si_caption,18,short si_check,si:207@0
+G18:si_table:b150ed6d491ff30f,G18,si_table,si_table,29,si_check table,si:208@0
+G18:si_caption:839e4f28a225da42,G18,si_caption,si_caption,56,si_check,si:209@0
+G18:si_note:df9e3050473fd317,G18,si_note,si_note,316,note si_check,si:209@292
+G18:si_note:043aba225e7bba8b,G18,si_note,si_note,196,note si_check,si:209@292
+G18:si_caption:c4de729ff65968fc,G18,si_caption,si_caption,57,si_check,si:210@0
+G18:si_caption:99329e75b1cf42b6,G18,si_caption,si_caption,17,boundary short si_check,si:211@0
+G18:si_caption:d00910c42dc4f652,G18,si_caption,si_caption,93,boundary si_check,si:212@0
+G18:si_caption:a48d8654f6831722,G18,si_caption,si_caption,71,si_check,si:213@0
+G18:si_caption:b3a4e3e7609882c9,G18,si_caption,si_caption,40,si_check,si:214@0
+G18:si_caption:984d48cb4247115b,G18,si_caption,si_caption,74,si_check,si:215@0
+G18:si_caption:de013695585a6847,G18,si_caption,si_caption,101,si_check,si:216@0
+G18:si_caption:3c45100ed15b6b9d,G18,si_caption,si_caption,31,si_check,si:217@0
+G18:si_caption:3680d00e11bd566a,G18,si_caption,si_caption,45,si_check,si:218@0
+G18:si_table:66494348b99f7a11,G18,si_table,si_table,424,numeric_layout si_check table,si:219@0
+G24:si_method:a9ac5030849bbc45,G24,si_method,preparation,230,si_check,si:220@0
+G24:si_method:e1ab91d3d9a9671d,G24,si_method,cell_assembly,185,si_check,si:220@950
+G24:si_method:856261814c0d21d0,G24,si_method,measurement,359,si_check,si:220@1774
+G24:si_method:580bce1b26fc4a61,G24,si_method,cell_assembly,210,si_check,si:220@3272
+G24:si_note:3aa8d9e097e6c86e,G24,si_note,si_note,7,boundary note short si_check,si:220@4017
+G24:si_caption:8a99786f0df78e80,G24,si_caption,si_caption,57,si_check,si:221@0
+G24:si_caption:48b567c42f20582b,G24,si_caption,si_caption,68,si_check,si:222@0
+G24:si_caption:e7ff041ffce7b1ff,G24,si_caption,si_caption,28,si_check,si:223@0
+G24:si_caption:c4025dcb1c9a92d8,G24,si_caption,si_caption,42,boundary si_check,si:224@0
+G24:si_caption:6ff00fe8631a246a,G24,si_caption,si_caption,21,boundary short si_check,si:225@0
+G24:si_caption:4b8a004307013729,G24,si_caption,si_caption,15,boundary short si_check,si:226@0
+G24:si_caption:da08c7ba6ca77645,G24,si_caption,si_caption,124,boundary si_check,si:227@0
+G24:si_caption:b289ca9da8d00bdf,G24,si_caption,si_caption,18,short si_check,si:228@0
+G24:si_caption:5ddaca7e700b80a8,G24,si_caption,si_caption,21,short si_check,si:229@0
+G24:si_caption:31b84980abfc7d94,G24,si_caption,si_caption,19,short si_check,si:230@0
+G24:si_caption:ba2b6eb18e9473cf,G24,si_caption,si_caption,39,boundary si_check,si:231@0
+G24:si_caption:539a585607a437de,G24,si_caption,si_caption,70,si_check,si:232@0
+G24:si_caption:a66483fc1d4f862c,G24,si_caption,si_caption,20,short si_check,si:233@0
+G24:si_caption:b6fe0de46ff8ba49,G24,si_caption,si_caption,38,boundary si_check,si:234@0
+G24:si_caption:00275843da8843ad,G24,si_caption,si_caption,38,boundary si_check,si:235@0
+G24:si_caption:3bad4bb6f94e6ec8,G24,si_caption,si_caption,31,boundary si_check,si:236@0
+G24:si_caption:5a957c5bfc9e761a,G24,si_caption,si_caption,27,si_check,si:237@0
+G24:si_table:ced2fec63437e9d7,G24,si_table,si_table,387,boundary numeric_layout si_check table,si:238@0
+G24:si_table:ca7b546a4c0e89c5,G24,si_table,si_table,279,si_check table,si:239@0
+G24:si_table:c2299efcef6b7544,G24,si_table,si_table,386,boundary si_check table,si:239@0
+N03:si_caption:be53b69948609d72,N03,si_caption,si_caption,26,si_check,si:240@0
+N03:si_caption:b40e6a8a002da946,N03,si_caption,si_caption,14,short si_check,si:241@0
+N03:si_caption:353cd4f3c3542ed9,N03,si_caption,si_caption,23,short si_check,si:242@0
+N03:si_caption:ef475f025f855940,N03,si_caption,si_caption,25,si_check,si:243@0
+N03:si_caption:dca36cdf1c0fd039,N03,si_caption,si_caption,22,artifact boundary short si_check,si:244@0
+N03:si_caption:be53b69948609d72:7069b1fe29,N03,si_caption,si_caption,26,repeat si_check,si:244@80
+N03:si_note:213240118a701596,N03,si_note,si_note,301,note si_check,si:244@235
+N03:si_note:53f9f4fe3bab1a6c,N03,si_note,si_note,431,artifact boundary note si_check,si:244@235
+N03:si_caption:0d83a1423b751913,N03,si_caption,si_caption,43,artifact boundary si_check,si:245@0
+N03:si_caption:ebbe12145ffa900e,N03,si_caption,si_caption,70,artifact boundary si_check,si:246@0
+N03:si_caption:94cd6372cd0d8868,N03,si_caption,si_caption,122,artifact boundary si_check,si:247@0
+N03:si_caption:44cabbf0c638f1b2,N03,si_caption,si_caption,249,si_check,si:248@0

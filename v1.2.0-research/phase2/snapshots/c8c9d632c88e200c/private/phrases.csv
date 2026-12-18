@@ -1,0 +1,27 @@
+﻿section,function,trigger,papers,count,eligible,coverage,used
+abstract,problem,wider application,G04 G05 G07 N01,4,21,0.158,True
+abstract,design,herein,G01 G02 G03 G04 G05 G07 G09 G11 G13 G14 G16 G20 G22 G24 N02,15,21,0.627,True
+abstract,outlook,expected to,G02 G03 G04 G05 G07 G09 G10 G13 G14 G17 G20 G21 G22 G23 G24 G25 N02,17,21,0.8093,True
+introduction,contrast,"however,",G01 G02 G03 G04 G05 G07 G09 G11 G13 G14 G16 G17 G20 G21 G22 G23 G24 G25 N01 N02,20,21,0.9514,True
+introduction,consequence,"therefore,",G01 G02 G03 G11 G14 G16 G23,7,21,0.2802,True
+introduction,design,herein,G01 G02 G03 G04 G05 G07 G09 G11 G13 G16 G17 G21 G22 G23 G24 G25 N01 N02,18,21,0.8448,True
+methods,preparation,were prepared,G01 G03 G04 G05 G07 G09 G10 G13 G14 G16 G17 G20 G21 G22 G23 N01,16,20,0.7719,True
+methods,preparation,was prepared,G05 G09 G10 G17 G21 G23 G25 N01 N02,9,20,0.5499,True
+methods,role,was used as,G01 G04 G09 G10 G11 G13 G20,7,20,0.3028,True
+methods,operation,was added,G02 G03 G04 G07 G09 G14 G16 G17 G22 N01 N02,11,20,0.5184,True
+methods,operation,was measured,G14 N02,2,20,0.1203,False
+methods,control,for comparison,G04 G09 G16 G23,4,20,0.1772,True
+results,contrast,compared with,G01 G02 G03 G04 G09 G14 G16 G17 G23 G24 N01 N02,12,21,0.562,True
+results,contrast,compared to,G03 G05 G07 G10 G11 G13 G14 G16 G17 G20 G21 G22 G23 G24 G25 N01 N02,17,21,0.8804,True
+results,figure,as shown in,G01 G02 G03 G04 G07 G13 G14 G17 G21 G22 G24 G25,12,21,0.5444,True
+results,observation,exhibits,G04 G14 G16 G17 G24 G25 N02,7,21,0.3893,True
+results,control,for comparison,G05 G09 G11 G16 G20 G23 G24 G25 N01,9,21,0.5009,True
+results,interpretation,consistent with,G05 G10 G11 G13 G14 G16 G21 G23 G24 N01 N02,11,21,0.5785,True
+results,interpretation,can be attributed to,G13 G21 G24,3,21,0.1712,True
+results,trend,with increasing,G13 G24 N02,3,21,0.1682,True
+results,reason,to further,G01 G03 G05 G07 G09 G10 G11 G13 G16 G17 G21 G23 G24 G25 N01 N02,16,21,0.7982,True
+conclusion,summary,this work,G11 G20 G22 G24 G25,5,15,0.4182,True
+conclusion,summary,in summary,G24,1,15,0.1015,False
+conclusion,outlook,expected to,G04 G05 G07 G11 G13 G16 G20 G22 N01,9,15,0.5267,True
+caption,overview,schematic illustration,G01 G02 G03 G04 G05 G07 G09 G10 G11 G13 G14 G17 G21 G22 G23 G24 G25 N01 N02,19,21,0.8996,True
+caption,panels,photographs of,G14 G22 G25,3,21,0.1785,True

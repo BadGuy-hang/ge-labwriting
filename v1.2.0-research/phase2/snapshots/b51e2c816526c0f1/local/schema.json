@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "allow_export": {
+      "const": false
+    },
+    "allow_fact_transfer": {
+      "const": false
+    },
+    "allow_runtime": {
+      "const": false
+    },
+    "allow_training": {
+      "const": false
+    },
+    "approved_by": {
+      "const": null
+    },
+    "approved_on": {
+      "const": null
+    },
+    "example": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "expires_on": {
+      "const": null
+    },
+    "guide": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "id": {
+      "minLength": 1,
+      "pattern": "^K0[12467]-[0-9a-f]{14}$",
+      "type": "string"
+    },
+    "kb": {
+      "enum": [
+        "K01",
+        "K02",
+        "K04",
+        "K06",
+        "K07"
+      ]
+    },
+    "license_ref": {
+      "const": null
+    },
+    "limit": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "origin": {
+      "enum": [
+        "paper_phrase",
+        "revision_intent",
+        "si_heading"
+      ]
+    },
+    "platforms": {
+      "const": [
+        "local_dev"
+      ]
+    },
+    "redaction_version": {
+      "const": "abstract-1"
+    },
+    "review": {
+      "const": "assistant_derived"
+    },
+    "revoked": {
+      "const": false
+    },
+    "scope": {
+      "const": "local_only"
+    },
+    "section": {
+      "enum": [
+        "abstract",
+        "caption",
+        "conclusion",
+        "discussion",
+        "general",
+        "introduction",
+        "letter",
+        "methods",
+        "results",
+        "title"
+      ]
+    },
+    "sha256": {
+      "minLength": 1,
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "source_family_ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "source_groups": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "source_ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "stage": {
+      "enum": [
+        "draft_check",
+        "letter",
+        "style"
+      ]
+    },
+    "tokens": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "topic": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "version": {
+      "const": "1.0.0"
+    }
+  },
+  "required": [
+    "allow_export",
+    "allow_fact_transfer",
+    "allow_runtime",
+    "allow_training",
+    "approved_by",
+    "approved_on",
+    "example",
+    "expires_on",
+    "guide",
+    "id",
+    "kb",
+    "license_ref",
+    "limit",
+    "origin",
+    "platforms",
+    "redaction_version",
+    "review",
+    "revoked",
+    "scope",
+    "section",
+    "sha256",
+    "source_family_ids",
+    "source_groups",
+    "source_ids",
+    "stage",
+    "tokens",
+    "topic",
+    "version"
+  ],
+  "title": "GEMScript Phase 2 local card 1.0.0",
+  "type": "object"
+}

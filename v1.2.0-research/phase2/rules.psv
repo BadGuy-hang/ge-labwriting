@@ -1,0 +1,65 @@
+S001 S073|K02|style|introduction|应用需求与封装|先说明应用对结构的要求，再指明受限的是哪一层封装。|without rigid packaging|仅在去除刚性封装的事实已写明时使用，不能推断所有封装都已去除。
+S003|K02|style|general|应用场景|实际使用环境与测试条件分开写。|in practical applications / under the test conditions|保留可能性，不用实验范围代替应用范围。
+S004 S088|K02|draft_check|results|静置时间与电压保持率|比较两极、实验组和基准组时，分别绑定静置时间与量的定义。|after the same resting period|时间不一致必须分报，缺失值不补。
+S007|K02|style|introduction|优势转局限|先概括已经陈述的优势，转向本研究面对的具体限制。|Despite these advantages, [constraint] limits [application].|避免空泛共识句，不把未证实的因素写成限制。
+S008 S084|K02|style|caption|示意图|用图展示的过程或分析对象作中心词。|Schematic illustration of [process]|理论分析和实物照片不能互换。
+S009 S051 S171|K02|style|general|单位空格|核对数值与物理单位之间的间隔，保留有效数字。|[value] mA|百分号与角度按期刊规范。
+S010|K02|style|general|复合修饰语|名词前的材料复合定语检查连字符，再按真正的主语核对谓语。|carbon-based electrodes|单复数按原稿的实际对象选择。
+S011 S047|K02|draft_check|results|材料到器件|材料表征、电极测量、整器件验证分层叙述。|Before cell assembly, we examined [property].|仅有明确先后依据才用 before，缺项不补。
+S012|K02|style|results|并列样品行为|两个样品各自带谓语，明确哪个发生了何种变化。|[A] exhibited [response], whereas [B] showed [contrast].|只有真实差异时才能使用转折。
+S013|K04|draft_check|general|形貌与结构|按观察对象区分外形与内部结构。|morphology / structure|不可将外观证据当作晶体结构验证。
+S015 S022 S028|K04|draft_check|methods|电极身份|按实验装置核对工作、参比、对电极及电解质。|working electrode / reference electrode / counter electrode|材料名称不能推出电极作用或测试构型。
+S017 S018|K04|draft_check|results|自放电|电压保持率、衰减速率和静置时间是不同的量。|voltage retention / voltage decay rate / resting time|明确分母、时间和计算式后再比较。
+S024 S039|K02|style|caption|串并联图注|先总述集成对象，再按连接方式分组。|series-connected / parallel-connected|只写实际展示的组别。
+S025 S123 S150 S173|K02|draft_check|caption|阻抗图|比较斜率前核对横纵轴的物理量、单位和显示比例。|Nyquist plot|无图时提示核查，不能声称已校验。
+S033|K02|style|caption|动力学图注|将泛称换成已知的动力学指标并标出对照对象。|[metric] of [device] compared with [control]|图中没有对照时不添加。
+S043 S049|K04|draft_check|general|比容量与比电容|先按原始定义、单位与归一化基准判断量的名称。|specific capacitance (F/g) / specific capacity (mAh/g)|单位与作者术语冲突时单列疑点，不直接改数据。
+S045|K04|draft_check|results|扩散|扩散速率与势垒分开核对。|diffusion rate / energy barrier|不能用速率替代能垒。
+S046 S087|K02|style|abstract|应用限制引出设计|用明确的性能或制备障碍引出已经说明的设计。|The wider application of [device] is limited by [constraint].|不可把单个样品的问题扩大到整个领域。
+S048|K02|style|methods|压力量纲|核对单位大小写与区间单位。|kPa|禁止改变单位倍率。
+S053|K04|draft_check|general|充电状态|区分器件状态与电极储能过程，首次定义缩写。|charged / discharged / adsorption / intercalation|不能把吸附等同于嵌入。
+S056 S061|K02|style|general|共轭构型|沿用本稿已定义的构型术语，核对修饰关系。|conjugated configuration / conjugatedly configured|仅限同一构型的表达，不泛化为其他概念。
+S063 S064|K04|draft_check|general|正负极|检查电极材料、极性及充放电方向。|positive electrode / negative electrode|不按材料机械套用 cathode 或 anode。
+S065|K02|style|methods|组装措辞|介词后接动作时核对动名词，描述完成后的状态可用名词。|after assembling [device] / after assembly|取决于动作主体和时间。
+S066 S160|K02|draft_check|results|有效数字|精度变化须回查原始测量或作者指示。|significant figures|不自动取整或补零。
+S068 S069|K02|draft_check|results|应用演示|先完成同类器件在可比条件下的比较，再转入串并联演示。|For comparison, [matched control] ...|不同静置时长不能直接比较，未测组别不能推断。
+S072|K02|style|results|两极共用条件|将共享条件明确挂到两个已定义对象上。|for both [A] and [B]|两者条件不同时分句。
+S078 S079|K06|letter|letter|投稿信贡献|先界定具体器件和实际限制，再说明研究者可从结果中获得什么。|This work may interest researchers studying [question].|不用稿外评价或未证实性能。
+S091 S114|K02|style|introduction|回收需求|压缩宏观背景，尽快进入具体资源回收问题。|Recovering [resource] from [feedstock] ...|不增补行业规模、市场数据或时间预测。
+S092|K02|style|introduction|比较基准|把比较对象置于句首并限定比较维度。|Compared with [baseline], [subject] ...|主语与基准须同类。
+S094 S099|K04|draft_check|general|浸出萃取与回收|区分溶出、相间转移与最终回收，明确各步的目标物。|leaching / extraction / recovery|分别核对指标与分母，不能互换效率。
+S095 S106|K02|style|title|闭环标题|明确循环对象是金属、溶剂还是流程。|Closed-loop recycling of [object]|只有闭环得到支持时使用。
+S096|K02|style|abstract|多目标挑战|把需要共同满足的目标并列，避免重复修饰。|Achieving both [A] and [B] remains challenging.|不能因并列而假定存在权衡。
+S097 S098|K02|draft_check|methods|操作与观察|分清沉淀、分离、离心的先后和实验观察。|After centrifugation, [sample] ...|保留影响复现的现象，机理放回适当章节。
+S100 S101|K02|style|results|定量目的|已明确要测的量时用定量动词，并交代变量与介质。|To quantify [metric], we varied [factor].|探索性研究不强改为定量。
+S102|K02|draft_check|results|谱峰归属|分别核实峰位、归属、单位和定量依据。|a peak at [position] assigned to [species]|证据不足单列待核，不补峰位。
+S103 S109 S110 S111|K02|draft_check|discussion|动力学解释|先给动力学证据和模型适用条件，再讨论参数对应的过程。|consistent with [interpretation]|不能仅凭拟合度确定控制步骤。
+S104 S105 S159|K02|style|caption|组图总述|在面板逐项说明前用短语概括整图问题，再解释变量与标记。|[process] under [conditions]. (a) [panel] ...|面板编号按原稿。
+S107 S108|K02|style|results|指标归属|以具体元素或指标作主语，去掉重复残词。|The recovery efficiency of [element] ...|不能沿用其他元素的数值。
+S112 S113|K02|draft_check|introduction|提出可检验策略|从已知回收难点引出可核实的调控变量。|reversible control of [property]|只有验证过双向变化才能称可逆。
+S115 S116|K02|style|conclusion|结论收束|将前后联动的增删视作一次改写，围绕设计与实证收束。|This work demonstrates [verified outcome].|未验证用途保留推测。
+S120 S121 S122|K02|draft_check|methods|复现条件|列明对照缺少的组分、测试条件和保温时间。|prepared without [component]|未提供的组分或时间不能补全。
+S124 S189|K02|style|title|标题中心词|删冗余修饰，保留界定性能的物理量。|[property] at [specified loading]|不要把单篇标题的术语套到所有论文。
+S126 S129|K02|style|introduction|使用环境|从实际工作环境引出材料稳定性的具体约束。|under [operating conditions]|不能把应用环境当成实测范围。
+S128 S131 S158|K02|style|introduction|背景压缩|保留材料选择理由，压缩与主题关系弱的背景。|[Material] was selected for [stated reason].|保留独有事实、反例与引文。
+S130 S132|K02|draft_check|discussion|机理链条|先界定相互作用，再区分中间过程与观测结果。|may contribute to [observation]|不能把并发现象写成已证明的因果。
+S133 S152|K02|draft_check|general|首创性|按可比证据说明设计差异。无优先权依据时不宣称首创。|We report [design].|已确认的贡献不能随意删去。
+S135 S139|K02|draft_check|introduction|论证结构|按段落要回答的问题安排主题。|one question per paragraph|提纲仅应请求展示，避免机械分段。
+S136 S178 S179|K04|draft_check|methods|配比与阈值|核实配比两端、计量基准与阈值是否包含等号。|mass ratio of [A] to [B] / below / at most|倒转顺序须复核数值，未超过与低于不等义。
+S137 S142|K02|style|methods|实验衔接|用明确的前一步产物连接下一步操作。|The resulting solution was used to [step].|仅当指代唯一时使用。
+S140 S149 S151|K02|style|results|验证目的|已说明验证目标时，先交代测试为何进行，再呈现趋势。|To assess [property], we measured [variable].|不要把验证目的写成成功结论。
+S141 S161|K02|draft_check|methods|组分与溶解|检查材料选择理由、溶解条件及步骤之间是否自洽。|under [specified conditions]|出现矛盾时请作者核实。
+S144 S165|K02|style|results|变量与响应|先写变化的自变量，再写响应方向。|As [variable] increased, [response] decreased.|按原数据选择方向，不额外主张因果。
+S145 S163|K04|draft_check|results|应力条件|区分峰值、失效前的值、测试与曲线。|maximum stress / stress at failure|相近不等于相同。
+S147|K02|style|general|标点|删非必要逗号，避免逗号直接拼接两个独立分句。|[clause]. [clause].|不得删掉改变限定范围的必要标点。
+S148|K02|style|results|测量主体|已确认作者执行的测量可用主动句明确对象。|We measured [quantity] using [method].|不替外部研究声称作者归属。
+S155 S166|K02|draft_check|abstract|性能与条件|保持率绑定样品、温度、循环次数和基准，另一条件下的容量单列。|retained [fraction] of its initial [quantity] after [cycles]|不要跨条件合并数据。
+S156 S157|K02|draft_check|introduction|制备瓶颈|从已知现象过渡到制备困难及材料设计理由。|[constraint] limits [process].|不能为过渡补造外部实例。
+S162 S164|K02|style|results|温度对照|条件置于对应观察附近，比较时明确对照温度。|At [temperature], [sample] ...|证据仅支持趋势时避免因果断言。
+S168 S170|K02|style|caption|照片与分散|按图中对象区分纯组分、混合物及分散状态。|Photographs of [samples]|先检查照片数量和对象。
+S180|K02|style|results|观察语气|区分可观察的信号与研究发现。|[feature] was observable.|不把推断写成直接观测。
+S185 S186|K06|letter|letter|投稿信结构设计|先陈述设计对象，再分别说明结构特征及其作用。|This manuscript reports [design].|不迁移基材名称或其他稿件声明。
+S187|K06|letter|letter|投稿信应用限制|从读者关心的使用条件过渡到已证实的失效问题。|[property] is required for [application].|不虚构期刊范围。
+CL_N03_Cover_Letter:P14|K06|letter|letter|测量局限|明确已有测量不能区分的贡献，再交代设计解决的具体问题。|[Measurement] alone cannot resolve [contribution].|限当前测量的能力，不扩大到整个领域。
+S005|K02|style|methods|句中举例|举例插入语放在句中时核对逗号与大小写。|..., for example, [ratio], ...|仅适用于已有例子，不更改配方缩写。
+S014|K02|style|caption|并列面板|列举多种表征时核对并列层级，中间用逗号，末项前保留连接词。|[A] (a), [B] (b), and [C] (c)|不能删掉面板编号、参比信息或改变对象归属。
