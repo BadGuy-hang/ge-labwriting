@@ -1,0 +1,6 @@
+.libs/
+__pycache__/
+/cache/
+.env
+~$*
+*.jsonl.[0-9]*
