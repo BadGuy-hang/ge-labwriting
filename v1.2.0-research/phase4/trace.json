@@ -1,0 +1,231 @@
+[
+  {
+    "key": "R1-P01",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 浸出萃取与回收｜区分溶出、相间转移与最终回收，明确各步的目标物。 限制：分别核对指标与分母，不能互换效率。 例：leaching / extraction / recovery",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 85,
+      "counter": "o200k_base",
+      "ids": [
+        "K04-3d3c854572bde7"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 应用受限｜在等义表达中参考 wider application 的用法。 限制：只表述已有证据的限制，不夸大普遍性。 例：The wider application of [system] is limited by [constraint].\n- 复合修饰语｜名词前的材料复合定语检查连字符，再按真正的主语核对谓语。 限制：单复数按原稿的实际对象选择。 例：carbon-based electrodes",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 132,
+      "counter": "o200k_base",
+      "ids": [
+        "K01-453fa1058768d5",
+        "K02-04ea4613a54eda"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  },
+  {
+    "key": "R1-P02",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 浸出萃取与回收｜区分溶出、相间转移与最终回收，明确各步的目标物。 限制：分别核对指标与分母，不能互换效率。 例：leaching / extraction / recovery\n- 正负极｜检查电极材料、极性及充放电方向。 限制：不按材料机械套用 cathode 或 anode。 例：positive electrode / negative electrode",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 128,
+      "counter": "o200k_base",
+      "ids": [
+        "K04-3d3c854572bde7",
+        "K04-0c52be8afa4c5d"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 引入设计｜在等义表达中参考 herein 的用法。 限制：只用于本研究且作者身份已明确，避免重复开场。 例：Herein, we report [design].\n- 单位空格｜核对数值与物理单位之间的间隔，保留有效数字。 限制：百分号与角度按期刊规范。 例：[value] mA",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 117,
+      "counter": "o200k_base",
+      "ids": [
+        "K01-63ec53d9f71a86",
+        "K02-a2c22294df7a01"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  },
+  {
+    "key": "R1-P03",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 正负极｜检查电极材料、极性及充放电方向。 限制：不按材料机械套用 cathode 或 anode。 例：positive electrode / negative electrode\n- 浸出萃取与回收｜区分溶出、相间转移与最终回收，明确各步的目标物。 限制：分别核对指标与分母，不能互换效率。 例：leaching / extraction / recovery",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 128,
+      "counter": "o200k_base",
+      "ids": [
+        "K04-0c52be8afa4c5d",
+        "K04-3d3c854572bde7"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 单一样品制备｜在等义表达中参考 was prepared 的用法。 限制：主语须为单数，不省略关键条件。 例：[Sample] was prepared by [procedure].\n- 实验衔接｜用明确的前一步产物连接下一步操作。 限制：仅当指代唯一时使用。 例：The resulting solution was used to [step].",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 115,
+      "counter": "o200k_base",
+      "ids": [
+        "K07-3963041e579297",
+        "K02-d46396c228f97b"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  },
+  {
+    "key": "R1-P04",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 组分与溶解｜检查材料选择理由、溶解条件及步骤之间是否自洽。 限制：出现矛盾时请作者核实。 例：under [specified conditions]\n- 浸出萃取与回收｜区分溶出、相间转移与最终回收，明确各步的目标物。 限制：分别核对指标与分母，不能互换效率。 例：leaching / extraction / recovery",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 133,
+      "counter": "o200k_base",
+      "ids": [
+        "K02-3be39dd2b6c4a4",
+        "K04-3d3c854572bde7"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 加入步骤｜在等义表达中参考 was added 的用法。 限制：核对加入方向、先后和每份用量。 例：[Reagent] was added to [mixture].\n- 实验衔接｜用明确的前一步产物连接下一步操作。 限制：仅当指代唯一时使用。 例：The resulting solution was used to [step].",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 116,
+      "counter": "o200k_base",
+      "ids": [
+        "K07-276a15c8dbcbbb",
+        "K02-d46396c228f97b"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  },
+  {
+    "key": "R1-P05",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 浸出萃取与回收｜区分溶出、相间转移与最终回收，明确各步的目标物。 限制：分别核对指标与分母，不能互换效率。 例：leaching / extraction / recovery\n- 配比与阈值｜核实配比两端、计量基准与阈值是否包含等号。 限制：倒转顺序须复核数值，未超过与低于不等义。 例：mass ratio of [A] to [B] / below / at most",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 155,
+      "counter": "o200k_base",
+      "ids": [
+        "K04-3d3c854572bde7",
+        "K04-69bb736320e966"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 实验衔接｜用明确的前一步产物连接下一步操作。 限制：仅当指代唯一时使用。 例：The resulting solution was used to [step].\n- 单一样品制备｜在等义表达中参考 was prepared 的用法。 限制：主语须为单数，不省略关键条件。 例：[Sample] was prepared by [procedure].",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 115,
+      "counter": "o200k_base",
+      "ids": [
+        "K02-d46396c228f97b",
+        "K07-3963041e579297"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  },
+  {
+    "key": "R1-P06",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 组分与溶解｜检查材料选择理由、溶解条件及步骤之间是否自洽。 限制：出现矛盾时请作者核实。 例：under [specified conditions]\n- 操作与观察｜分清沉淀、分离、离心的先后和实验观察。 限制：保留影响复现的现象，机理放回适当章节。 例：After centrifugation, [sample] ...",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 131,
+      "counter": "o200k_base",
+      "ids": [
+        "K02-3be39dd2b6c4a4",
+        "K02-0697a067b44d96"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 试剂角色｜在等义表达中参考 was used as 的用法。 限制：多重角色须全部保留，不臆测用途。 例：[Component] was used as [role].\n- 加入步骤｜在等义表达中参考 was added 的用法。 限制：核对加入方向、先后和每份用量。 例：[Reagent] was added to [mixture].",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 120,
+      "counter": "o200k_base",
+      "ids": [
+        "K07-ab9f8bc658f31d",
+        "K07-276a15c8dbcbbb"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  },
+  {
+    "key": "R1-P07",
+    "draft": {
+      "context": "只核对当前输入的证据与术语。缺失信息列疑点，不从示例补入事实。\n- 浸出萃取与回收｜区分溶出、相间转移与最终回收，明确各步的目标物。 限制：分别核对指标与分母，不能互换效率。 例：leaching / extraction / recovery",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 85,
+      "counter": "o200k_base",
+      "ids": [
+        "K04-3d3c854572bde7"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    },
+    "style": {
+      "context": "仅供等义润色。冻结初稿的事实、条件和语气，不新增意义、机制或创新点。\n- 总结贡献｜在等义表达中参考 this work 的用法。 限制：按既有证据选择动词，不新增机制。 例：This work [reports or demonstrates] [outcome].\n- 单位空格｜核对数值与物理单位之间的间隔，保留有效数字。 限制：百分号与角度按期刊规范。 例：[value] mA",
+      "status": "ok",
+      "mode": "hybrid",
+      "fallback": false,
+      "tokens": 118,
+      "counter": "o200k_base",
+      "ids": [
+        "K01-5cb6f19463fe1e",
+        "K02-a2c22294df7a01"
+      ],
+      "snapshot": "b51e2c816526c0f1",
+      "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+      "router": "caebe66fab14c712de416efdffbc42d50f7cb7a760423cb79dcd6bd9a9fea011"
+    }
+  }
+]
