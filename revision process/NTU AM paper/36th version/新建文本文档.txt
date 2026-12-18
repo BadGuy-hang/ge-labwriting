@@ -1,0 +1,20 @@
+figure 1 去掉current collector， 横纵轴相交
+蓝色线分成两个图 ， homo和蓝线做一个图， up和down做一个图，down-graded太浅
+分开后加入binder ratio
+图d像是ppt，用图来展示，表达想实现的目的，up-graded，graded小写
+
+Figure 2 stage 123说是还是不能一眼看懂，考虑加个横轴，参考朱哥调节电压那篇 
+
+Figure 3a 拿走，c和e说太浅
+
+Figure 4 说是加阴影没必要，右边图例没有阴影，下面bended斜体写，不要（b），参考张伟jacs，看看是否封闭图，或者cathode四个放一个图？
+（c）减少浅红色字， Cylinder LIB一行
+
+Figure 5 图注up-graded electrodes
+
+参考文献多一点
+
+
+
+
+

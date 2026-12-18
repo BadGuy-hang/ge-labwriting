@@ -1,0 +1,19 @@
+1： origin 字体大小再调一轮
+Figure 2： b，c 不一样大  √
+
+Figure 1： e-应该带负号？ √
+
+Figure 2a: 右边色块加宽，数字参考文献  √
+
+Figure2b: 右箭头弄短一点，用弯折箭头  √
+
+Figure 2c： inset的scheme小一些，不要和线重合 √
+
+Figure 3c， 3e down-graded 太浅  √
+
+Figure 4a 4b ：文字作为纵坐标， 4b的百分号放在y轴  √
+Figure 4b ： capacity retention after  √
+Figure 4c ： 字体调一下大小，和a，b一样
+
+参考文献格式，再对照一下，有些简写有些没简写
+

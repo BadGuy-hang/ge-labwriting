@@ -1,0 +1,29 @@
+figure 4 
+un bended cathode
+
+figure 4c 斜圈太浅  
+
+Figure 2a 下面加框 右边有效数字一样
+
+figure 3 maximum strain graded, not binder graded
+
+figure 1a 拿掉 ，加个示意图，类似盛凯照片， figure 2c 也是binder（所有涉及binder的都不要）
+
+figure 5 caption过于详细，例如size of battery core等
+figure 5b 0.06 拉到中间别被分割
+
+Abstract 部分第五行， intro 里pdms，cnt，cnf给出全称，currently那句后面不分段
+page 5 
+
+intro重新分段
+1：one approach处不分段
+2：page 3 gradient structure开设，到 strain tolerance，讲如何定义mechano gradient，不提binder ratio
+
+page 9 1.2 cm * 25 不用星号，用叉乘号，
+
+TOC换掉，上面用个盛凯拍的图，下面用FOM图
+
+
+
+
+

@@ -1,0 +1,20 @@
+题目alle mismatch
+
+figure 1. 单位改为括号， up-graded 改为graded
+2. 字体再坚持
+
+figure 2 ： 考虑 二维图表达phase change
+
+figure 3a： 放supporting， 3b 讲清楚，3c ， 3d ，信息量过大重设计
+
+figure2-3 根据逻辑重新排列
+
+figure 4b， bended cathode 370注明，caption里面讲清楚，4a不放正文
+
+figure5 legend， 太大， figure 5 括号单位
+
+0.06-0.6 箭头表示，注明figure 5b中50cycle
+figure 5c去掉LED demo
+
+movie+字幕，用mp4格式  
+

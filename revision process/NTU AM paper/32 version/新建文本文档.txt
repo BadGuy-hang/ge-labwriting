@@ -1,0 +1,12 @@
+回复批注的形式改动
+
+长句 vs. 短句
+
+2 Noteworthy 
+
+Foldable vs. Flexible
+我觉得题目还是强调foldable？一是这个工作都是在fold条件下测试的，二是fold也的确是flexible的极限状态，应该是个特色，但也不影响intro部分提到flexible device这样更广泛的应用吧
+
+两空格，和Figure不加粗再给点时间调调，逗号后面一个空格还是两个空格
+
+beam在材料力学里转指梁，就是一个条形的结构被弯常用的模型

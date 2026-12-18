@@ -1,0 +1,17 @@
+1： Intro部分逻辑和Abstract逻辑不对应，Currently，总结前任方法部分太长，加一个Figure 1a，前面工作的非活性占比，参考潘亮的AM，其他图序顺推，放ppt给曹插，参考引用AEM上关于厚电极中active materials 对比
+
+2： Figure 2中,上面的图和中间换下位置，对应调下文字
+
+3： proportion全换ratio表述
+
+4：FOM再描述一下
+
+5：Conclusion再调整下
+
+6：Reference序号根据修改后调整，再加点组里论文，ACS nano的
+
+7：解释下e =d/p ，高亮下，让cao调另起一行的格式
+
+8： Figure 1a，还是转回来，proportion改用binder，去除散点因为重复了，去掉虚线和正文描述不对应
+
+9：Figure 2d描述下stress，有目的性的描述下
