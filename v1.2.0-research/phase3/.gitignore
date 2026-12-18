@@ -1,0 +1,6 @@
+models/
+store/
+__pycache__/
+feedback/
+*.part
+.env

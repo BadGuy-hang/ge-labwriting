@@ -1,0 +1,28 @@
+# topic|require signal for this specialized card|match signal (regular expression)
+压力量纲|1|压强|压力|(?:k|M|G)?Pa\b|pressure
+共轭构型|1|共轭|conjugat
+充电状态|1|放电|充电|吸附|嵌入|\b(?:dis)?charg(?:e|ed|ing)\b|intercalation|adsorption
+形貌与结构|1|形貌|晶体|外形|微观|微结构|结构表征|morpholog|microstructure|crystal|microscop|\b[ST]EM\b
+比容量与比电容|1|容量|电容|mAh|F\s*(?:/|\s)g|capacit
+正负极|1|正极|负极|两极|极性|anode|cathode|positive electrode|negative electrode
+首创性|1|首次|首创|创新|率先|novel|unprecedented|first|pioneer|innovation
+单位空格|1|间距|单位|空格|unit|spac(?:e|ing)|\d\s*(?:m?A|m?V|m?g|h|min|s|°C|K|M|m?L|mol|cm|nm|μm|kPa)\b
+应用场景|1|实际|应用|环境|工况|application|practical|ambient|operating condition
+电极身份|1|电极|electrode|Ag/AgCl|参比
+试剂角色|0|试剂|用作|作为|reagent|\bused as\b|serv(?:e|es|ed) as
+配比与阈值|0|(?:体积|摩尔|质量|混合)比|配比|阈值|临界|不超过|低于|ratio|threshold|at most|\d\s*[:：]\s*\d
+复现条件|0|纯度|温度|时长|干燥|恒温|purity|dried|drying|duration|temperature|reproduc
+引入设计|0|本研究|本文|\bherein\b|we (?:report|present|propose|design)
+应用受限|0|受限|限制|瓶颈|限制因素|limited by|hinder|obstacle|drawback|challeng|high (?:cost|energy)|energy.intensive
+总结贡献|0|本研究|本文|研究成果|本工作|this work|this study|we (?:have |successfully )?(?:develop|report|demonstrat|establish|show)
+优势转局限|0|(?:优势|优点|好处).{0,26}(?:但|问题|局限|限制)|despite.{0,25}(?:merit|advantage)
+温度对照|0|(?:不同|两个|两种|对比).{0,6}温度|different temperatures?|temperature comparison
+图表定位|0|图中|图.{0,4}所示|as shown in|in (?:fig\.|figure)
+观察语气|0|观察到|显示出|observation|observed
+机制语气|0|归因|归结|attribut(?:ed|able)
+解释相容性|0|相符|吻合|一致|consistent with|in agreement with
+加入步骤|0|加入|滴加|added (?:to|into)|addition of
+制备对照|0|对照样品|对照组|control sample|for comparison
+组分与溶解|0|溶解|溶质|溶剂|dissolv|solubility
+实验衔接|0|先后|随后|先.{0,20}再|subsequent|followed by|then |afterward
+浸出萃取与回收|0|浸出|萃取|反萃|leach(?:ing|ed)|solvent extraction|stripping

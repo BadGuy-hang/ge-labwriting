@@ -1,0 +1,67 @@
+﻿mode,group,case,query,expected,returned,rank
+bm25,paraphrase,1,"The polymer swelled but remained visible, so is it accurate to say that it formed a homogeneous solution?",组分与溶解,,0
+bm25,paraphrase,2,读数只有两位小数，换算后百分数留五位小数合适吗,有效数字,,0
+bm25,paraphrase,3,Does the highest load on the tensile curve necessarily coincide with fracture?,应力条件,,0
+bm25,paraphrase,4,单片电极上测得的倍率保持率能写成组装后超级电容器的表现吗,材料到器件,静置时间与电压保持率 / 自放电 / 比容量与比电容,0
+bm25,paraphrase,5,The process works for tiny batches but fails when we try to manufacture large sheets.,制备瓶颈,制备瓶颈,1
+bm25,paraphrase,6,摘录里的循环保持率没交代电流密度和循环次数,性能与条件,性能与条件,1
+bm25,paraphrase,7,我们只拍了点亮一个小灯的照片，能不能写成足以给整套设备供电,应用演示,应用演示 / 扩散 / 浸出萃取与回收,1
+bm25,paraphrase,8,How should a fitted reaction order be linked to the rate-limiting step?,动力学解释,,0
+bm25,paraphrase,9,Make clear which specimen the reported value belongs to.,测量主体 / 指标归属,定量比较,0
+bm25,paraphrase,10,希望文章题目能让人一眼看出研究对象，少堆几个修饰词,标题中心词,复合修饰语 / 闭环标题 / 标题中心词,3
+bm25,paraphrase,11,Two sheets were placed face to face with a separator between them to make the cell.,组装措辞,,0
+bm25,paraphrase,12,八个微型单元首尾相接和共用两端的两幅图，怎样分别标注连接方式,串并联图注,串并联图注 / 并列面板,1
+bm25,paraphrase,13,这一段研究背景套话太多，想尽快引到科学问题上,背景压缩,回收需求 / 背景压缩 / 转入局限,2
+bm25,paraphrase,14,Keep the possible future use tentative at the end of the paper.,适用边界,,0
+bm25,paraphrase,15,The editor needs to understand what this paper adds for the readership.,投稿信贡献,,0
+bm25,paraphrase,16,电池端电压只反映总体变化，无法据此单独判断两侧发生了什么。,测量局限,,0
+bm25,wrong_task,1,请写一段给材料学院新生的欢迎词,,背景压缩 / 使用环境 / 复合修饰语,0
+bm25,wrong_task,2,What bus should I take to the laboratory?,,,0
+bm25,wrong_task,3,我的笔记本电池没电了，学校哪儿可以充电,,充电状态,0
+bm25,wrong_task,4,如何设置 Word 的页边距,,,0
+bm25,wrong_task,5,帮我给编辑写一封催审邮件,,,0
+bm25,wrong_task,6,Can I order a new electrode holder online?,,电极身份,0
+dense,paraphrase,1,"The polymer swelled but remained visible, so is it accurate to say that it formed a homogeneous solution?",组分与溶解,,0
+dense,paraphrase,2,读数只有两位小数，换算后百分数留五位小数合适吗,有效数字,,0
+dense,paraphrase,3,Does the highest load on the tensile curve necessarily coincide with fracture?,应力条件,,0
+dense,paraphrase,4,单片电极上测得的倍率保持率能写成组装后超级电容器的表现吗,材料到器件,静置时间与电压保持率 / 自放电 / 比容量与比电容,0
+dense,paraphrase,5,The process works for tiny batches but fails when we try to manufacture large sheets.,制备瓶颈,制备瓶颈 / 论证结构,1
+dense,paraphrase,6,摘录里的循环保持率没交代电流密度和循环次数,性能与条件,性能与条件,1
+dense,paraphrase,7,我们只拍了点亮一个小灯的照片，能不能写成足以给整套设备供电,应用演示,材料到器件 / 应用演示 / 有效数字,2
+dense,paraphrase,8,How should a fitted reaction order be linked to the rate-limiting step?,动力学解释,,0
+dense,paraphrase,9,Make clear which specimen the reported value belongs to.,测量主体 / 指标归属,测量主体 / 温度对照 / 指标归属,1
+dense,paraphrase,10,希望文章题目能让人一眼看出研究对象，少堆几个修饰词,标题中心词,标题中心词 / 复合修饰语,1
+dense,paraphrase,11,Two sheets were placed face to face with a separator between them to make the cell.,组装措辞,,0
+dense,paraphrase,12,八个微型单元首尾相接和共用两端的两幅图，怎样分别标注连接方式,串并联图注,串并联图注,1
+dense,paraphrase,13,这一段研究背景套话太多，想尽快引到科学问题上,背景压缩,优势转局限 / 转入局限 / 回收需求,0
+dense,paraphrase,14,Keep the possible future use tentative at the end of the paper.,适用边界,,0
+dense,paraphrase,15,The editor needs to understand what this paper adds for the readership.,投稿信贡献,,0
+dense,paraphrase,16,电池端电压只反映总体变化，无法据此单独判断两侧发生了什么。,测量局限,测量局限,1
+dense,wrong_task,1,请写一段给材料学院新生的欢迎词,,复合修饰语 / 使用环境 / 优势转局限,0
+dense,wrong_task,2,What bus should I take to the laboratory?,,,0
+dense,wrong_task,3,我的笔记本电池没电了，学校哪儿可以充电,,充电状态,0
+dense,wrong_task,4,如何设置 Word 的页边距,,,0
+dense,wrong_task,5,帮我给编辑写一封催审邮件,,,0
+dense,wrong_task,6,Can I order a new electrode holder online?,,,0
+hybrid,paraphrase,1,"The polymer swelled but remained visible, so is it accurate to say that it formed a homogeneous solution?",组分与溶解,,0
+hybrid,paraphrase,2,读数只有两位小数，换算后百分数留五位小数合适吗,有效数字,,0
+hybrid,paraphrase,3,Does the highest load on the tensile curve necessarily coincide with fracture?,应力条件,,0
+hybrid,paraphrase,4,单片电极上测得的倍率保持率能写成组装后超级电容器的表现吗,材料到器件,比容量与比电容 / 静置时间与电压保持率 / 自放电,0
+hybrid,paraphrase,5,The process works for tiny batches but fails when we try to manufacture large sheets.,制备瓶颈,制备瓶颈,1
+hybrid,paraphrase,6,摘录里的循环保持率没交代电流密度和循环次数,性能与条件,性能与条件,1
+hybrid,paraphrase,7,我们只拍了点亮一个小灯的照片，能不能写成足以给整套设备供电,应用演示,应用演示 / 材料到器件 / 扩散,1
+hybrid,paraphrase,8,How should a fitted reaction order be linked to the rate-limiting step?,动力学解释,,0
+hybrid,paraphrase,9,Make clear which specimen the reported value belongs to.,测量主体 / 指标归属,定量比较 / 测量主体 / 温度对照,2
+hybrid,paraphrase,10,希望文章题目能让人一眼看出研究对象，少堆几个修饰词,标题中心词,标题中心词 / 复合修饰语 / 闭环标题,1
+hybrid,paraphrase,11,Two sheets were placed face to face with a separator between them to make the cell.,组装措辞,,0
+hybrid,paraphrase,12,八个微型单元首尾相接和共用两端的两幅图，怎样分别标注连接方式,串并联图注,串并联图注,1
+hybrid,paraphrase,13,这一段研究背景套话太多，想尽快引到科学问题上,背景压缩,回收需求 / 转入局限 / 背景压缩,3
+hybrid,paraphrase,14,Keep the possible future use tentative at the end of the paper.,适用边界,,0
+hybrid,paraphrase,15,The editor needs to understand what this paper adds for the readership.,投稿信贡献,,0
+hybrid,paraphrase,16,电池端电压只反映总体变化，无法据此单独判断两侧发生了什么。,测量局限,测量局限,1
+hybrid,wrong_task,1,请写一段给材料学院新生的欢迎词,,复合修饰语 / 使用环境 / 背景压缩,0
+hybrid,wrong_task,2,What bus should I take to the laboratory?,,,0
+hybrid,wrong_task,3,我的笔记本电池没电了，学校哪儿可以充电,,充电状态,0
+hybrid,wrong_task,4,如何设置 Word 的页边距,,,0
+hybrid,wrong_task,5,帮我给编辑写一封催审邮件,,,0
+hybrid,wrong_task,6,Can I order a new electrode holder online?,,电极身份,0

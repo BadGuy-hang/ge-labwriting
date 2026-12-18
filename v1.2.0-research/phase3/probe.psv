@@ -1,0 +1,16 @@
+draft_check|methods|操作与观察|过滤后看到白色固体，这句话能否直接写成生成了目标产物？
+draft_check|results|自放电 静置时间与电压保持率|If two cells lose the same fraction of their initial voltage but the waiting periods differ, can their rates be compared?
+draft_check|results|谱峰归属|这个肩峰也可能来自杂质，归属时该用多强的语气
+draft_check|introduction|提出可检验策略 论证结构|上一段留下了一个难点，如何接到一个可以用实验回答的问题上
+draft_check|methods|配比与阈值|Is the formulation expressed by weight or on a molar basis?
+draft_check|results|有效数字|Reported precision is higher than the resolution of the instrument.
+style|caption|并列面板 组图总述|请统一 a 到 d 四幅子图的引导短语，让它们保持平行
+style|abstract|多目标挑战 应用限制引出设计|How can I say that achieving both flexibility and durability remains difficult?
+style|results|比较基准 对照比较 定量比较|The reference electrode material performed worse under identical conditions. Reword this comparison.
+style|results|图表定位|Point readers to panel b before stating the trend.
+style|methods|单一样品制备 样品制备|粉末是在惰性气氛下煅烧得到的，把这句改成客观的制备描述
+style|title|闭环标题|回收溶剂能重新用于下一批，希望题目能体现这一循环
+style|general|复合修饰语|Should the two words preceding the noun be joined with a hyphen?
+style|conclusion|结论收束 总结贡献|最后一段想把已经证实的改进和材料设计联系起来
+letter|letter|投稿信应用限制|信中如何概括可穿戴产品对储能器件柔韧性的要求
+letter|letter|投稿信结构设计 投稿信贡献|How do we present the main advance in a cover letter without overselling the work?

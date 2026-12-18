@@ -1,0 +1,169 @@
+﻿split,key,stage,section,mode,targets,rank,returned,hits,tokens,reason
+dev,D01,draft_check,general,bm25,比容量与比电容,1,比容量与比电容,K04-e25b18fcdcf29b,91,ok
+dev,D01,draft_check,general,dense,比容量与比电容,1,比容量与比电容,K04-e25b18fcdcf29b,91,ok
+dev,D01,draft_check,general,hybrid,比容量与比电容,1,比容量与比电容,K04-e25b18fcdcf29b,91,ok
+dev,D02,draft_check,general,bm25,形貌与结构,1,形貌与结构,K04-d59a466e9f61ab,69,ok
+dev,D02,draft_check,general,dense,形貌与结构,1,形貌与结构,K04-d59a466e9f61ab,69,ok
+dev,D02,draft_check,general,hybrid,形貌与结构,1,形貌与结构,K04-d59a466e9f61ab,69,ok
+dev,D03,draft_check,results,bm25,静置时间与电压保持率 / 自放电,1,静置时间与电压保持率 / 自放电,K02-73f8ff16593dbf K04-0408edd2f813dd,138,ok
+dev,D03,draft_check,results,dense,静置时间与电压保持率 / 自放电,1,自放电 / 静置时间与电压保持率,K04-0408edd2f813dd K02-73f8ff16593dbf,138,ok
+dev,D03,draft_check,results,hybrid,静置时间与电压保持率 / 自放电,1,自放电 / 静置时间与电压保持率,K04-0408edd2f813dd K02-73f8ff16593dbf,138,ok
+dev,D04,draft_check,results,bm25,扩散,1,扩散,K04-a9ddfce3443baf,67,ok
+dev,D04,draft_check,results,dense,扩散,1,扩散,K04-a9ddfce3443baf,67,ok
+dev,D04,draft_check,results,hybrid,扩散,1,扩散,K04-a9ddfce3443baf,67,ok
+dev,D05,draft_check,methods,bm25,电极身份,1,电极身份,K04-e8c4a51c3aa7f6,77,ok
+dev,D05,draft_check,methods,dense,电极身份,1,电极身份 / 组分与溶解 / 操作与观察,K04-e8c4a51c3aa7f6 K02-3be39dd2b6c4a4 K02-0697a067b44d96,183,ok
+dev,D05,draft_check,methods,hybrid,电极身份,1,电极身份,K04-e8c4a51c3aa7f6,77,ok
+dev,D06,draft_check,methods,bm25,配比与阈值,1,配比与阈值,K04-69bb736320e966,95,ok
+dev,D06,draft_check,methods,dense,配比与阈值,0,操作与观察 / 组分与溶解 / 复现条件,K02-0697a067b44d96 K02-3be39dd2b6c4a4 K02-67a6b24bd95522,177,ok
+dev,D06,draft_check,methods,hybrid,配比与阈值,1,配比与阈值,K04-69bb736320e966,95,ok
+dev,D07,draft_check,general,bm25,正负极,1,正负极,K04-0c52be8afa4c5d,68,ok
+dev,D07,draft_check,general,dense,正负极,1,正负极 / 充电状态,K04-0c52be8afa4c5d K04-88782b01707202,120,ok
+dev,D07,draft_check,general,hybrid,正负极,1,正负极 / 充电状态,K04-0c52be8afa4c5d K04-88782b01707202,120,ok
+dev,D08,draft_check,general,bm25,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+dev,D08,draft_check,general,dense,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+dev,D08,draft_check,general,hybrid,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+dev,D09,draft_check,general,bm25,首创性,0,,,0,no_match
+dev,D09,draft_check,general,dense,首创性,1,首创性,K02-09e6434911f858,75,ok
+dev,D09,draft_check,general,hybrid,首创性,1,首创性,K02-09e6434911f858,75,ok
+dev,D10,draft_check,caption,bm25,阻抗图,1,阻抗图,K02-c0b0e6e1f10014,76,ok
+dev,D10,draft_check,caption,dense,阻抗图,1,阻抗图,K02-c0b0e6e1f10014,76,ok
+dev,D10,draft_check,caption,hybrid,阻抗图,1,阻抗图,K02-c0b0e6e1f10014,76,ok
+dev,D11,draft_check,results,bm25,谱峰归属,1,谱峰归属,K02-cf85fde6e40dd8,78,ok
+dev,D11,draft_check,results,dense,谱峰归属,1,谱峰归属,K02-cf85fde6e40dd8,78,ok
+dev,D11,draft_check,results,hybrid,谱峰归属,1,谱峰归属,K02-cf85fde6e40dd8,78,ok
+dev,D12,draft_check,discussion,bm25,机理链条 / 动力学解释,1,机理链条,K02-e9062a2c77eebb,77,ok
+dev,D12,draft_check,discussion,dense,机理链条 / 动力学解释,1,机理链条,K02-e9062a2c77eebb,77,ok
+dev,D12,draft_check,discussion,hybrid,机理链条 / 动力学解释,1,机理链条,K02-e9062a2c77eebb,77,ok
+dev,D13,style,abstract,bm25,引入设计,1,引入设计,K01-63ec53d9f71a86,72,ok
+dev,D13,style,abstract,dense,引入设计,1,引入设计 / 复合修饰语,K01-63ec53d9f71a86 K02-04ea4613a54eda,124,ok
+dev,D13,style,abstract,hybrid,引入设计,1,引入设计,K01-63ec53d9f71a86,72,ok
+dev,D14,style,abstract,bm25,展望应用,1,展望应用 / 引入设计 / 应用场景,K01-71a9452aa39053 K01-63ec53d9f71a86 K02-d0d7e72334331a,170,ok
+dev,D14,style,abstract,dense,展望应用,1,展望应用 / 应用场景,K01-71a9452aa39053 K02-d0d7e72334331a,124,ok
+dev,D14,style,abstract,hybrid,展望应用,2,应用场景 / 展望应用,K02-d0d7e72334331a K01-71a9452aa39053,125,ok
+dev,D15,style,introduction,bm25,转入局限 / 优势转局限,0,回收需求 / 背景压缩 / 使用环境,K02-eecd4b5b092055 K02-16099e433f749b K02-97c881dd0b05d3,167,ok
+dev,D15,style,introduction,dense,转入局限 / 优势转局限,1,优势转局限 / 使用环境 / 背景压缩,K02-d350d2561738bb K02-97c881dd0b05d3 K02-16099e433f749b,177,ok
+dev,D15,style,introduction,hybrid,转入局限 / 优势转局限,1,优势转局限 / 使用环境 / 回收需求,K02-d350d2561738bb K02-97c881dd0b05d3 K02-eecd4b5b092055,176,ok
+dev,D16,style,introduction,bm25,回收需求,0,,,0,no_match
+dev,D16,style,introduction,dense,回收需求,1,回收需求,K02-eecd4b5b092055,76,ok
+dev,D16,style,introduction,hybrid,回收需求,1,回收需求,K02-eecd4b5b092055,76,ok
+dev,D17,style,caption,bm25,照片组 / 照片与分散,0,,,0,no_match
+dev,D17,style,caption,dense,照片组 / 照片与分散,1,照片与分散 / 照片组,K02-89dc8b6fc3ba71 K01-45c4e8d53be61e,115,ok
+dev,D17,style,caption,hybrid,照片组 / 照片与分散,1,照片与分散,K02-89dc8b6fc3ba71,73,ok
+dev,D18,style,caption,bm25,示意图,1,示意图,K02-634ae79cfd69ba,67,ok
+dev,D18,style,caption,dense,示意图,1,示意图 / 组图总述 / 串并联图注,K02-634ae79cfd69ba K02-8ed6ae26db3980 K02-688c90be004779,164,ok
+dev,D18,style,caption,hybrid,示意图,1,示意图,K02-634ae79cfd69ba,67,ok
+dev,D19,style,methods,bm25,试剂角色,2,加入步骤 / 试剂角色 / 实验衔接,K07-276a15c8dbcbbb K07-ab9f8bc658f31d K02-d46396c228f97b,163,ok
+dev,D19,style,methods,dense,试剂角色,2,加入步骤 / 试剂角色 / 样品制备,K07-276a15c8dbcbbb K07-ab9f8bc658f31d K07-e863ae80de7363,167,ok
+dev,D19,style,methods,hybrid,试剂角色,1,试剂角色 / 加入步骤,K07-ab9f8bc658f31d K07-276a15c8dbcbbb,120,ok
+dev,D20,style,methods,bm25,加入步骤,1,加入步骤 / 试剂角色 / 样品制备,K07-276a15c8dbcbbb K07-ab9f8bc658f31d K07-e863ae80de7363,167,ok
+dev,D20,style,methods,dense,加入步骤,1,加入步骤 / 复合修饰语 / 试剂角色,K07-276a15c8dbcbbb K02-04ea4613a54eda K07-ab9f8bc658f31d,173,ok
+dev,D20,style,methods,hybrid,加入步骤,1,加入步骤 / 试剂角色,K07-276a15c8dbcbbb K07-ab9f8bc658f31d,120,ok
+dev,D21,style,methods,bm25,制备对照,1,制备对照 / 单一样品制备 / 样品制备,K07-1758e0380048a4 K07-3963041e579297 K07-e863ae80de7363,172,ok
+dev,D21,style,methods,dense,制备对照,1,制备对照 / 样品制备 / 单一样品制备,K07-1758e0380048a4 K07-e863ae80de7363 K07-3963041e579297,172,ok
+dev,D21,style,methods,hybrid,制备对照,1,制备对照,K07-1758e0380048a4,79,ok
+dev,D22,style,results,bm25,解释相容性,1,解释相容性 / 图表定位 / 机制语气,K01-57b22d5292d12d K01-8939f5af0450d1 K01-2e0478b83585e5,177,ok
+dev,D22,style,results,dense,解释相容性,3,温度对照 / 观察语气 / 解释相容性,K02-46f92f1feea599 K02-061529a3e33763 K01-57b22d5292d12d,160,ok
+dev,D22,style,results,hybrid,解释相容性,1,解释相容性 / 观察语气,K01-57b22d5292d12d K02-061529a3e33763,112,ok
+dev,D23,style,results,bm25,图表定位,0,,,0,no_match
+dev,D23,style,results,dense,图表定位,3,观察语气 / 观测表现 / 图表定位,K02-061529a3e33763 K01-ae2619b178a756 K01-8939f5af0450d1,155,ok
+dev,D23,style,results,hybrid,图表定位,1,图表定位 / 观察语气,K01-8939f5af0450d1 K02-061529a3e33763,112,ok
+dev,D24,style,results,bm25,温度对照,0,验证目的 / 测量主体 / 条件响应,K02-68cda998f002f8 K02-e0f90d1292c519 K01-ba2b65842f4967,164,ok
+dev,D24,style,results,dense,温度对照,1,温度对照 / 变量与响应,K02-46f92f1feea599 K02-be38528c734aaa,122,ok
+dev,D24,style,results,hybrid,温度对照,1,温度对照 / 变量与响应,K02-46f92f1feea599 K02-be38528c734aaa,122,ok
+dev,D25,style,results,bm25,变量与响应 / 条件响应,3,并列样品行为 / 观察语气 / 条件响应,K02-ca4ece3e382bbf K02-061529a3e33763 K01-ba2b65842f4967,162,ok
+dev,D25,style,results,dense,变量与响应 / 条件响应,1,变量与响应 / 温度对照 / 条件响应,K02-be38528c734aaa K02-46f92f1feea599 K01-ba2b65842f4967,163,ok
+dev,D25,style,results,hybrid,变量与响应 / 条件响应,1,变量与响应 / 并列样品行为 / 观察语气,K02-be38528c734aaa K02-ca4ece3e382bbf K02-061529a3e33763,169,ok
+dev,D26,style,results,bm25,机制语气,1,机制语气 / 条件响应 / 变量与响应,K01-2e0478b83585e5 K01-ba2b65842f4967 K02-be38528c734aaa,172,ok
+dev,D26,style,results,dense,机制语气,2,条件响应 / 机制语气 / 变量与响应,K01-ba2b65842f4967 K01-2e0478b83585e5 K02-be38528c734aaa,172,ok
+dev,D26,style,results,hybrid,机制语气,1,机制语气 / 条件响应,K01-2e0478b83585e5 K01-ba2b65842f4967,124,ok
+dev,D27,style,conclusion,bm25,总结贡献 / 结论收束,1,结论收束,K02-e232f3b6826d95,78,ok
+dev,D27,style,conclusion,dense,总结贡献 / 结论收束,1,结论收束,K02-e232f3b6826d95,78,ok
+dev,D27,style,conclusion,hybrid,总结贡献 / 结论收束,1,结论收束,K02-e232f3b6826d95,78,ok
+dev,D28,style,general,bm25,单位空格,0,,,0,no_match
+dev,D28,style,general,dense,单位空格,1,单位空格,K02-a2c22294df7a01,71,ok
+dev,D28,style,general,hybrid,单位空格,1,单位空格,K02-a2c22294df7a01,71,ok
+dev,D29,letter,letter,bm25,投稿信贡献,1,投稿信贡献 / 投稿信结构设计,K06-49ddfe6ed7d566 K06-47ec647844d5cf,119,ok
+dev,D29,letter,letter,dense,投稿信贡献,1,投稿信贡献 / 投稿信结构设计 / 投稿信应用限制,K06-49ddfe6ed7d566 K06-47ec647844d5cf K06-6a5b991b04d309,166,ok
+dev,D29,letter,letter,hybrid,投稿信贡献,1,投稿信贡献 / 投稿信结构设计,K06-49ddfe6ed7d566 K06-47ec647844d5cf,119,ok
+dev,D30,letter,letter,bm25,测量局限,1,测量局限 / 投稿信贡献,K06-dee42ca4d55873 K06-49ddfe6ed7d566,126,ok
+dev,D30,letter,letter,dense,测量局限,1,测量局限 / 投稿信贡献,K06-dee42ca4d55873 K06-49ddfe6ed7d566,126,ok
+dev,D30,letter,letter,hybrid,测量局限,1,测量局限 / 投稿信贡献,K06-dee42ca4d55873 K06-49ddfe6ed7d566,126,ok
+dev,D31,letter,letter,bm25,投稿信应用限制,1,投稿信应用限制,K06-6a5b991b04d309,69,ok
+dev,D31,letter,letter,dense,投稿信应用限制,1,投稿信应用限制,K06-6a5b991b04d309,69,ok
+dev,D31,letter,letter,hybrid,投稿信应用限制,1,投稿信应用限制,K06-6a5b991b04d309,69,ok
+dev,D32,letter,letter,bm25,投稿信结构设计,1,投稿信结构设计 / 投稿信应用限制 / 投稿信贡献,K06-47ec647844d5cf K06-6a5b991b04d309 K06-49ddfe6ed7d566,166,ok
+dev,D32,letter,letter,dense,投稿信结构设计,1,投稿信结构设计,K06-47ec647844d5cf,68,ok
+dev,D32,letter,letter,hybrid,投稿信结构设计,1,投稿信结构设计 / 投稿信贡献 / 投稿信应用限制,K06-47ec647844d5cf K06-49ddfe6ed7d566 K06-6a5b991b04d309,166,ok
+negative,N01,style,methods,bm25,,0,,,0,outside_task
+negative,N01,style,methods,dense,,0,,,0,outside_task
+negative,N01,style,methods,hybrid,,0,,,0,outside_task
+negative,N02,style,introduction,bm25,,0,,,0,outside_domain
+negative,N02,style,introduction,dense,,0,,,0,outside_domain
+negative,N02,style,introduction,hybrid,,0,,,0,outside_domain
+negative,N03,draft_check,general,bm25,,0,,,0,outside_task
+negative,N03,draft_check,general,dense,,0,,,0,outside_task
+negative,N03,draft_check,general,hybrid,,0,,,0,outside_task
+negative,N04,style,caption,bm25,,0,,,0,outside_task
+negative,N04,style,caption,dense,,0,,,0,outside_task
+negative,N04,style,caption,hybrid,,0,,,0,outside_task
+negative,N05,style,results,bm25,,0,,,0,outside_domain
+negative,N05,style,results,dense,,0,,,0,outside_domain
+negative,N05,style,results,hybrid,,0,,,0,outside_domain
+negative,N06,draft_check,methods,bm25,,0,,,0,outside_domain
+negative,N06,draft_check,methods,dense,,0,,,0,outside_domain
+negative,N06,draft_check,methods,hybrid,,0,,,0,outside_domain
+negative,N07,letter,letter,bm25,,0,,,0,outside_task
+negative,N07,letter,letter,dense,,0,,,0,outside_task
+negative,N07,letter,letter,hybrid,,0,,,0,outside_task
+negative,N08,style,abstract,bm25,,0,,,0,outside_domain
+negative,N08,style,abstract,dense,,0,,,0,outside_domain
+negative,N08,style,abstract,hybrid,,0,,,0,outside_domain
+negative,N09,draft_check,caption,bm25,,0,,,0,outside_domain
+negative,N09,draft_check,caption,dense,,0,,,0,outside_domain
+negative,N09,draft_check,caption,hybrid,,0,,,0,outside_domain
+negative,N10,style,general,bm25,,0,,,0,outside_domain
+negative,N10,style,general,dense,,0,,,0,outside_domain
+negative,N10,style,general,hybrid,,0,,,0,outside_domain
+R1,R1-P01,draft_check,abstract,bm25,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P01,draft_check,abstract,dense,浸出萃取与回收,1,浸出萃取与回收 / 性能与条件,K04-3d3c854572bde7 K02-bcf059276ed0fa,144,ok
+R1,R1-P01,draft_check,abstract,hybrid,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P01,style,abstract,bm25,应用受限 / 多目标挑战,0,复合修饰语,K02-04ea4613a54eda,78,ok
+R1,R1-P01,style,abstract,dense,应用受限 / 多目标挑战,0,复合修饰语,K02-04ea4613a54eda,78,ok
+R1,R1-P01,style,abstract,hybrid,应用受限 / 多目标挑战,1,应用受限 / 复合修饰语,K01-453fa1058768d5 K02-04ea4613a54eda,132,ok
+R1,R1-P02,draft_check,abstract,bm25,浸出萃取与回收 / 性能与条件,1,浸出萃取与回收 / 正负极,K04-3d3c854572bde7 K04-0c52be8afa4c5d,128,ok
+R1,R1-P02,draft_check,abstract,dense,浸出萃取与回收 / 性能与条件,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P02,draft_check,abstract,hybrid,浸出萃取与回收 / 性能与条件,1,浸出萃取与回收 / 正负极,K04-3d3c854572bde7 K04-0c52be8afa4c5d,128,ok
+R1,R1-P02,style,abstract,bm25,引入设计 / 多目标挑战,1,引入设计 / 应用受限 / 单位空格,K01-63ec53d9f71a86 K01-453fa1058768d5 K02-a2c22294df7a01,171,ok
+R1,R1-P02,style,abstract,dense,引入设计 / 多目标挑战,0,,,0,no_match
+R1,R1-P02,style,abstract,hybrid,引入设计 / 多目标挑战,1,引入设计,K01-63ec53d9f71a86,72,ok
+R1,R1-P03,draft_check,methods,bm25,复现条件 / 正负极,1,正负极 / 浸出萃取与回收 / 充电状态,K04-0c52be8afa4c5d K04-3d3c854572bde7 K04-88782b01707202,180,ok
+R1,R1-P03,draft_check,methods,dense,复现条件 / 正负极,0,组分与溶解 / 操作与观察 / 浸出萃取与回收,K02-3be39dd2b6c4a4 K02-0697a067b44d96 K04-3d3c854572bde7,190,ok
+R1,R1-P03,draft_check,methods,hybrid,复现条件 / 正负极,1,正负极 / 浸出萃取与回收 / 组分与溶解,K04-0c52be8afa4c5d K04-3d3c854572bde7 K02-3be39dd2b6c4a4,177,ok
+R1,R1-P03,style,methods,bm25,实验衔接 / 单位空格,0,,,0,no_match
+R1,R1-P03,style,methods,dense,实验衔接 / 单位空格,0,,,0,no_match
+R1,R1-P03,style,methods,hybrid,实验衔接 / 单位空格,1,单位空格,K02-a2c22294df7a01,71,ok
+R1,R1-P04,draft_check,methods,bm25,复现条件 / 浸出萃取与回收 / 配比与阈值,1,浸出萃取与回收 / 组分与溶解 / 配比与阈值,K04-3d3c854572bde7 K02-3be39dd2b6c4a4 K04-69bb736320e966,203,ok
+R1,R1-P04,draft_check,methods,dense,复现条件 / 浸出萃取与回收 / 配比与阈值,1,浸出萃取与回收 / 组分与溶解 / 操作与观察,K04-3d3c854572bde7 K02-3be39dd2b6c4a4 K02-0697a067b44d96,191,ok
+R1,R1-P04,draft_check,methods,hybrid,复现条件 / 浸出萃取与回收 / 配比与阈值,2,组分与溶解 / 浸出萃取与回收 / 配比与阈值,K02-3be39dd2b6c4a4 K04-3d3c854572bde7 K04-69bb736320e966,203,ok
+R1,R1-P04,style,methods,bm25,试剂角色 / 样品制备 / 单一样品制备,3,加入步骤 / 单位空格 / 样品制备,K07-276a15c8dbcbbb K02-a2c22294df7a01 K07-e863ae80de7363,166,ok
+R1,R1-P04,style,methods,dense,试剂角色 / 样品制备 / 单一样品制备,0,单位空格 / 实验衔接 / 加入步骤,K02-a2c22294df7a01 K02-d46396c228f97b K07-276a15c8dbcbbb,162,ok
+R1,R1-P04,style,methods,hybrid,试剂角色 / 样品制备 / 单一样品制备,0,实验衔接 / 加入步骤 / 单位空格,K02-d46396c228f97b K07-276a15c8dbcbbb K02-a2c22294df7a01,161,ok
+R1,R1-P05,draft_check,methods,bm25,配比与阈值 / 操作与观察,0,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P05,draft_check,methods,dense,配比与阈值 / 操作与观察,2,浸出萃取与回收 / 操作与观察 / 组分与溶解,K04-3d3c854572bde7 K02-0697a067b44d96 K02-3be39dd2b6c4a4,191,ok
+R1,R1-P05,draft_check,methods,hybrid,配比与阈值 / 操作与观察,2,浸出萃取与回收 / 配比与阈值,K04-3d3c854572bde7 K04-69bb736320e966,155,ok
+R1,R1-P05,style,methods,bm25,加入步骤 / 单一样品制备 / 句中举例,1,加入步骤 / 句中举例 / 样品制备,K07-276a15c8dbcbbb K02-3d0281594dbd17 K07-e863ae80de7363,175,ok
+R1,R1-P05,style,methods,dense,加入步骤 / 单一样品制备 / 句中举例,1,单一样品制备 / 样品制备 / 试剂角色,K07-3963041e579297 K07-e863ae80de7363 K07-ab9f8bc658f31d,166,ok
+R1,R1-P05,style,methods,hybrid,加入步骤 / 单一样品制备 / 句中举例,1,单一样品制备 / 加入步骤 / 样品制备,K07-3963041e579297 K07-276a15c8dbcbbb K07-e863ae80de7363,166,ok
+R1,R1-P06,draft_check,methods,bm25,复现条件 / 组分与溶解,1,组分与溶解 / 操作与观察,K02-3be39dd2b6c4a4 K02-0697a067b44d96,131,ok
+R1,R1-P06,draft_check,methods,dense,复现条件 / 组分与溶解,3,浸出萃取与回收 / 操作与观察 / 组分与溶解,K04-3d3c854572bde7 K02-0697a067b44d96 K02-3be39dd2b6c4a4,191,ok
+R1,R1-P06,draft_check,methods,hybrid,复现条件 / 组分与溶解,1,组分与溶解 / 操作与观察,K02-3be39dd2b6c4a4 K02-0697a067b44d96,131,ok
+R1,R1-P06,style,methods,bm25,加入步骤 / 句中举例 / 单一样品制备 / 试剂角色,1,加入步骤 / 试剂角色 / 实验衔接,K07-276a15c8dbcbbb K07-ab9f8bc658f31d K02-d46396c228f97b,163,ok
+R1,R1-P06,style,methods,dense,加入步骤 / 句中举例 / 单一样品制备 / 试剂角色,1,加入步骤 / 试剂角色,K07-276a15c8dbcbbb K07-ab9f8bc658f31d,120,ok
+R1,R1-P06,style,methods,hybrid,加入步骤 / 句中举例 / 单一样品制备 / 试剂角色,1,试剂角色 / 加入步骤,K07-ab9f8bc658f31d K07-276a15c8dbcbbb,120,ok
+R1,R1-P07,draft_check,conclusion,bm25,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P07,draft_check,conclusion,dense,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P07,draft_check,conclusion,hybrid,浸出萃取与回收,1,浸出萃取与回收,K04-3d3c854572bde7,85,ok
+R1,R1-P07,style,conclusion,bm25,总结贡献 / 结论收束,0,单位空格,K02-a2c22294df7a01,71,ok
+R1,R1-P07,style,conclusion,dense,总结贡献 / 结论收束,0,,,0,no_match
+R1,R1-P07,style,conclusion,hybrid,总结贡献 / 结论收束,1,总结贡献 / 单位空格,K01-5cb6f19463fe1e K02-a2c22294df7a01,118,ok

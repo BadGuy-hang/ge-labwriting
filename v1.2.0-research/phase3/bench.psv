@@ -1,0 +1,32 @@
+draft_check|general|比容量与比电容|为什么作者写电容，纵坐标的单位却是 mAh g−1？
+draft_check|general|形貌与结构|Can SEM images alone establish the crystal structure rather than morphology?
+draft_check|results|静置时间与电压保持率 自放电|断开外电路后还剩多少电压，隔了多久才读数？
+draft_check|results|扩散|Is faster ion diffusion sufficient evidence of a lower barrier?
+draft_check|methods|电极身份|Ag/AgCl 在三电极装置中是参比还是对电极？
+draft_check|methods|配比与阈值|混合物刚好达到临界浓度，能写成 below the threshold 吗？
+draft_check|general|正负极|Do anode and cathode refer to the same electrodes during charge and discharge?
+draft_check|general|浸出萃取与回收|金属从固相溶出后再转移到有机相，两个效率怎么区分？
+draft_check|general|首创性|We claim this is the first ever demonstration. Is there enough evidence?
+draft_check|caption|阻抗图|Nyquist 图的横纵坐标比例会影响读者判断吗？
+draft_check|results|谱峰归属|How do I assign this XPS peak to a chemical species?
+draft_check|discussion|机理链条 动力学解释|把观测现象和可能的机制连起来，别把猜想写成证明
+style|abstract|引入设计|Introduce the approach we report in this study.
+style|abstract|展望应用|摘要末尾保留作者原有的潜在应用预期
+style|introduction|转入局限 优势转局限|刚说了材料有什么好处，下一句想转到还没解决的问题
+style|introduction|回收需求|How can I explain the need to recycle spent batteries?
+style|caption|照片组 照片与分散|Photos of the two dispersions before and after mixing
+style|caption|示意图|示意图说明制备过程
+style|methods|试剂角色|How do I specify what a reagent was used as?
+style|methods|加入步骤|向溶液中加入试剂，注意不要写反顺序
+style|methods|制备对照|A control sample was prepared for comparison.
+style|results|解释相容性|This observation is consistent with the proposed explanation.
+style|results|图表定位|结果段怎么引出图中所示的现象？
+style|results|温度对照|Compare the measured response at two different temperatures.
+style|results|变量与响应 条件响应|浓度逐渐加大，信号也跟着发生变化
+style|results|机制语气|The improved response can be attributed to a shorter transport path.
+style|conclusion|总结贡献 结论收束|用一句话收束研究设计和已经验证的成果
+style|general|单位空格|Should a space separate a number and its unit?
+letter|letter|投稿信贡献|Explain why this manuscript may interest the journal's readers.
+letter|letter|测量局限|仅凭整体器件测量难以区分每个电极的贡献
+letter|letter|投稿信应用限制|What is required for the target application?
+letter|letter|投稿信结构设计|投稿信里用一句话介绍本文提出的结构设计

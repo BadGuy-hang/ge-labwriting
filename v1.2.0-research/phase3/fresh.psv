@@ -1,0 +1,16 @@
+draft_check|methods|组分与溶解|The polymer swelled but remained visible, so is it accurate to say that it formed a homogeneous solution?
+draft_check|results|有效数字|读数只有两位小数，换算后百分数留五位小数合适吗
+draft_check|results|应力条件|Does the highest load on the tensile curve necessarily coincide with fracture?
+draft_check|results|材料到器件|单片电极上测得的倍率保持率能写成组装后超级电容器的表现吗
+draft_check|introduction|制备瓶颈|The process works for tiny batches but fails when we try to manufacture large sheets.
+draft_check|abstract|性能与条件|摘录里的循环保持率没交代电流密度和循环次数
+draft_check|results|应用演示|我们只拍了点亮一个小灯的照片，能不能写成足以给整套设备供电
+draft_check|discussion|动力学解释|How should a fitted reaction order be linked to the rate-limiting step?
+style|results|测量主体 指标归属|Make clear which specimen the reported value belongs to.
+style|title|标题中心词|希望文章题目能让人一眼看出研究对象，少堆几个修饰词
+style|methods|组装措辞|Two sheets were placed face to face with a separator between them to make the cell.
+style|caption|串并联图注|八个微型单元首尾相接和共用两端的两幅图，怎样分别标注连接方式
+style|introduction|背景压缩|这一段研究背景套话太多，想尽快引到科学问题上
+style|conclusion|适用边界|Keep the possible future use tentative at the end of the paper.
+letter|letter|投稿信贡献|The editor needs to understand what this paper adds for the readership.
+letter|letter|测量局限|电池端电压只反映总体变化，无法据此单独判断两侧发生了什么。

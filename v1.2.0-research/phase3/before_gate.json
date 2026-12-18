@@ -1,0 +1,104 @@
+{
+  "snapshot": "b51e2c816526c0f1",
+  "index": "ea87284b7409279137af8a102bf216af4e710c4ba5cca2aed4dbba0ea24e4463",
+  "model": [
+    "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "1.31.0",
+    "0.23.3",
+    "2.5.4"
+  ],
+  "results": {
+    "dev/bm25": {
+      "n": 32,
+      "top1": 23,
+      "hit3": 25,
+      "mrr3": 0.7448,
+      "abstain": 5,
+      "avg_tokens": 97.9,
+      "max_tokens": 177
+    },
+    "dev/dense": {
+      "n": 32,
+      "top1": 27,
+      "hit3": 31,
+      "mrr3": 0.8958,
+      "abstain": 0,
+      "avg_tokens": 121.2,
+      "max_tokens": 183
+    },
+    "dev/hybrid": {
+      "n": 32,
+      "top1": 31,
+      "hit3": 32,
+      "mrr3": 0.9844,
+      "abstain": 0,
+      "avg_tokens": 100.8,
+      "max_tokens": 176
+    },
+    "negative/bm25": {
+      "n": 10,
+      "top1": 0,
+      "hit3": 0,
+      "mrr3": 0,
+      "abstain": 10,
+      "avg_tokens": 0,
+      "max_tokens": 0
+    },
+    "negative/dense": {
+      "n": 10,
+      "top1": 0,
+      "hit3": 0,
+      "mrr3": 0,
+      "abstain": 10,
+      "avg_tokens": 0,
+      "max_tokens": 0
+    },
+    "negative/hybrid": {
+      "n": 10,
+      "top1": 0,
+      "hit3": 0,
+      "mrr3": 0,
+      "abstain": 10,
+      "avg_tokens": 0,
+      "max_tokens": 0
+    },
+    "R1/bm25": {
+      "n": 14,
+      "top1": 9,
+      "hit3": 10,
+      "mrr3": 0.6667,
+      "abstain": 1,
+      "avg_tokens": 122.9,
+      "max_tokens": 203
+    },
+    "R1/dense": {
+      "n": 14,
+      "top1": 6,
+      "hit3": 8,
+      "mrr3": 0.4881,
+      "abstain": 3,
+      "avg_tokens": 114.5,
+      "max_tokens": 191
+    },
+    "R1/hybrid": {
+      "n": 14,
+      "top1": 11,
+      "hit3": 13,
+      "mrr3": 0.8571,
+      "abstain": 0,
+      "avg_tokens": 128.9,
+      "max_tokens": 203
+    }
+  },
+  "inputs": {
+    "rag.py": "4b104c94b7186dbc445a70c18b6ad09dd31c9573bdfeb25aaa63bf8d37db4151",
+    "catalog.py": "061c33583a2f9f91ddad2d55be05cfc16e51b5a080d0a0e184610c44add71fba",
+    "encoder.py": "f56710b790e3283e6c3f45031ad35ac0876b745f36a951ce56b8e0da2a631f48",
+    "evaluate.py": "e83feb20e6ce7821635826c5d60a3ae8000a2e57240061fc5e290dcbeebea3ae",
+    "bench.psv": "0a22560bd4eb44a2b4ba80b65a90d7acc759f23782717c1f571868b8d0b4e04f",
+    "r1.psv": "5e16bc35242eebb18da8d0ea1a362d94de6ec13a1d3dec05eaec3465009ca173",
+    "negative.psv": "5d352297b33a531dda9512b41c9385627555922a94a0e6541d4f494c45f945d8",
+    "policy.json": "bdcec142410b49674b45a569283acf103af08541843796e1e59c57255753a2e0",
+    "signals.psv": "7552bebc30ff56503c9ed40c70dff7182445dce001d46c8434b46d3ff84ad23b"
+  }
+}
