@@ -1,0 +1,663 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<style>
+    .table_top_border {border-top: 1px solid black; }
+    .table_top_border2 {border-top: 1px solid black; }
+    .table_bottom_border {border-bottom: 1px solid black; }
+    .table_bottom_border2 {border-bottom: 1px solid black; }
+    .table_left_border2 {border-left: 1px solid black; }
+    .table_right_border2 {border-right: 1px solid black; }
+    .table_border tr td {border: 1px solid black; }
+    underline {border-bottom: 1px solid black;}
+    .shadingborder {border: 1px solid black; padding: 1px; font-weight: normal; }
+    styled-content[style-type="shadingborder"]{border: 1px solid black; padding: 1px; font-weight: normal; }
+    styled-content[style="fixed-right:true"]{display:flex;justify-content:flex-end;}
+    p, .article_title_cn, .author_name_list, .affiliation_list, .abs, .key, .caption {word-wrap:break-word; }
+    .citation .ckwxbreak {word-wrap: break-word; display:block; max-width: 700px; }
+</style>
+<meta http-equiv="X-UA-Compatible" content="IE=8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="css/html_new.css">
+<script type="text/javascript" src="js/jquery-1.7.2.min.js"></script>
+<script type="text/javascript" src="js/html_new2.js"></script>
+<script type="text/javascript" src="js/global-min_new.js"></script>
+<script type="text/x-mathjax-config">
+	MathJax.Hub.Config({tex2jax: {inlineMath: [['$', '$'],  ['\\(', '\\)']]}});
+</script>
+<script type="text/javascript"
+	  src="https://mathjax.xml-journal.net/platformTools/js/MathJax-master/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+  </script>
+</head>
+<script type="text/javascript">
+	function MyAutoRun()
+	{  			
+	　　  var topp=$(window).height()/2;
+		if($(window).height()>450){
+			jQuery(".outline_switch_td").css({
+										position : "fixed",									 
+										top:topp+"px"
+									 });
+		}	
+	　}   
+　 　window.onload=MyAutoRun; 
+   $(window).resize(function(){	
+		var bodyw=$win.width();
+		var _leftPaneInner_width = jQuery(".rich_html_content #leftPaneInner").width();
+		var _main_article_body = jQuery(".rich_html_content #main_article_body").width();
+		var rightw=bodyw-_leftPaneInner_width-_main_article_body-25;	
+	　	var topp=$(window).height()/2;	
+		if(rightw<0||$(window).height()<455){
+			$("#nav-article-page").hide();
+			$(".outline_switch_td").hide();			
+		}else{
+			$("#nav-article-page").show();
+			$(".outline_switch_td").show();			
+			var topp=$(window).height()/2;
+			jQuery(".outline_switch_td").css({
+										position : "fixed",									 
+										top:topp+"px"
+									 });
+		}
+	}); 
+</script>
+<title>Achieving reusability of leachate for multi-element recovery of the discarded LiNi<sub>x</sub>Co<sub>y</sub>Mn<sub>1-x-y</sub>O<sub>2</sub> cathode by regulating the co-precipitation coefficient</title>
+<meta name="keywords" content="Lithium-ion batteries recycle; Reusable leachate; Deep eutectic solvent; Mixed crystal co-precipitation; Co-extraction" />
+</head>
+<body bgcolor="#CCCCCE" LEFTMARGIN="0" TOPMARGIN="0" MARGINWIDTH="0" MARGINHEIGHT="0">
+	<table id="topbiaoge" border="0" cellspacing="0" cellpadding="0" align="center" bgcolor="#FFFFFF">
+		
+		<tr>
+			<td style="cursor: pointer;" colspan="2" class="td1">
+				<IFRAME id="Top" border="0" src="top.htm" width="100%" scrolling="no" frameborder="0"  parent.location.reload();></IFRAME>
+			</td>
+		</tr> 
+
+
+
+<tr><!---------------------start--------------------->
+			<td height="26" width="70%" align="left" class="td">&nbsp;&nbsp;<a target="_blank" href="http://www.chinchemlett.com.cn/EN/home">Chinese Chemical Letters</a>&nbsp;<img src="images/dao.gif"/>&nbsp;2025, Vol. 36 <img src="images/dao.gif"/>Issue (5): 109726
+			<img src="http://www.rhhz.net/HTML/click/readHtml.asp?Journal=ZGHXKB&FileNo=202505103" width=0 height=0 border=0>
+			</td>
+			<td align="right" width="30%" class="td" valign=middle><img src="images/pdf-icon.jpg" border="0">&nbsp;&nbsp;<a href="https://www.chinchemlett.com.cn/EN/PDF/10.1016/j.cclet.2024.109726?token=a5c48db6a10c4ce688b828687dbcabb1">PDF</a>&nbsp;&nbsp;&nbsp;&nbsp;
+			</td>
+		</tr>
+
+	
+</table>
+
+<body>
+<body>
+<div class="rich_html_content">
+	<div id="leftPaneInner">
+		<div id="leftPanelTable">
+			<div class="outline_td">
+				<div class="nav-col">
+						<div class="nav" id="nav-article-page">
+						
+						</div>	
+				</div>
+			</div>			
+		</div>
+	</div>
+	<div id="main_article_body"> 			
+		<div class="outline_switch_td"></div>
+		<div id="pagebdy">
+        	<div class="cf" id="article-block">	       
+          		<div class="header" id="hdr-article" >
+		  	  		<div class="article-kicker"></div>		
+		 	    </div>				
+		<div id="haha" >
+			<div class="article"> 	
+			<div class="article_meta_info">	
+				<!-- <span class="abs_title outline_anchor" level="0"></span>	 -->
+				<div>Citation<img src="images/to.jpg"/></div>
+				<div class="yinyongbenwen" id="copy_CN">
+Lou Liang, Liu Xuncheng, Wang Yuanyu, Hu Tao, Wang Zhongjie, Shi Houqiang, Xiong Junkai, Jing Siqi, Ye Liankang, Guo Qihui, Ge Xiang. 
+Achieving reusability of leachate for multi-element recovery of the discarded LiNi<sub>x</sub>Co<sub>y</sub>Mn<sub>1-x-y</sub>O<sub>2</sub> cathode by regulating the co-precipitation coefficient[J]. Chin. Chem. Lett., 2025, 36(5): 109726&nbsp;&nbsp;<a id="d_clip_button_CN" href="javascript:void(0);"><img  class="copy_btn" title="复制到剪切板"  src="images/copy.gif" /></a>
+				</div>
+			</div>
+		<div class="line">
+		</div>
+		
+ 
+ 
+		<div class="article_title_cn">			
+			Achieving reusability of leachate for multi-element recovery of the discarded LiNi<sub>x</sub>Co<sub>y</sub>Mn<sub>1-x-y</sub>O<sub>2</sub> cathode by regulating the co-precipitation coefficient
+		</div>
+<!-- 英文作者 -->
+                            <div class="author_name_list">
+                    <span class="author_EN" id="zuozhe1_EN">
+Liang Lou</span>,                                 <span class="author_EN" id="zuozhe2_EN">
+Xuncheng Liu</span>,                                 <span class="author_EN" id="zuozhe3_EN">
+Yuanyu Wang</span>,                                 <span class="author_EN" id="zuozhe4_EN">
+Tao Hu</span>,                                 <span class="author_EN" id="zuozhe5_EN">
+Zhongjie Wang</span>,                                 <span class="author_EN" id="zuozhe6_EN">
+Houqiang Shi</span>,                                 <span class="author_EN" id="zuozhe7_EN">
+Junkai Xiong</span>,                                 <span class="author_EN" id="zuozhe8_EN">
+Siqi Jing</span>,                                 <span class="author_EN" id="zuozhe9_EN">
+Liankang Ye</span>,                                 <span class="author_EN" id="zuozhe10_EN">
+Qihui Guo</span>,                                 <span class="author_EN" id="zuozhe11_EN">
+Xiang Ge</span><sup>*</sup><sup><a href="mailto:xge@gzu.edu.cn"><img title="xge@gzu.edu.cn" src="images/REemail.gif"/></a></sup>                        &nbsp;&nbsp;&nbsp;&nbsp;<a class="layout_arrows to_down"></a>
+</div>
+    
+		
+		<div class="layout_arrows_content">
+			<div class="affiliation_list">
+				<div>								Department of Materials and Metallurgy, Guizhou University, Guiyang 550025, China				</div>
+			</div>
+			<div class="article_meta_other">
+<div class="receivedate">
+Received 26 December 2023,  Received in revised form 18 February 2024,  Accepted 1 March 2024,  Available online 6 March 2024</div>
+
+
+
+<!-- 英文通讯作者简介 -->
+
+<!-- 英文共同作者 -->
+<div class="author"><sup>*</sup> Corresponding author.<br/>E-mail address: <a href="mailto:xge@gzu.edu.cn">xge@gzu.edu.cn</a> (X. Ge).</div>			</div>
+		</div>
+<!-- 英文摘要 -->
+    <span class="outline_anchor" level="Zhai_EN"></span>
+<div class="abs" style="MARGIN-TOP: 10px">
+<b>Abstract</b>: Conventional hydrometallurgy recycling process for treating wasted lithium-ion batteries (LIBs) typically results in the consumption of large amounts of corrosive leachates. Recent research on reusable leachate is expected to significantly improve the economic and environmental benefits, but is usually limited to specific and unique chemical reactions which could only apply to one type of metal elements. Herein, we report the co-extraction of multiple metal elements can be extracted without adding precipitates by mixed crystal co-precipitation, which enables the reusability of the leachate. We show that an oxalic acid (OA): choline chloride (ChCl): ethylene glycol (EG) type DES leachate system can leach transition metals from wasted LiNi<sub>x</sub>Co<sub>y</sub>Mn<sub>1-x-y</sub>O<sub>2</sub> (NCM) cathode materials with satisfactory efficiency (The time required for complete leaching at 120 ℃ is 1.5 h). The transition metals were then efficiently extracted (with a recovery efficiency of over 96% for all elements) by directly adding water without precipitants. Noteworthy, the leachate can be efficiently recovered by directly evaporating the added water. The successful realization of reusability of leachate for the synergistic extraction of multiple elements relies on the regulation of the mixed crystal co-precipitation coefficient, which is realized by rationally design the reaction condition (composition of leachate, temperature and time) and induces the extraction of originally soluble manganese element. Our strategy is expected to be generally applicable and highly competent for industrial applications.</div><!-- 英文关键词 -->
+<span class="outline_anchor" level="Guan_EN"></span>
+<div class="key"><span class="key_title outline_anchor1">Keywords</span>: 
+<span class="keyword">Lithium-ion batteries recycle</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">Reusable leachate</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">Deep eutectic solvent</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">Mixed crystal co-precipitation</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">Co-extraction</span>&nbsp;&nbsp;&nbsp;&nbsp;</div>
+ 
+		
+				<span class="paragraph_title outline_anchor" level=1>  </span>																		<p class="Ident-First-Line">With the widespread and large-scale application of LIBs, the quantity of End-of-Life (EoL) LIBs has been increasing rapidly [<span class="xref"><a href="#b1" ref-type="bibr">1</a></span>–<span class="xref"><a href="#b9" ref-type="bibr">9</a></span>]. Efficient recovery of valuable elements (particularly transition metals within the cathode materials) holds significant importance in terms of environmental protection, economic benefits, and resource utilization [<span class="xref"><a href="#b10" ref-type="bibr">10</a></span>–<span class="xref"><a href="#b15" ref-type="bibr">15</a></span>]. Hydrometallurgical methods for EoL-LIBs recycling have garnered increasing attention compared to pyrometallurgical recycling due to their lower energy consumption and less gas emissions [<span class="xref"><a href="#b16" ref-type="bibr">16</a></span>–<span class="xref"><a href="#b20" ref-type="bibr">20</a></span>]. The extraction process for transition metals in EoL-LIBs primarily consists of two steps: the leaching and the precipitation of specific elements using leachate [<span class="xref"><a href="#b21" ref-type="bibr">21</a></span>]. Conventional hydrometallurgical strategy usually consumes large amounts of highly corrosive leachate, which leads to safety and environmental concerns [<span class="xref"><a href="#b22" ref-type="bibr">22</a></span>]. It is highly desirable to develop reusable and mild leachate to improve the overall cost and prepare for the massive amounts of EoL-LIBs in the coming years [<span class="xref"><a href="#b23" ref-type="bibr">23</a></span>–<span class="xref"><a href="#b25" ref-type="bibr">25</a></span>]. However, realizing reusability is challenging because the fundamental mechanism for extracting specific elements in hydrometallurgical strategy involves the dissolution and the precipitation processes, during which the required elements can be separated from the wasted residues [<span class="xref"><a href="#b26" ref-type="bibr">26</a></span>–<span class="xref"><a href="#b30" ref-type="bibr">30</a></span>]. This necessitates the property of the leachate to be changed between two states: the elements can dissolve or precipitate in the leachate. Typical hydrometallurgical strategy relies on strong inorganic acid to dissolve the metal elements, as well as the subsequent addition of precipitants (usually alkaline or carbonate) to neutralize the leachate for precipitation [<span class="xref"><a href="#b21" ref-type="bibr">21</a></span>,<span class="xref"><a href="#b31" ref-type="bibr">31</a></span>-<span class="xref"><a href="#b34" ref-type="bibr">34</a></span>]. As a result, the leachate would irreversibly lose its capability for next-round leaching.</p>
+																																			<p class="Ident-First-Line">Recently, reusable leachate for recycling lithium cobalt oxide (LCO) has been reported, where the key is to reversibly control the solubility product (<i>K</i><sub>sp</sub>) of the cobalt element based on discovering specific chemical reaction pathways [<span class="xref"><a href="#b35" ref-type="bibr">35</a></span>]. Fundamentally, the controllable switching for the metal elements to change between the soluble and precipitated state can be realized without adding precipitants, thus maintaining the composition and property for the leachate and enabling reusability. Despite the successful demonstration of the above strategy for recycling LCO, this method relies on the specific property (controllable formation of specific metal complex species with opposite solubility product) of the cobalt element [<span class="xref"><a href="#b30" ref-type="bibr">30</a></span>,<span class="xref"><a href="#b36" ref-type="bibr">36</a></span>,<span class="xref"><a href="#b37" ref-type="bibr">37</a></span>]. Considering that many LIBs suppliers have been pursuing to decrease the usage of cobalt due to economic consideration, the extension to the simultaneous recycling of multiple elements using reusable leachate is calling for urgent development. LiNi<sub>x</sub>Co<sub>y</sub>Mn<sub>1-x-y</sub>O<sub>2</sub> (NCM) family materials represent the mainstream solution for a variety of high energy density LIBs [<span class="xref"><a href="#b38" ref-type="bibr">38</a></span>–<span class="xref"><a href="#b40" ref-type="bibr">40</a></span>]. However, unlike cobalt element, the extraction of other valuable element including nickel and manganese is challenging considering the requirement for achieving reusability of leachate (no precipitants allowed) [<span class="xref"><a href="#b41" ref-type="bibr">41</a></span>,<span class="xref"><a href="#b42" ref-type="bibr">42</a></span>]. Co-precipitation, which refers to the phenomenon that a normally soluble substance can be carried down upon the formation of a precipitate. This is expected to provide the possibility for the synergistic extraction of the originally soluble elements. The mechanism for co-precipitation includes mixed crystal co-precipitation, occlusion co-precipitation and adsorption co-precipitation [<span class="xref"><a href="#b43" ref-type="bibr">43</a></span>]. We propose that, if the extraction of originally soluble elements is proceeded without adding precipitants, but by the formation of the precipitated metal compound, precipitant-free extraction might be achieved.</p>
+																																			<p class="Ident-First-Line">Herein, we report the synergistic and complete recovery of Mn, Ni, Co elements from spent NCM materials where the reusability of leachate has been successfully achieved by regulating the mixed crystal co-precipitation coefficient of the leachate. An OA: ChCl: EG type deep eutectic solvent (DES) was designed as the leachate. DESs are a diverse range of solvents composed of hydrogen bond donors (HBD) and hydrogen bond acceptors (HBA) with cost-effectiveness, low toxicity, and biodegradability [<span class="xref"><a href="#b44" ref-type="bibr">44</a></span>–<span class="xref"><a href="#b46" ref-type="bibr">46</a></span>]. A variety of new chemical reaction pathway has been found in DESs compared with aqueous or organic solvents, which provides potential for developing effective hydrometallurgical recycling strategies [<span class="xref"><a href="#b18" ref-type="bibr">18</a></span>,<span class="xref"><a href="#b27" ref-type="bibr">27</a></span>,<span class="xref"><a href="#b47" ref-type="bibr">47</a></span>-<span class="xref"><a href="#b50" ref-type="bibr">50</a></span>]. The leachate can effectively dissolve the NCM materials at 90 ℃ for 4 h with a leaching efficiency of nearly 100%. Noteworthy, in this specific OA: ChCl: EG type DES, the subsequent addition of deionized water (DI-water) could lead to the co-extraction of the Ni, Co and Mn elements with extremely high efficiency (98.6%, 99.5%, and 96.9%). For comparison, without the existence of Co and Ni, pure Mn element could not be precipitated under similar condition. Meanwhile, compared to widely studied ChCl: OA type DES, the EG composition in our designed DES significantly improve the co-precipitation coefficient (0.746 in OA: ChCl: EG <i>vs.</i> 0.582 in OA: ChCl).This indicates that regulating the mixed crystal co-precipitation coefficient provides a viable approach for the extraction of multiple transition metal elements including those originally soluble elements without precipitants. The added DI-water can be evaporated to restore the reusability of the leachate. We show that identical leaching processes were observed over five repeated leaching/extraction cycles, which demonstrated the significant potential for repeated utilization of DES leachate. Furthermore, the precipitate obtained through mixed crystal co-precipitation was utilized as a precursor for the synthesis of active materials, demonstrating the establishment of closed-loop the recycling. The successful realization of reusable leachate for multi-elements recycling is expected to provide significant advancement for large-scale hydrometallurgical recycling of EoL-LIBs with cost and environmental effectiveness.</p>
+																																			<p class="Ident-First-Line">The characterization of the OA: ChCl: EG type DES are shown in Fig. S1 (Supporting information). In the NMR spectra, the hydroxyl group of ChCl shifts from 5.7 ppm to 6.5 ppm (Fig. S1a), and the carboxyl carbon atom of OA (161.35 ppm) undergoes splitting (Fig. S1b). These indicate the formation of hydrogen bonds which produce the shielding effect [<span class="xref"><a href="#b22" ref-type="bibr">22</a></span>]. Such superstructure of the DESs could produce unique reaction pathways for interacting with various kinds of metal compounds [<span class="xref"><a href="#b51" ref-type="bibr">51</a></span>]. The leaching process can be described using the shrinking-core model (Formulas S1-S4 in Supporting information). As evidenced with SEM images in <span class="xref"><a href="#Figure1" ref-type="fig">Fig. 1a</a></span> (pristine materials) and <span class="xref"><a href="#Figure1" ref-type="fig">Fig. 1b</a></span> (half-leached materials), the leaching process is accompanied with the collapse of the secondary particles and followed by shrinking-core reactions [<span class="xref"><a href="#b52" ref-type="bibr">52</a></span>]. Assuming that the elemental ratio of the ionic nickel, cobalt, and manganese dissolved in the solution corresponds to the elemental ratio in the pristine raw materials, and the leaching rate can be calculated by using UV–vis spectra to quantify the intensity of adsorption peak (without separating the adsorption signal from whether cobalt or nickel, and the divalent manganese ions do not show observable UV–vis signals in the detectable range of wavelength). By collecting the concentration data at various reaction conditions (different temperatures and times, <span class="xref"><a href="#Figure1" ref-type="fig">Figs. 1d</a></span>-<span class="xref"><a href="#Figure1" ref-type="fig">g</a></span> and Fig. S2 in Supporting information), the activation energy (<i>E</i><sub>a</sub>) of the reaction can be calculated to be 124.71 kJ/mol, indicating that the leaching reaction can be accelerated by simply increasing the temperature (<span class="xref"><a href="#Figure1" ref-type="fig">Fig. 1c</a></span>).</p>
+																																						<div class="figure outline_anchor">				
+						<div class="caption_title" style="display: none;">Figure 1</div> 
+						<table id="Figure1">
+							<tr>
+								<td width="50%">
+								<img src="PIC/s/ccl-36-5-109726-1.jpg" title="Click to view original" original="PIC/ccl-36-5-109726-1.jpg" />
+								</td>
+								<td align="left" valign="middle">							
+									<div class="figure-inline-download">
+									Download:
+									<ul> 
+									<li>
+									<div class="icon">
+									<a href="PIC/ccl-36-5-109726-1.jpg">JPG</a>
+									</div><a href="PIC/ccl-36-5-109726-1.jpg">larger image</a>
+									</li>
+									</ul>
+									</div> 
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2" align="left" >
+									<span class="FigText" id="Figure1"><b>Fig. 1.</b></span> The leaching kinetics of the NCM materials in the DES leachate: (a, b) The discard LiNi<sub>1/3</sub>Co<sub>1/3</sub>Mn<sub>1/3</sub>O<sub>2</sub> (D-NCM111) before and after leaching for 30 min, respectively. (c) UV-visible spectra of the leachates obtained at various extraction times at 80 ℃ (using DMSO as a diluent for DES). (d) The time-dependent variation of leaching efficiency at different temperatures. (e) The leaching efficiency under different conditions (60–90 ℃, 0–23 h). (f, g) The fitting of activation energy for the leaching reaction. 
+								</td>
+							</tr>
+						</table>
+					</div>
+                                    																															<p class="Ident-First-Line">The recycling process involves the leaching and extraction of metal elements as well as the recovery of the leaching solution (Fig. S3 in Supporting information). The co-extraction of the dissolved metal elements without adding precipitants is the key for maintaining the reusability of the leaching. We show case the mixed crystal co-precipitation strategy can be used for the co-extraction of the nickel, cobalt and manganese ions from the solution. After the leaching process, an appropriate amount of DI-water (twice the mass of DES) is added. With the addition of DI-water, cobalt and nickel ions have been reported to form MC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O (M = Ni, Co) and would precipitate out from the solution at a precipitation rate ranging from 79% to 99% [<span class="xref"><a href="#b22" ref-type="bibr">22</a></span>]. However, pure manganese ions would stay as the soluble state in the OA: ChCl: EG system (Fig. S4 in Supporting information). Herein, we demonstrate that for the leachate containing the mixed metal ions, the formation of the mixed crystal co-precipitation would guide the co-extraction of the metal elements (even for the originally soluble manganese ions). We propose a mixed crystal co-precipitation formation equation as follows (the derivation process is detailed in Supporting information) [<span class="xref"><a href="#b43" ref-type="bibr">43</a></span>]:</p>
+																																			<table style="width:100%;">
+							<tr>
+								<td align="center">
+									<img src="PIC/ccl-36-5-109726-E1.jpg"></img>
+								</td>
+								<td style="width:60px;"> (1) </td>							</tr>
+						</table>
+																																			<p class="Ident-First-Line">where <i>L</i>(<i>xx</i>) is the content of <i>xx</i> in the solution, <i>T</i>(<i>xx</i>) is the total amount of <i>xx</i>, and λ represents mixed crystal co-precipitation coefficient.</p>
+																																			<p class="Ident-First-Line"><span class="xref"><a href="#Figure2" ref-type="fig">Fig. 2a</a></span> illustrates that the mixed crystal co-precipitation coefficient (λ) determines the precipitation efficiency of manganese. The mixed crystal co-precipitation coefficient is a function of various parameters such as temperature, time, concentration of precipitant, solvent system, etc. Indicates that λ is difficult to be theoretically predicted [<span class="xref"><a href="#b53" ref-type="bibr">53</a></span>,<span class="xref"><a href="#b54" ref-type="bibr">54</a></span>]. For the OA: ChCl: EG leachate system, the SEM-EDS (<span class="xref"><a href="#Figure2" ref-type="fig">Fig. 2c</a></span> and Fig. S5 in Supporting information) of the precipitated particle indicates that manganese could precipitate with the existence of nickel and cobalt elements. The precipitation efficiencies of nickel, cobalt, and manganese are 98.6%, 99.5%, and 96.9%, respectively, at 30 ℃ for 12 h (<span class="xref"><a href="#Figure2" ref-type="fig">Fig. 2b</a></span>), which indicates that the λ can be regulated to close to 1 under the optimized condition. Noteworthy, without EG, the precipitation efficiency of manganese in OA: ChCl leachate system is only 75.8% at 30 ℃ for 12 h (<span class="xref"><a href="#Figure2" ref-type="fig">Fig. 2d</a></span>), indicating the elegant design of the composition for the leachate is critical for the highly efficient co-extraction. XRD and XPS have been used to characterize the structure of the mixed crystal co-precipitation. XRD pattern (Fig. S6 in Supporting information) of the mixed crystal co-precipitation shows the consistent feature peaks as the standard card with no impurities. XPS spectra (<span class="xref"><a href="#Figure2" ref-type="fig">Fig. 2d</a></span>) curve fitting of the Ni 2p, Co 2p and Mn 2p further confirm the composition of the mixed crystal co-precipitation is MC<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O (M = Ni, Co, Mn) [<span class="xref"><a href="#b55" ref-type="bibr">55</a></span>].</p>
+																																						<div class="figure outline_anchor">				
+						<div class="caption_title" style="display: none;">Figure 2</div> 
+						<table id="Figure2">
+							<tr>
+								<td width="50%">
+								<img src="PIC/s/ccl-36-5-109726-2.jpg" title="Click to view original" original="PIC/ccl-36-5-109726-2.jpg" />
+								</td>
+								<td align="left" valign="middle">							
+									<div class="figure-inline-download">
+									Download:
+									<ul> 
+									<li>
+									<div class="icon">
+									<a href="PIC/ccl-36-5-109726-2.jpg">JPG</a>
+									</div><a href="PIC/ccl-36-5-109726-2.jpg">larger image</a>
+									</li>
+									</ul>
+									</div> 
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2" align="left" >
+									<span class="FigText" id="Figure2"><b>Fig. 2.</b></span> Characterization of the mixed crystal co-precipitation. (a) The regulation of co-precipitation coefficient is the key for highly efficient precipitation of manganese based on mixed crystal theory. (b) The precipitation efficiency of nickel, cobalt, and manganese elements at different temperatures. (c) The ratio of elements on the surface of the mixed crystal co-precipitation forming process quantified by EDS. (d) Comparison of precipitation efficiency between OA: ChCl: EG and OA: ChCl types DES systems (30 ℃). (e) XPS spectra of the precipitate. 
+								</td>
+							</tr>
+						</table>
+					</div>
+                                    																															<p class="Ident-First-Line">Compared to conventional extraction strategy using precipitants, the extraction of metal ions realized by mixed crystal co-precipitation could avoid the precipitants, thus maintaining the composition and structure of the leachate to the maximum (only the OA species is consumed, Eqs. S1 and S2 in Supporting information). This could potentially provide the possibility for the leachate to be restored by directly evaporating the added DI-water. The <sup>13</sup>C NMR spectra of the unrepaired DES (the leachate after extracting the metal elements and evaporating the added DI-water content, <span class="xref"><a href="#Figure3" ref-type="fig">Fig. 3a</a></span>) shows that the intensity for the signal at 160 ppm significantly reduced and the peak at 6.5 ppm in the <sup>1</sup>H NMR spectra (Fig. S7 in Supporting information) is shifted to 5.6 ppm. The FTIR spectra (<span class="xref"><a href="#Figure3" ref-type="fig">Fig. 3b</a></span>) shows the intensity of the peak at 1741 cm<sup>−1</sup> (<i>ν</i><sub>C=O</sub> of OA) for the unrepaired DES decreased. Other NMR and FTIR signals are completely consistent with the pristine DES, indicating that the content of OA in the DES is decreased while no impurities are introduced during the entire recovery process. It can be seen from the leaching reaction (Eqs. S1 and S2) that only OA is consumed during the leaching process. This indicates that DES can be repaired by adding an appropriate amount of OA to achieve good reusability of the leachate, and the amount of OA needed to be added was determining by the sodium hydroxide (NaOH) titration. The digital photographs of pristine DES, unrepaired DES and repaired DES are shown in Fig. S8 (Supporting information). The appearance of the unrepaired DES is completely consistent with pristine DES after adding the OA. For the repeatedly used leachate (5 cycling), the leaching efficiency (<span class="xref"><a href="#Figure3" ref-type="fig">Fig. 3c</a></span>), precipitation efficiency (Fig. S9 in Supporting information), FTIR and NMR spectra (<span class="xref"><a href="#Figure3" ref-type="fig">Figs. 3d</a></span>–<span class="xref"><a href="#Figure3" ref-type="fig">f</a></span>) show no observable changes, indicating ideal capability for the leachate to function repeatedly. After multiple cycles of leaching, the content of lithium ions in the leachate would gradually accumulate, providing a favorable condition to extract lithium with high efficiency. Based on the principle that lithium oxalate has low solubility within ethanol at low temperature, we added ethanol to the lithium-enriched leachate and precipitated lithium oxalate by lowering the temperature to achieve lithium extraction (Fig. S10 in Supporting information). The time required for complete leaching using leachate under different cycles is almost the same (<span class="xref"><a href="#Figure3" ref-type="fig">Fig. 3c</a></span>), indicating that the accumulation of lithium ions in the leachate show no observable influence on the leaching efficiency [<span class="xref"><a href="#b56" ref-type="bibr">56</a></span>].</p>
+																																						<div class="figure outline_anchor">				
+						<div class="caption_title" style="display: none;">Figure 3</div> 
+						<table id="Figure3">
+							<tr>
+								<td width="50%">
+								<img src="PIC/s/ccl-36-5-109726-3.jpg" title="Click to view original" original="PIC/ccl-36-5-109726-3.jpg" />
+								</td>
+								<td align="left" valign="middle">							
+									<div class="figure-inline-download">
+									Download:
+									<ul> 
+									<li>
+									<div class="icon">
+									<a href="PIC/ccl-36-5-109726-3.jpg">JPG</a>
+									</div><a href="PIC/ccl-36-5-109726-3.jpg">larger image</a>
+									</li>
+									</ul>
+									</div> 
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2" align="left" >
+									<span class="FigText" id="Figure3"><b>Fig. 3.</b></span> Reusability of DES: (a) The <sup>13</sup>C NMR spectra and (b) FT-IR of pure DES and DES after extracting the metal elements and evaporating the DI-water (unrepaired DES), respectively. (c) The required leaching time for complete leaching under different conditions (80–120 ℃, 1–5 cycles). (d) The FT-IR, (e) <sup>13</sup>C NMR spectra, and (f) <sup>1</sup>H NMR spectra of DES (has repaired) after multiple leaching cycles at 80 ℃. 
+								</td>
+							</tr>
+						</table>
+					</div>
+                                    																															<p class="Ident-First-Line">The precipitated powder can be used as the raw material to regenerate the NMC materials. TG-DSC was used to study the thermal properties of mixed crystal co-precipitation. The crystal begins to decompose around 300 ℃ (Fig. S11 in Supporting information) and reacts with LiOH in the range of 500–900 ℃ (Fig. S12 in Supporting information). Based on this, the obtained mixed crystal co-precipitation was calcined at 400 ℃ to obtain the precursor (Eq. S3 in Supporting information). Then, an appropriate amount of LiOH (110% the required molar ratio normalized to transition metal elements) was added and ground evenly. The mixture was then heated at 900 ℃ (Eq. S4 in Supporting information) for 12 h to obtain the regenerated NCM materials (R-NCM). The R-NCM and commercial pristine NCM111 materials (P-NCM111) were characterized by XPS (Fig. S13 in Supporting information) and XRD (<span class="xref"><a href="#Figure4" ref-type="fig">Fig. 4a</a></span>) and show identical signals, indicating the successful closed-loop recycling of the NCM materials (the impurity peak at 25° was caused by the impurity which was difficult to determine the composition). The R-NCM and P-NCM111 were assembled with lithium foil as the counter electrode into a half cell for electrochemical performance testing. The EIS (<span class="xref"><a href="#Figure4" ref-type="fig">Fig. 4b</a></span>) and CV (<span class="xref"><a href="#Figure4" ref-type="fig">Figs. 4c</a></span> and <span class="xref"><a href="#Figure4" ref-type="fig">d</a></span>) spectra of the R-NCM has similar redox pairs and impedance with the commercial NCM111 materials, indicating the electrochemical kinetics of the recycled P-NCM is similar to the P-NCM111. As shown in (<span class="xref"><a href="#Figure4" ref-type="fig">Fig. 4e</a></span>), at the current density of 0.2 C and voltage range of 2.8–4.3 V, the R-NCM shows an initial discharge capacity of 128.8 mAh/g. After 100 cycles, it retains 99.1% of its initial capacity. This indicates that R-NCM has good capacity retention and high commercial value.</p>
+																																						<div class="figure outline_anchor">				
+						<div class="caption_title" style="display: none;">Figure 4</div> 
+						<table id="Figure4">
+							<tr>
+								<td width="50%">
+								<img src="PIC/s/ccl-36-5-109726-4.jpg" title="Click to view original" original="PIC/ccl-36-5-109726-4.jpg" />
+								</td>
+								<td align="left" valign="middle">							
+									<div class="figure-inline-download">
+									Download:
+									<ul> 
+									<li>
+									<div class="icon">
+									<a href="PIC/ccl-36-5-109726-4.jpg">JPG</a>
+									</div><a href="PIC/ccl-36-5-109726-4.jpg">larger image</a>
+									</li>
+									</ul>
+									</div> 
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2" align="left" >
+									<span class="FigText" id="Figure4"><b>Fig. 4.</b></span> Properties of regenerated NCM materials: (a) XRD spectrum. (b) Electrochemical impedance. (c, d) CV curves for the regenerated and commercial NCM111 materials (R-NCM &amp; P-NCM111), respectively. (e) Cycle test for the R-NCM and P-NCM111. 
+								</td>
+							</tr>
+						</table>
+					</div>
+                                    																															<p class="Ident-First-Line">Based on the mixed crystal co-precipitation mechanism, we have realized the closed-loop recycling of various metal elements using reusable leachate (Fig. S14 in Supporting information) which is expected to provide various advantages. The process of this recycling strategy is simple, convenient for industrialization, and generates minimum wastewater or harmful gas. We have further performed multiscale comparison with the traditional hydrometallurgy and pyrometallurgy strategies (<span class="xref"><a href="#Figure5" ref-type="fig">Figs. 5a</a></span> and <span class="xref"><a href="#Figure5" ref-type="fig">b</a></span>) (environment friendliness, which is evaluated based on the pollution like wastewater and toxic gas emission; safety, which is evaluated based on the chemical hazard, reaction temperature, danger of manual operation and so on; economic benefit, which is evaluated based on the cost and revenue for the entire recovery process; scalability, which is derived from the potential application of these strategies in industry; and the material recovery rate is evaluate based on the experimental data). This strategy has significant advantages in terms of energy consumption (Fig. S15a in Supporting information), economic benefits (<span class="xref"><a href="#Figure5" ref-type="fig">Fig. 5c</a></span>) and environmental impact (Fig. S15b in Supporting information) [<span class="xref"><a href="#b57" ref-type="bibr">57</a></span>–<span class="xref"><a href="#b63" ref-type="bibr">63</a></span>]. The above advantages are expected to provide competent road maps for pushing the frontiers of recycling EoL-LIBs.</p>
+																																						<div class="figure outline_anchor">				
+						<div class="caption_title" style="display: none;">Figure 5</div> 
+						<table id="Figure5">
+							<tr>
+								<td width="50%">
+								<img src="PIC/s/ccl-36-5-109726-5.jpg" title="Click to view original" original="PIC/ccl-36-5-109726-5.jpg" />
+								</td>
+								<td align="left" valign="middle">							
+									<div class="figure-inline-download">
+									Download:
+									<ul> 
+									<li>
+									<div class="icon">
+									<a href="PIC/ccl-36-5-109726-5.jpg">JPG</a>
+									</div><a href="PIC/ccl-36-5-109726-5.jpg">larger image</a>
+									</li>
+									</ul>
+									</div> 
+								</td>
+							</tr>
+							<tr>
+								<td colspan="2" align="left" >
+									<span class="FigText" id="Figure5"><b>Fig. 5.</b></span> Multiscale assessment of various existing road maps. (a) Comparison of advantages and disadvantages of different recycling approaches. The figure is made based on the data of Ref. [<span class="xref"><a href="#b1" ref-type="bibr">1</a></span>,<span class="xref"><a href="#b59" ref-type="bibr">59</a></span>–<span class="xref"><a href="#b63" ref-type="bibr">63</a></span>]. (b) Comprehensive comparison of different parameters for various recycling approaches. The figure is made based on the data of Ref. [<span class="xref"><a href="#b44" ref-type="bibr">44</a></span>,<span class="xref"><a href="#b60" ref-type="bibr">60</a></span>–<span class="xref"><a href="#b63" ref-type="bibr">63</a></span>]. (c) Economic comparison of different recycling approaches [<span class="xref"><a href="#b64" ref-type="bibr">64</a></span>]. 
+								</td>
+							</tr>
+						</table>
+					</div>
+                                    																															<p class="Ident-First-Line">In summary, based on mixed crystal co-precipitation, the ternary transition metal elements in EoL-LIBs can be synergistically extracted without adding precipitants, thus realizing reusability for the leachate. We demonstrate that the OA: ChCl: EG type DES is a highly efficient leachate that can completely leach NCM111 at 120 ℃ for 1.5 h with <i>RS</i>/<i>L</i> = 20. The subsequent extraction is achieved by adding DI-water, which controllably change the reaction pathway and leads to the co-precipitation of nickel, cobalt, and manganese with a precipitation efficiency of 98.6%, 99.5%, and 96.9%, respectively. After filtrating out the solids, the leachate can be reused for the next-round leaching process after directly evaporating the DI-water and the addition of small amount of the OA component. The strategy presented here has fundamentally improved the recycling process for extracting multiple metal elements without adding precipitate to achieve reusability of the leachate, which is expected to push the frontiers for the practical recycling of EoL-LIBs with higher economic benefits.</p>
+																								
+			<span class="paragraph_title outline_anchor" level=1>  Declaration of competing interest</span>																		<p class="Ident-First-Line">The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p>
+																								
+			<span class="paragraph_title outline_anchor" level=1>  Acknowledgments</span>																		<p class="Ident-First-Line">This work was supported by The National Natural Science Foundation of China (No. 52262030) and Natural Science Research Project of Guizhou Provincial Department of Education (No. [2022]041).</p>
+																								
+			<span class="paragraph_title outline_anchor" level=1>  Supplementary materials</span>																		<p class="Ident-First-Line">Supplementary material associated with this article can be found, in the online version, at doi:<a target="_blank" href="http://dx.doi.org/10.1016/j.cclet.2024.109726">10.1016/j.cclet.2024.109726</a>.</p>
+																								
+		  
+</div> 
+<div class="article_reference"> 
+<span class="outline_anchor article_reference_title"><b>References</b></span><div class="clear"></div> 
+<table> 
+    <tr id="b1">
+                <td class="label"><span>[1]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    G. Harper, R. Sommerville, E. Kendrick, et al., Nature 575  (2019) 75-86. <a href="http://dx.doi.org/10.1038/s41586-019-1682-5" target="_blank" title="点击浏览原文">DOI:10.1038/s41586-019-1682-5</a>        </div></td></tr>
+    <tr id="b2">
+                <td class="label"><span>[2]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    H.J. Peng, J.Q. Huang, X.B. Cheng, et al., Adv. Energy Mater. 7  (2017) 1700260.        </div></td></tr>
+    <tr id="b3">
+                <td class="label"><span>[3]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    D.M. Li, B. Zhang, X. Ou, et al., Chin. Chem. Lett. 32  (2021) 2333-2337.        </div></td></tr>
+    <tr id="b4">
+                <td class="label"><span>[4]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    M. Du, J.Z. Guo, S.H. Zheng, et al., Chin. Chem. Lett. 34  (2023) 107706.        </div></td></tr>
+    <tr id="b5">
+                <td class="label"><span>[5]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Yan, T. Li, Y. Xiong, et al., Energy Storage Mater. 36  (2021) 213-221.        </div></td></tr>
+    <tr id="b6">
+                <td class="label"><span>[6]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Yan, Q. Guo, W. Huang, et al., Carbon Neutralization 2  (2023) 300-309. <a href="http://dx.doi.org/10.1002/cnl2.55" target="_blank" title="点击浏览原文">DOI:10.1002/cnl2.55</a>        </div></td></tr>
+    <tr id="b7">
+                <td class="label"><span>[7]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    S. Jing, X. Yan, Y. Xiong, et al., J. Energy Chem. 84  (2023) 34-40.        </div></td></tr>
+    <tr id="b8">
+                <td class="label"><span>[8]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Ge, S.K. Cao, Z.S. Lv, et al., Adv. Mater. 34  (2022) 2206797.        </div></td></tr>
+    <tr id="b9">
+                <td class="label"><span>[9]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    J.W. Liu, M. Yue, S.Q. Wang, et al., Adv. Funct. Mater. 33  (2023) 2214432.        </div></td></tr>
+    <tr id="b10">
+                <td class="label"><span>[10]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    V. Srivastava, V. Rantala, P. Mehdipour, et al., Chem. Eng. J. 474  (2023) 145822.        </div></td></tr>
+    <tr id="b11">
+                <td class="label"><span>[11]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    J.F. Zhang, J.T. Zou, D. He, et al., Green Chem. 25  (2023) 6057-6066. <a href="http://dx.doi.org/10.1039/d3gc00116d" target="_blank" title="点击浏览原文">DOI:10.1039/d3gc00116d</a>        </div></td></tr>
+    <tr id="b12">
+                <td class="label"><span>[12]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    M. Du, K.D. Du, J.Z. Guo, et al., Rare Met. 42  (2023) 1603-1613. <a href="http://dx.doi.org/10.1007/s12598-022-02230-8" target="_blank" title="点击浏览原文">DOI:10.1007/s12598-022-02230-8</a>        </div></td></tr>
+    <tr id="b13">
+                <td class="label"><span>[13]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y.F. Meng, H.J. Liang, C.D. Zhao, et al., J. Energy Chem. 64  (2022) 166-171.        </div></td></tr>
+    <tr id="b14">
+                <td class="label"><span>[14]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X.X. Zhao, X.T. Wang, J.Z. Guo, et al., Adv. Mater. 36  (2024) 2308927.        </div></td></tr>
+    <tr id="b15">
+                <td class="label"><span>[15]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Liu, R. Wang, S. Liu, et al., Adv. Energy Mater. 13  (2023) 2302987.        </div></td></tr>
+    <tr id="b16">
+                <td class="label"><span>[16]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    R. Kumar, S. Chakrabortty, P. Chakrabortty, et al., Chem. Eng. J. 470  (2023) 144169.        </div></td></tr>
+    <tr id="b17">
+                <td class="label"><span>[17]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    G. Liang, J. Zhang, H. Liu, et al., ACS Sustain. Chem. Eng. 11  (2023) 12484-12493. <a href="http://dx.doi.org/10.1021/acssuschemeng.3c00343" target="_blank" title="点击浏览原文">DOI:10.1021/acssuschemeng.3c00343</a>        </div></td></tr>
+    <tr id="b18">
+                <td class="label"><span>[18]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    M. Wang, Z. Xu, S. Dutta, et al., One Earth 6  (2023) 1400-1413.        </div></td></tr>
+    <tr id="b19">
+                <td class="label"><span>[19]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    M. Gutsch, J. Leker, Appl. Energy 353  (2024) 122132.        </div></td></tr>
+    <tr id="b20">
+                <td class="label"><span>[20]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y.E. Milian, N. Jamett, C. Cruz, et al., Sci. Total Environ. 910  (2023) 168543.        </div></td></tr>
+    <tr id="b21">
+                <td class="label"><span>[21]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    A. Porvali, M. Aaltonen, S. Ojanen, et al., Resour. Conserv. Recycl. 142  (2019) 257-266.        </div></td></tr>
+    <tr id="b22">
+                <td class="label"><span>[22]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Chang, M. Fan, C.F. Gu, et al., Angew. Chem. Int. Ed. 61  (2022) e202202558.        </div></td></tr>
+    <tr id="b23">
+                <td class="label"><span>[23]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    W. Mrozik, M.A. Rajaeifar, O. Heidrich, et al., Energy Environ. Sci. 14  (2021) 6099-6121. <a href="http://dx.doi.org/10.1039/d1ee00691f" target="_blank" title="点击浏览原文">DOI:10.1039/d1ee00691f</a>        </div></td></tr>
+    <tr id="b24">
+                <td class="label"><span>[24]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Zheng, Z. Zhu, X. Lin, et al., Engineering 4  (2018) 361-370.        </div></td></tr>
+    <tr id="b25">
+                <td class="label"><span>[25]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    D.J. Garole, R. Hossain, V.J. Garole, et al., ChemSusChem 13  (2020) 3079-3100. <a href="http://dx.doi.org/10.1002/cssc.201903213" target="_blank" title="点击浏览原文">DOI:10.1002/cssc.201903213</a>        </div></td></tr>
+    <tr id="b26">
+                <td class="label"><span>[26]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    C. Ma, M. Svärd, K. Forsberg, Resour. Conserv. Recycl. 186  (2022) 106579.        </div></td></tr>
+    <tr id="b27">
+                <td class="label"><span>[27]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    A. Zhu, X. Bian, W. Han, et al., Resour. Conserv. Recycl. 188  (2023) 106690.        </div></td></tr>
+    <tr id="b28">
+                <td class="label"><span>[28]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    P.G. Schiavi, P. Altimari, M. Branchi, et al., Chem. Eng. J. 417  (2021) 129249.        </div></td></tr>
+    <tr id="b29">
+                <td class="label"><span>[29]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    P.G. Schiavi, P. Altimari, E. Sturabotti, et al., ChemSusChem 15  (2022) e202200966.        </div></td></tr>
+    <tr id="b30">
+                <td class="label"><span>[30]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Zeng, J. Li, B. Shen, J. Hazard. Mater. 295  (2015) 112-118.        </div></td></tr>
+    <tr id="b31">
+                <td class="label"><span>[31]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Chen, H. Ma, C. Luo, et al., J. Hazard. Mater. 326  (2017) 77-86.        </div></td></tr>
+    <tr id="b32">
+                <td class="label"><span>[32]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    R. Golmohammadzadeh, F. Faraji, F. Rashchi, Resour. Conserv. Recycl. 136  (2018) 418-435.        </div></td></tr>
+    <tr id="b33">
+                <td class="label"><span>[33]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    S. Barik, G. Prabaharan, L. Kumar, J. Cleaner Prod. 147  (2017) 37-43.        </div></td></tr>
+    <tr id="b34">
+                <td class="label"><span>[34]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Guo, F. Li, H. Zhu, et al., Waste Manage. 51  (2016) 227-233.        </div></td></tr>
+    <tr id="b35">
+                <td class="label"><span>[35]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    T. Li, Y. Xiong, X. Yan, et al., J. Energy Chem. 72  (2022) 532-538.        </div></td></tr>
+    <tr id="b36">
+                <td class="label"><span>[36]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    C. Liu, P. Liu, H. Xu, et al., Resour. Conserv. Recycl. 190  (2023) 106782.        </div></td></tr>
+    <tr id="b37">
+                <td class="label"><span>[37]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    A. Verma, G.H. Johnson, D.R. Corbin, et al., ACS Sustain. Chem. Eng. 8  (2020) 6100-6108. <a href="http://dx.doi.org/10.1021/acssuschemeng.0c01128" target="_blank" title="点击浏览原文">DOI:10.1021/acssuschemeng.0c01128</a>        </div></td></tr>
+    <tr id="b38">
+                <td class="label"><span>[38]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    J. Tan, Q. Wang, S. Chen, et al., Energy Storage Mater. 41  (2021) 380-394. <a href="http://dx.doi.org/10.3390/rel12060380" target="_blank" title="点击浏览原文">DOI:10.3390/rel12060380</a>        </div></td></tr>
+    <tr id="b39">
+                <td class="label"><span>[39]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    S. Refly, O. Floweri, T.R. Mayangsari, et al., ACS Sustain. Chem. Eng. 8  (2020) 16104-16114. <a href="http://dx.doi.org/10.1021/acssuschemeng.0c01006" target="_blank" title="点击浏览原文">DOI:10.1021/acssuschemeng.0c01006</a>        </div></td></tr>
+    <tr id="b40">
+                <td class="label"><span>[40]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    L. Yu, X. Liu, S. Feng, et al., Chem. Eng. J. 476  (2023) 146733.        </div></td></tr>
+    <tr id="b41">
+                <td class="label"><span>[41]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    A.R. Carreira, A. Nogueira, A.P. Crema, et al., Chem. Eng. J. 475  (2023) 146374.        </div></td></tr>
+    <tr id="b42">
+                <td class="label"><span>[42]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    M. Fan, X. Chang, Q. Meng, et al., SusMat 1  (2021) 241-254. <a href="http://dx.doi.org/10.1002/sus2.16" target="_blank" title="点击浏览原文">DOI:10.1002/sus2.16</a>        </div></td></tr>
+    <tr id="b43">
+                <td class="label"><span>[43]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    I. Kolthoff, J. Chem. Phys. 36  (2002) 860-881.        </div></td></tr>
+    <tr id="b44">
+                <td class="label"><span>[44]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    M.K. Tran, M.T.F. Rodrigues, K. Kato, et al., Nat. Energy 4  (2019) 339-345. <a href="http://dx.doi.org/10.1038/s41560-019-0368-4" target="_blank" title="点击浏览原文">DOI:10.1038/s41560-019-0368-4</a>        </div></td></tr>
+    <tr id="b45">
+                <td class="label"><span>[45]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Fan, Y. Kong, P. Jiang, et al., Chem. Eng. J. 463  (2023) 142278.        </div></td></tr>
+    <tr id="b46">
+                <td class="label"><span>[46]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Hua, Y. Sun, F. Yan, et al., Chem. Eng. J. 436  (2022) 133200.        </div></td></tr>
+    <tr id="b47">
+                <td class="label"><span>[47]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    F. Huang, T. Li, X. Yan, et al., ACS Omega 7  (2022) 11452-11459. <a href="http://dx.doi.org/10.1021/acsomega.2c00742" target="_blank" title="点击浏览原文">DOI:10.1021/acsomega.2c00742</a>        </div></td></tr>
+    <tr id="b48">
+                <td class="label"><span>[48]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Z. Wang, S. Li, T. Li, et al., Min. Metall. Explor. 39  (2022) 2149-2165. <a href="http://dx.doi.org/10.1007/s42461-022-00660-7" target="_blank" title="点击浏览原文">DOI:10.1007/s42461-022-00660-7</a>        </div></td></tr>
+    <tr id="b49">
+                <td class="label"><span>[49]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Chen, Y. Wang, Y. Bai, et al., ACS Sustain. Chem. Eng. 9  (2021) 12940-12948. <a href="http://dx.doi.org/10.1021/acssuschemeng.1c04220" target="_blank" title="点击浏览原文">DOI:10.1021/acssuschemeng.1c04220</a>        </div></td></tr>
+    <tr id="b50">
+                <td class="label"><span>[50]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    X. Ge, C. Gu, X. Wang, et al., J. Mater. Chem. A 5  (2017) 8209-8229.        </div></td></tr>
+    <tr id="b51">
+                <td class="label"><span>[51]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    N.R. Rodriguez, A. van den Bruinhorst, L.J. Kollau, et al., ACS Sustain. Chem. Eng. 7  (2019) 11521-11528.        </div></td></tr>
+    <tr id="b52">
+                <td class="label"><span>[52]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    L. Li, Y. Bian, X. Zhang, et al., Waste Manage. 71  (2018) 362-371. <a href="http://dx.doi.org/10.13110/marvelstales.32.2.0362" target="_blank" title="点击浏览原文">DOI:10.13110/marvelstales.32.2.0362</a>        </div></td></tr>
+    <tr id="b53">
+                <td class="label"><span>[53]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    H.A. Doerner, W.M. Hoskins, J. Am. Chem. Soc. 47  (1925) 662-675. <a href="http://dx.doi.org/10.1021/ja01680a010" target="_blank" title="点击浏览原文">DOI:10.1021/ja01680a010</a>        </div></td></tr>
+    <tr id="b54">
+                <td class="label"><span>[54]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    H. Dong, G.M. Koenig, CrystEngComm 22  (2020) 1514-1530. <a href="http://dx.doi.org/10.1039/c9ce00679f" target="_blank" title="点击浏览原文">DOI:10.1039/c9ce00679f</a>        </div></td></tr>
+    <tr id="b55">
+                <td class="label"><span>[55]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Luo, L. Ou, C. Yin, Sci. Total Environ. 875  (2023) 162567.        </div></td></tr>
+    <tr id="b56">
+                <td class="label"><span>[56]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    T. Hu, T. Li, X. Liu, et al., Green Chem. 26  (2024) 2653-2660. <a href="http://dx.doi.org/10.1039/d3gc04166b" target="_blank" title="点击浏览原文">DOI:10.1039/d3gc04166b</a>        </div></td></tr>
+    <tr id="b57">
+                <td class="label"><span>[57]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    J. You, Z. Qin, G. Wang, et al., J. Clean. Prod. 428  (2023) 139488.        </div></td></tr>
+    <tr id="b58">
+                <td class="label"><span>[58]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Lan, X. Li, G. Zhou, et al., Adv. Sci. 11  (2024) e2304425.        </div></td></tr>
+    <tr id="b59">
+                <td class="label"><span>[59]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Y. Tao, C.D. Rahn, L.A. Archer, et al., Sci. Adv. 7  (2021) eabi7633.        </div></td></tr>
+    <tr id="b60">
+                <td class="label"><span>[60]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    K. Du, E.H. Ang, X. Wu, et al., Energy Environ. Mater. 5  (2022) 1012-1036. <a href="http://dx.doi.org/10.1002/eem2.12271" target="_blank" title="点击浏览原文">DOI:10.1002/eem2.12271</a>        </div></td></tr>
+    <tr id="b61">
+                <td class="label"><span>[61]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    D. Song, J. Yu, M. Wang, et al., Energy Storage Mater. 61  (2023) 102870.        </div></td></tr>
+    <tr id="b62">
+                <td class="label"><span>[62]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    J.B. Dunn, L. Gaines, J.C. Kelly, et al., Energy Environ. Sci. 8  (2015) 158-168.        </div></td></tr>
+    <tr id="b63">
+                <td class="label"><span>[63]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    C.M. Costa, J.C. Barbosa, R. Gonçalves, et al., Energy Storage Mater. 37  (2021) 433-465.        </div></td></tr>
+    <tr id="b64">
+                <td class="label"><span>[64]</span></td>        <td class="citation"><div class="ckwxbreak">
+
+
+    Z. Chen, R. Feng, W. Wang, et al., Nat. Commun. 14  (2023) 4648.        </div></td></tr>
+</table></div>	</div>
+  </div>
+ </div> 
+ <IFRAME id="Bottom" border=0 src="bottom.htm" scrolling=no frameborder=0 width="100%" > </IFRAME>  
+ </div>
+</div> 
+<div id="pageftr"></div>
+</div>
+		<input type="hidden" id="resourceLink" value=""/>
+</html>
