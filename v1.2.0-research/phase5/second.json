@@ -1,0 +1,199 @@
+{
+  "summary": {
+    "old": 1678,
+    "new": 1357,
+    "called": 14,
+    "old_hit": 13,
+    "new_hit": 11,
+    "total": 14177
+  },
+  "rows": [
+    {
+      "key": "R1-P01",
+      "task": "manuscript_draft",
+      "old": 85,
+      "new": 85,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K04-3d3c854572bde7"
+      ]
+    },
+    {
+      "key": "R1-P01",
+      "task": "manuscript_polish",
+      "old": 132,
+      "new": 80,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K01-453fa1058768d5"
+      ]
+    },
+    {
+      "key": "R1-P02",
+      "task": "manuscript_draft",
+      "old": 128,
+      "new": 128,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K04-3d3c854572bde7",
+        "K04-0c52be8afa4c5d"
+      ]
+    },
+    {
+      "key": "R1-P02",
+      "task": "manuscript_polish",
+      "old": 117,
+      "new": 72,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K01-63ec53d9f71a86"
+      ]
+    },
+    {
+      "key": "R1-P03",
+      "task": "manuscript_draft",
+      "old": 128,
+      "new": 128,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K04-0c52be8afa4c5d",
+        "K04-3d3c854572bde7"
+      ]
+    },
+    {
+      "key": "R1-P03",
+      "task": "manuscript_polish",
+      "old": 115,
+      "new": 72,
+      "called": true,
+      "old_hit": true,
+      "new_hit": false,
+      "status": "ok",
+      "ids": [
+        "K07-3963041e579297"
+      ]
+    },
+    {
+      "key": "R1-P04",
+      "task": "manuscript_draft",
+      "old": 133,
+      "new": 133,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K02-3be39dd2b6c4a4",
+        "K04-3d3c854572bde7"
+      ]
+    },
+    {
+      "key": "R1-P04",
+      "task": "manuscript_polish",
+      "old": 116,
+      "new": 73,
+      "called": true,
+      "old_hit": false,
+      "new_hit": false,
+      "status": "ok",
+      "ids": [
+        "K07-276a15c8dbcbbb"
+      ]
+    },
+    {
+      "key": "R1-P05",
+      "task": "manuscript_draft",
+      "old": 155,
+      "new": 155,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K04-3d3c854572bde7",
+        "K04-69bb736320e966"
+      ]
+    },
+    {
+      "key": "R1-P05",
+      "task": "manuscript_polish",
+      "old": 115,
+      "new": 69,
+      "called": true,
+      "old_hit": true,
+      "new_hit": false,
+      "status": "ok",
+      "ids": [
+        "K02-d46396c228f97b"
+      ]
+    },
+    {
+      "key": "R1-P06",
+      "task": "manuscript_draft",
+      "old": 131,
+      "new": 131,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K02-3be39dd2b6c4a4",
+        "K02-0697a067b44d96"
+      ]
+    },
+    {
+      "key": "R1-P06",
+      "task": "manuscript_polish",
+      "old": 120,
+      "new": 73,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K07-ab9f8bc658f31d"
+      ]
+    },
+    {
+      "key": "R1-P07",
+      "task": "manuscript_draft",
+      "old": 85,
+      "new": 85,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K04-3d3c854572bde7"
+      ]
+    },
+    {
+      "key": "R1-P07",
+      "task": "manuscript_polish",
+      "old": 118,
+      "new": 73,
+      "called": true,
+      "old_hit": true,
+      "new_hit": true,
+      "status": "ok",
+      "ids": [
+        "K01-5cb6f19463fe1e"
+      ]
+    }
+  ]
+}
